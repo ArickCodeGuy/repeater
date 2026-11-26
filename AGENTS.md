@@ -1,0 +1,3 @@
+- Always put simple functions in `/utils` folder in separate files.
+- Always put types in `types.ts`
+- Try to keep file size small (less then 100 lines). Decompose into smaller files or components if possible.
