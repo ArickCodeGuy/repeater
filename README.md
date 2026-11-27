@@ -41,7 +41,7 @@ Simple app for repeating stuff to remember in more efficiently.
 
 ### Deck Learning
 
-Should similar to tinder flow. Support wasd, arrows and swipes.
+Support wasd, arrows and swipes.
 
 In middle should display question in a card (similar to duolingo guess the word or image).
 
@@ -49,5 +49,11 @@ In middle should display question in a card (similar to duolingo guess the word 
 - Left. Go next. Mark as incorrect.
 - Down. Show answer.
 - Up. Go back to main page.
+- At top left corner 2 actions.
+  - Go to back page
+  - Go back to previous or next card
 
 ### Deck Edit
+Deck items displayed in table. Columns:
+- Columns
+  - 
