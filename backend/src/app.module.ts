@@ -1,0 +1,21 @@
+import { Module } from '@nestjs/common';
+import { ConfigModule, ConfigService } from '@nestjs/config';
+import { TypeOrmModule } from '@nestjs/typeorm';
+import { AuthModule } from './auth/auth.module';
+import { PingController } from './ping/ping.controller';
+import type { Env } from './types';
+import { getDbConfig } from './utils/get-db-config';
+import { validateEnv } from './utils/validate-env';
+
+@Module({
+  imports: [
+    ConfigModule.forRoot({ isGlobal: true, validate: validateEnv }),
+    TypeOrmModule.forRootAsync({
+      inject: [ConfigService],
+      useFactory: (config: ConfigService<Env, true>) => getDbConfig(config),
+    }),
+    AuthModule,
+  ],
+  controllers: [PingController],
+})
+export class AppModule {}

@@ -4,12 +4,12 @@
 
 ### Back
 
-- [ ] Create nest backend
-- [ ] Connect to postgres
-- [ ] Write `GET` `/ping`
-- [ ] Auth with jwt
-- [ ] Swagger
-- [ ] env params to connect to db, port
+- [x] Create nest backend
+- [x] Connect to postgres
+- [x] Write `GET` `/ping`
+- [x] Auth with jwt
+- [x] Swagger
+- [x] env params to connect to db, port
 
 ### Front
 
