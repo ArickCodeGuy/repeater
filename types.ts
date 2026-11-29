@@ -1,3 +1,9 @@
+/** Table `User` */
+export type User = {
+  username: string;
+  password: string;
+};
+
 /** Table `Deck` */
 export type Deck = {
   id: number;
@@ -36,10 +42,18 @@ export type DeckFullDto = DeckDto & {
  * Should probably be abstract class with implementations as classes
  * Should be serializable because we will need to store this in database as JSON strings
  */
-export type DeckItemContent = {
-  type: string;
-  content: string;
-};
+export abstract class DeckItemContent {
+  abstract type: string;
+
+  abstract toString(): string;
+}
+
+export interface DeckItemContentStatic<
+  T extends DeckItemContent = DeckItemContent,
+> {
+  readonly type: string;
+  fromString(str: string): T;
+}
 
 /**
  * THIS IS STORED ON CLIENT SIDE
@@ -52,4 +66,6 @@ export type UserDeck = {
    * Should not allow duplicates.
    */
   items: DeckItem['id'][];
+  /** `deleted_items` can not be added to `items` */
+  deleted_items: DeckItem['id'][];
 };

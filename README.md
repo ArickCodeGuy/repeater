@@ -2,7 +2,7 @@
 
 WIP
 
-Simple app for repeating stuff to remember in more efficiently.
+Simple app for repeating stuff to remember it more efficiently.
 
 ## Backend
 
@@ -23,6 +23,7 @@ Simple app for repeating stuff to remember in more efficiently.
 - Create deck
 - Delete deck (also deletes all items)
 - Update deck
+- Download deck
 
 ### Deck item
 
@@ -52,8 +53,10 @@ In middle should display question in a card (similar to duolingo guess the word 
 - At top left corner 2 actions.
   - Go to back page
   - Go back to previous or next card
+  - Delete item from deck
 
 ### Deck Edit
+
 Deck items displayed in table. Columns:
-- Columns
-  - 
+
+- ## Columns
