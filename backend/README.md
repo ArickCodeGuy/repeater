@@ -4,11 +4,18 @@ NestJS + PostgreSQL (TypeORM) + JWT auth + Swagger.
 
 ## Setup
 
+The backend is a pnpm workspace; install from the repo root so `@repeater/shared` is linked and built:
+
 ```bash
-npm install
-cp .env.example .env   # then edit values
-npm run start:dev
+# in repo root
+pnpm install           # also builds shared/ (its `prepare` script)
+cp backend/.env.example backend/.env   # then edit values
+pnpm dev:shared        # terminal 1: rebuild shared types on change
+pnpm dev:backend       # terminal 2
 ```
+
+Shared types come from `@repeater/shared` (`/shared/src/types.ts`).
+Backend-only types (env, JWT payload) stay in `src/types.ts`.
 
 Needs Node 20.19+ / 22.13+ and a running PostgreSQL with the database from `DB_NAME` created.
 With `DB_SYNCHRONIZE=true` tables are created automatically (development only).

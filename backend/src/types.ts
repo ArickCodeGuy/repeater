@@ -1,17 +1,8 @@
 /**
- * Backend types. Mirrors `../../types.ts` (project root);
- * keep both in sync until a shared package exists.
+ * Backend-only types.
+ * Types shared with the frontend live in `@repeater/shared` (`/shared/src/types.ts`).
  */
-
-/** Table `User` */
-export type User = {
-  id: number;
-  username: string;
-  /** bcrypt hash, never returned by the API */
-  password: string;
-};
-
-export type UserDto = Pick<User, 'id' | 'username'>;
+import type { User } from '@repeater/shared';
 
 /** Data stored inside the JWT */
 export type JwtPayload = {

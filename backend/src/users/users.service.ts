@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import type { User } from '../types';
+import type { User } from '@repeater/shared';
 import { UserEntity } from './user.entity';
 
 @Injectable()

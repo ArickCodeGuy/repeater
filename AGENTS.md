@@ -1,4 +1,4 @@
 - Always put simple functions in `/utils` folder in separate files.
-- Always put types in `types.ts`
+- Always put types in `types.ts`: types used by both frontend and backend in `shared/src/types.ts` (imported as `@repeater/shared`), app-only types in that app's `src/types.ts`.
 - Try to keep file size small (less then 100 lines). Decompose into smaller files or components if possible.
 - Always use `pnpm` for package manager.

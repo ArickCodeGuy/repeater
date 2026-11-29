@@ -5,7 +5,8 @@ import {
   UnauthorizedException,
 } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
-import type { JwtPayload, User, UserDto } from '../types';
+import type { User, UserDto } from '@repeater/shared';
+import type { JwtPayload } from '../types';
 import { UsersService } from '../users/users.service';
 import { comparePassword } from '../utils/compare-password';
 import { hashPassword } from '../utils/hash-password';
