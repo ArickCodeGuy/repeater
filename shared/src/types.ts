@@ -8,6 +8,10 @@ export type User = {
 /** User as returned by the API (no password) */
 export type UserDto = Pick<User, 'id' | 'username'>;
 
+export type AuthResponse = {
+  token: string;
+};
+
 /** Table `Deck` */
 export type Deck = {
   id: number;

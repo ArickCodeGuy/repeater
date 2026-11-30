@@ -1,6 +1,6 @@
 # TODO
 
-## First iteration
+## First Iteration
 
 ### Back
 
@@ -19,3 +19,12 @@
 - [ ] Create `DeckItemContentString`
 - [ ] Create main page
 - [ ] Create deck learning page
+
+## Second Iteration
+
+### Frontend
+
+- [ ] Create mock deck.
+- [ ] Create pate for edit deck and edit user deck
+- [ ] On edit user deck. Make possible to add cards from deck to user deck.
+- [ ] Create card for displaying `DeckItemContent`
