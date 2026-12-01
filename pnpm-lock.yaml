@@ -77,6 +77,9 @@ importers:
       '@reduxjs/toolkit':
         specifier: ^2.11.2
         version: 2.16.0(@types/react@19.3.3)(react-redux@9.3.1(@types/react@19.3.3)(react@19.3.1)(redux@5.0.1))(react@19.3.1)
+      '@repeater/shared':
+        specifier: workspace:*
+        version: link:../shared
       figmaclone-uikit:
         specifier: file:figmaclone-uikit-0.0.19.tgz
         version: file:frontend/figmaclone-uikit-0.0.19.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2))

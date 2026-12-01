@@ -1,7 +1,7 @@
 import type { UserDto, AuthResponse } from 'shared';
 
 const API_PREFIX = '/api/v1/auth';
-const TOKEN_STORAGE_KEY = 'figma-clone:token';
+const TOKEN_STORAGE_KEY = 'repeater:token';
 
 export function createAuthData(): UserDto {
   return {

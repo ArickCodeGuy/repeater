@@ -1,0 +1,18 @@
+import type { UserDeck } from '../userDeck.js';
+
+type ItemStat = UserDeck['stats']['item_stats'][number];
+
+/**
+ * Bucket index `0..bucketCount-1` for `hardness = success_count / total_count`.
+ * Bucket `i` covers `[i / bucketCount, (i + 1) / bucketCount)`; hardness `1` goes to the last one.
+ * No stats or `total_count === 0` means hardness `0`.
+ * Uses integer math, so e.g. `3 / 10` always lands in bucket `3`.
+ */
+export const getHardnessBucket = (
+  stat: ItemStat | undefined,
+  bucketCount = 10,
+): number => {
+  if (!stat || stat.total_count <= 0) return 0;
+  const bucket = Math.floor((stat.success_count * bucketCount) / stat.total_count);
+  return Math.min(Math.max(bucket, 0), bucketCount - 1);
+};

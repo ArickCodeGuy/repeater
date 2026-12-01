@@ -1,0 +1,12 @@
+.DeckItemContentView {
+  &.string {
+    /* Display the string as is: keep line breaks and spaces, wrap long words */
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  &.unsupported {
+    opacity: 0.6;
+    font-style: italic;
+  }
+}

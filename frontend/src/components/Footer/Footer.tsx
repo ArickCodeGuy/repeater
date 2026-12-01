@@ -9,7 +9,7 @@ const FOOTER_LINKS = [
   {
     img: 'https://github.com/ArickCodeGuy/ArickCodeGuy/blob/main/github.jpg?raw=true',
     alt: 'Github',
-    link: 'https://github.com/ArickCodeGuy/figma-clone',
+    link: 'https://github.com/ArickCodeGuy/repeater',
   },
 ] as { img: string; alt: string; link: string }[];
 

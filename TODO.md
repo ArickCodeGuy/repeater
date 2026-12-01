@@ -13,18 +13,23 @@
 
 ### Front
 
-- [ ] Copy base from `figma-clone`
-- [ ] Copy `uikit`
-- [ ] Add table component to `uikit`
-- [ ] Create `DeckItemContentString`
-- [ ] Create main page
-- [ ] Create deck learning page
+- [x] Copy base from `figma-clone`
+- [x] Copy `uikit`
+- [x] Add table component to `uikit`
+- [x] Create `DeckItemContentString`
+- [x] Create main page
+- [x] Create deck learning page
 
 ## Second Iteration
+
+### Backend
+
+- [ ] POST `/api/v1/deck/create` for creating deck (empty and with items)
+- [ ] POST `/api/v1/deck/update` for deck update
 
 ### Frontend
 
 - [ ] Create mock deck.
-- [ ] Create pate for edit deck and edit user deck
+- [ ] Create page for edit deck and edit user deck
 - [ ] On edit user deck. Make possible to add cards from deck to user deck.
 - [ ] Create card for displaying `DeckItemContent`

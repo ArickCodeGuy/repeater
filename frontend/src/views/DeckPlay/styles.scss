@@ -1,0 +1,16 @@
+.DeckPlay {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none; /* no text selection on mouse drag */
+
+  /* Swipes are handled in JS. Set on children too: scrollable card sides
+     would otherwise let the browser take the gesture and cancel the swipe */
+  &,
+  * {
+    touch-action: none;
+  }
+}
