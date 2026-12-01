@@ -1,0 +1,4 @@
+# Local settings, see .env.example
+.env
+
+node_modules

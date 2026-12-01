@@ -5,13 +5,12 @@ import {
   UnauthorizedException,
 } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
-import type { User, UserDto } from '@repeater/shared';
+import type { AuthResponse, User, UserDto } from '@repeater/shared';
 import type { JwtPayload } from '../types';
 import { UsersService } from '../users/users.service';
 import { comparePassword } from '../utils/compare-password';
 import { hashPassword } from '../utils/hash-password';
 import { toUserDto } from '../utils/to-user-dto';
-import type { AuthTokenDto } from './dto/auth-token.dto';
 import type { CredentialsDto } from './dto/credentials.dto';
 
 @Injectable()
@@ -21,7 +20,7 @@ export class AuthService {
     private readonly jwt: JwtService,
   ) {}
 
-  async signUp({ username, password }: CredentialsDto): Promise<AuthTokenDto> {
+  async signUp({ username, password }: CredentialsDto): Promise<AuthResponse> {
     if (await this.users.findByUsername(username)) {
       throw new ConflictException('Username is already taken');
     }
@@ -29,7 +28,7 @@ export class AuthService {
     return this.issueToken(user);
   }
 
-  async signIn({ username, password }: CredentialsDto): Promise<AuthTokenDto> {
+  async signIn({ username, password }: CredentialsDto): Promise<AuthResponse> {
     const user = await this.users.findByUsername(username);
     if (!user || !(await comparePassword(password, user.password))) {
       throw new UnauthorizedException('Invalid username or password');
@@ -43,8 +42,8 @@ export class AuthService {
     return toUserDto(user);
   }
 
-  private async issueToken(user: User): Promise<AuthTokenDto> {
+  private async issueToken(user: User): Promise<AuthResponse> {
     const payload: JwtPayload = { sub: user.id, username: user.username };
-    return { access_token: await this.jwt.signAsync(payload) };
+    return { token: await this.jwt.signAsync(payload) };
   }
 }

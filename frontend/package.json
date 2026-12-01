@@ -1,5 +1,5 @@
 {
-  "name": "figmaclone-frontend",
+  "name": "repeater-frontend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,7 +8,6 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "gen:api": "openapi-typescript http://localhost:5137/v3/api-docs -o src/api/schema.d.ts",
     "preview": "vite preview"
   },
   "dependencies": {

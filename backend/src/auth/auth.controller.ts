@@ -6,11 +6,12 @@ import {
   ApiTags,
   ApiUnauthorizedResponse,
 } from '@nestjs/swagger';
+import type { AuthResponse } from '@repeater/shared';
 import type { JwtPayload } from '../types';
 import { AuthGuard } from './auth.guard';
 import { AuthService } from './auth.service';
 import { CurrentUser } from './current-user.decorator';
-import { AuthTokenDto } from './dto/auth-token.dto';
+import { AuthResponseDto } from './dto/auth-response.dto';
 import { CredentialsDto } from './dto/credentials.dto';
 import { UserDto } from './dto/user.dto';
 
@@ -20,17 +21,17 @@ export class AuthController {
   constructor(private readonly auth: AuthService) {}
 
   @Post('sign-up')
-  @ApiOkResponse({ type: AuthTokenDto })
+  @ApiOkResponse({ type: AuthResponseDto })
   @ApiConflictResponse({ description: 'Username is already taken' })
-  signUp(@Body() body: CredentialsDto): Promise<AuthTokenDto> {
+  signUp(@Body() body: CredentialsDto): Promise<AuthResponse> {
     return this.auth.signUp(body);
   }
 
   @Post('sign-in')
   @HttpCode(200)
-  @ApiOkResponse({ type: AuthTokenDto })
+  @ApiOkResponse({ type: AuthResponseDto })
   @ApiUnauthorizedResponse({ description: 'Invalid username or password' })
-  signIn(@Body() body: CredentialsDto): Promise<AuthTokenDto> {
+  signIn(@Body() body: CredentialsDto): Promise<AuthResponse> {
     return this.auth.signIn(body);
   }
 

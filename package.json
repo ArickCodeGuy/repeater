@@ -1,10 +1,15 @@
 {
   "name": "repeater",
   "private": true,
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": ">=26.14.0"
+  },
   "scripts": {
     "build": "pnpm --filter @repeater/shared build && pnpm --filter repeater-backend build",
     "dev:shared": "pnpm --filter @repeater/shared dev",
     "dev:backend": "pnpm --filter repeater-backend start:dev",
+    "dev:frontend": "pnpm --filter repeater-frontend dev",
     "dev": "pnpm -r --parallel dev"
   }
 }

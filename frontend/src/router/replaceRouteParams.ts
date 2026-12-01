@@ -2,7 +2,7 @@ import { ROUTER_ROUTES } from './constants';
 
 export type RouteName = keyof typeof ROUTER_ROUTES;
 
-/** `'/sketch/:id/:tab'` -> `'id' | 'tab'`. `never` for routes without params */
+/** `'/page/:id/:tab'` -> `'id' | 'tab'`. `never` for routes without params */
 type ParamNames<Path extends string> =
   Path extends `${string}:${infer Param}/${infer Rest}`
     ? Param | ParamNames<`/${Rest}`>
@@ -10,7 +10,7 @@ type ParamNames<Path extends string> =
       ? Param
       : never;
 
-/** Params of `route`, e.g. `{ id: string | number }` for `SKETCH`. `{}` for `HOME` */
+/** Params of `route` */
 export type RouteParams<R extends RouteName> = {
   [K in ParamNames<(typeof ROUTER_ROUTES)[R]>]: string | number;
 };
@@ -27,7 +27,7 @@ type RouteParamsArgs<R extends RouteName> = [
  *
  * @example
  * replaceRouteParams('HOME'); // '/'
- * replaceRouteParams('SKETCH', { id: 5 }); // '/sketch/5'
+ * replaceRouteParams('PAGE', { id: 5 }); // '/page/5'
  */
 export function replaceRouteParams<R extends RouteName>(
   route: R,

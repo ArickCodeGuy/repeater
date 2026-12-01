@@ -3,14 +3,13 @@
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "target": "ES2023",
-    "declaration": true,
-    "declarationMap": true,
-    "sourceMap": true,
-    "outDir": "./dist",
-    "rootDir": "./src",
     "strict": true,
     "skipLibCheck": true,
-    "types": []
+    "types": [],
+    "noEmit": true
   },
-  "include": ["src"]
+  "include": [
+    "src",
+    "tsdown.config.ts"
+  ]
 }

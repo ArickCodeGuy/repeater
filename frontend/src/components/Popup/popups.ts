@@ -16,5 +16,4 @@ export const POPUPS_PROPS: Record<PopupName, KModalProps> = {
       height: '250px',
     },
   },
-  sketch: {},
 };

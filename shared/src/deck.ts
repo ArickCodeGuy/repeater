@@ -1,17 +1,3 @@
-/** Table `User` */
-export type User = {
-  id: number;
-  username: string;
-  password: string;
-};
-
-/** User as returned by the API (no password) */
-export type UserDto = Pick<User, 'id' | 'username'>;
-
-export type AuthResponse = {
-  token: string;
-};
-
 /** Table `Deck` */
 export type Deck = {
   id: number;
@@ -62,18 +48,3 @@ export interface DeckItemContentStatic<
   readonly type: string;
   fromString(str: string): T;
 }
-
-/**
- * THIS IS STORED ON CLIENT SIDE
- */
-export type UserDeck = {
-  deck: DeckFullDto;
-  /**
-   * User should be able to add new items.
-   * And remove old items.
-   * Should not allow duplicates.
-   */
-  items: DeckItem['id'][];
-  /** `deleted_items` can not be added to `items` */
-  deleted_items: DeckItem['id'][];
-};
