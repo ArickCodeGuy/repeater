@@ -2,12 +2,12 @@ import './styles.scss';
 
 const FOOTER_LINKS = [
   {
-    img: '/figma-clone/author.jpg',
+    img: 'https://github.com/ArickCodeGuy/ArickCodeGuy/blob/main/arick_code_guy_profile_picture.jpg?raw=true',
     alt: 'Author',
     link: 'https://github.com/ArickCodeGuy',
   },
   {
-    img: '/react-pokemons/github.png',
+    img: 'https://github.com/ArickCodeGuy/ArickCodeGuy/blob/main/github.jpg?raw=true',
     alt: 'Github',
     link: 'https://github.com/ArickCodeGuy/figma-clone',
   },
