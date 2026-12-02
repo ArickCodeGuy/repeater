@@ -8,6 +8,8 @@ import { Deck, DeckFullDto, DeckItem } from './deck.js';
  * After that adds cards to it
  */
 export type UserDeck = {
+  /** Unique among the user's decks. Used in `/user-deck/:id` */
+  id: number;
   /** User given name. By default Deck['name'] */
   name: string;
   /** User given description. By default Deck['description'] */

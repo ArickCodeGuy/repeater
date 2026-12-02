@@ -1,5 +1,5 @@
 import type { DeckItem, UserDeck } from '@repeater/shared';
-import { capitalsDeckMock } from './userLocalDecks';
+import { capitalsDeckMock, wordsDeckMock } from './userLocalDecks';
 
 type ItemStat = UserDeck['stats']['item_stats'][number];
 
@@ -18,6 +18,7 @@ const [france, japan, italy, germany, spain, canada, australia, brazil, , turkey
  * cards without stats count as hardness `0`.
  */
 export const userDeckMock: UserDeck = {
+  id: 1,
   name: 'My capitals',
   description: 'Capitals I keep forgetting',
   deck_id: capitalsDeckMock.id,
@@ -35,3 +36,19 @@ export const userDeckMock: UserDeck = {
     ],
   },
 };
+
+const [apple, house, water, friend, book] = wordsDeckMock.items.map((item) => item.id);
+
+/** Second mock: words deck, no stats yet, 2 cards deleted */
+export const userWordsDeckMock: UserDeck = {
+  id: 2,
+  name: 'English words',
+  description: wordsDeckMock.description,
+  deck_id: wordsDeckMock.id,
+  items: [apple, house, water],
+  deleted_items: [friend, book],
+  stats: { item_stats: [] },
+};
+
+/** Mock of the user's saved `UserDeck`s */
+export const userDecksMock: UserDeck[] = [userDeckMock, userWordsDeckMock];
