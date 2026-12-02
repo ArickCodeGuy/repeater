@@ -1,7 +1,11 @@
-import { DeckFullDto, DeckItem } from './deck.js';
+import { Deck, DeckFullDto, DeckItem } from './deck.js';
 
 /**
- * Parsed to JSON to be stored in localStorage
+ * Stored in localStorage as JSON string
+ *
+ * User picks a deck from which to draw cards (items)
+ *
+ * After that adds cards to it
  */
 export type UserDeck = {
   /** User given name. By default Deck['name'] */
@@ -9,7 +13,7 @@ export type UserDeck = {
   /** User given description. By default Deck['description'] */
   description: string;
 
-  deck: DeckFullDto;
+  deck_id: Deck['id'];
   /**
    * User should be able to add new items.
    * And remove old items.
@@ -28,3 +32,10 @@ export type UserDeck = {
     }[];
   };
 };
+
+/**
+ * Stored in localStorage as JSON string
+ *
+ * Downloaded decks + locally stored decks
+ */
+export type UserLocalDecks = DeckFullDto[];

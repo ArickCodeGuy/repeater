@@ -30,7 +30,7 @@
 
 ### Frontend
 
-- [ ] Create mock deck.
+- [x] Create mock deck.
 - [ ] Create page for edit deck and edit user deck
 - [ ] On edit user deck. Make possible to add cards from deck to user deck.
 - [ ] Create card for displaying `DeckItemContent`
