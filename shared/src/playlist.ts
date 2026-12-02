@@ -7,8 +7,8 @@ import { Deck, DeckFullDto, DeckItem } from './deck.js';
  *
  * After that adds cards to it
  */
-export type UserDeck = {
-  /** Unique among the user's decks. Used in `/user-deck/:id` */
+export type Playlist = {
+  /** Unique among the user's playlists. Used in `/playlist/:id` */
   id: number;
   /** User given name. By default Deck['name'] */
   name: string;
@@ -40,4 +40,4 @@ export type UserDeck = {
  *
  * Downloaded decks + locally stored decks
  */
-export type UserLocalDecks = DeckFullDto[];
+export type LocalDecks = DeckFullDto[];

@@ -1,4 +1,4 @@
-import { DeckItemContentString, type DeckFullDto, type UserLocalDecks } from '@repeater/shared';
+import { DeckItemContentString, type DeckFullDto, type LocalDecks } from '@repeater/shared';
 
 /** Serialized `DeckItemContentString`, as stored in `DeckItem['question' | 'answer']` */
 const str = (text: string): string => new DeckItemContentString(text).toString();
@@ -47,5 +47,5 @@ export const wordsDeckMock = createDeck(2, 'English words', 'English → Russian
   ['Line breaks\nare kept', 'Переносы строк\nсохраняются'],
 ]);
 
-/** Mock of `UserLocalDecks` (downloaded + local decks) */
-export const userLocalDecksMock: UserLocalDecks = [capitalsDeckMock, wordsDeckMock];
+/** Mock of `LocalDecks` (downloaded + local decks) */
+export const localDecksMock: LocalDecks = [capitalsDeckMock, wordsDeckMock];

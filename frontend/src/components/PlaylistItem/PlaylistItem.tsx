@@ -1,8 +1,8 @@
-import { UserDeckItemProps } from './types';
+import { PlaylistItemProps } from './types';
 
-export function UserDeckItem(props: UserDeckItemProps) {
+export function PlaylistItem(props: PlaylistItemProps) {
   return (
-    <div className="UserDeckItem">
+    <div className="PlaylistItem">
       <div className="name">{props.name}</div>
       <div className="description">{props.description}</div>
     </div>

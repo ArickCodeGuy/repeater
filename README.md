@@ -35,9 +35,9 @@ Simple app for repeating stuff to remember it more efficiently.
 
 ### Main Page
 
-- Display list of saved decks `UserDeck`. `id === -1` means it's local
+- Display list of saved playlists `Playlist`. `id === -1` means it's local
 - Can pick a deck and start practice
-- Shuffle `UserDeck['items']`
+- Shuffle `Playlist['items']`
 - Can pick a deck and navigate to edit page
 
 ### Deck Learning
@@ -69,7 +69,7 @@ Table items:
 - type
 - value
 
-### User Deck Edit
+### Playlist Edit
 
 - deck_id
 - name

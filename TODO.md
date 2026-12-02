@@ -31,6 +31,6 @@
 ### Frontend
 
 - [x] Create mock deck.
-- [x] Create page for edit deck and edit user deck
-- [ ] On edit user deck. Make possible to add cards from deck to user deck.
+- [x] Create page for edit deck and edit playlist
+- [ ] On edit playlist. Make possible to add cards from deck to playlist.
 - [ ] Create card for displaying `DeckItemContent`

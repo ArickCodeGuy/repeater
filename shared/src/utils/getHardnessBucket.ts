@@ -1,6 +1,6 @@
-import type { UserDeck } from '../userDeck.js';
+import type { Playlist } from '../playlist.js';
 
-type ItemStat = UserDeck['stats']['item_stats'][number];
+type ItemStat = Playlist['stats']['item_stats'][number];
 
 /**
  * Bucket index `0..bucketCount-1` for `hardness = success_count / total_count`.

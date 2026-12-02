@@ -4,14 +4,14 @@ import { useState, type CSSProperties } from 'react';
 import { useParams } from 'react-router-dom';
 import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
-import { userLocalDecksMock } from '../../mocks/userLocalDecks';
+import { localDecksMock } from '../../mocks/localDecks';
 import './styles.scss';
 
 /** `/deck/:id`: deck fields and its items */
 export function DeckView() {
   const { id } = useParams<'id'>();
-  // TODO: read `UserLocalDecks` from localStorage instead of the mock
-  const deck = userLocalDecksMock.find((d) => String(d.id) === id);
+  // TODO: read `LocalDecks` from localStorage instead of the mock
+  const deck = localDecksMock.find((d) => String(d.id) === id);
 
   return (
     <DefaultLayout>

@@ -1,7 +1,7 @@
-import type { DeckItem, UserDeck } from '@repeater/shared';
-import { capitalsDeckMock, wordsDeckMock } from './userLocalDecks';
+import type { DeckItem, Playlist } from '@repeater/shared';
+import { capitalsDeckMock, wordsDeckMock } from './localDecks';
 
-type ItemStat = UserDeck['stats']['item_stats'][number];
+type ItemStat = Playlist['stats']['item_stats'][number];
 
 const stat = (id: DeckItem['id'], success_count: number, total_count: number): ItemStat => ({
   id,
@@ -13,11 +13,11 @@ const [france, japan, italy, germany, spain, canada, australia, brazil, , turkey
   capitalsDeckMock.items.map((item) => item.id);
 
 /**
- * Mock of `UserDeck`: 8 cards drawn from `capitalsDeckMock` (of 12).
+ * Mock of `Playlist`: 8 cards drawn from `capitalsDeckMock` (of 12).
  * `germany` was deleted by the user. Stats cover several hardness buckets;
  * cards without stats count as hardness `0`.
  */
-export const userDeckMock: UserDeck = {
+export const playlistMock: Playlist = {
   id: 1,
   name: 'My capitals',
   description: 'Capitals I keep forgetting',
@@ -40,7 +40,7 @@ export const userDeckMock: UserDeck = {
 const [apple, house, water, friend, book] = wordsDeckMock.items.map((item) => item.id);
 
 /** Second mock: words deck, no stats yet, 2 cards deleted */
-export const userWordsDeckMock: UserDeck = {
+export const wordsPlaylistMock: Playlist = {
   id: 2,
   name: 'English words',
   description: wordsDeckMock.description,
@@ -50,5 +50,5 @@ export const userWordsDeckMock: UserDeck = {
   stats: { item_stats: [] },
 };
 
-/** Mock of the user's saved `UserDeck`s */
-export const userDecksMock: UserDeck[] = [userDeckMock, userWordsDeckMock];
+/** Mock of the user's saved `Playlist`s */
+export const playlistsMock: Playlist[] = [playlistMock, wordsPlaylistMock];

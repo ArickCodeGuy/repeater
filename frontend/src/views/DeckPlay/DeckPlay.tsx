@@ -2,9 +2,9 @@ import { DeckItemContentString, shuffleByHardness } from '@repeater/shared';
 import { useRef, useState } from 'react';
 import { DeckPlayCard } from '../../components/DeckPlayCard/DeckPlayCard';
 import { useDirectionInput } from '../../hooks/useDirectionInput';
-import { userDeckMock } from '../../mocks/userDeck';
-import { userLocalDecksMock } from '../../mocks/userLocalDecks';
-import { getUserDeckItems } from '../../utils/getUserDeckItems';
+import { playlistMock } from '../../mocks/playlists';
+import { localDecksMock } from '../../mocks/localDecks';
+import { getPlaylistItems } from '../../utils/getPlaylistItems';
 import { parseDeckItemContent } from '../../utils/parseDeckItemContent';
 import './styles.scss';
 
@@ -13,12 +13,12 @@ const EMPTY_CONTENT = new DeckItemContentString('');
 
 export function DeckPlay() {
   const ref = useRef<HTMLDivElement>(null);
-  // TODO: read `UserDeck` / `UserLocalDecks` from localStorage instead of mocks.
+  // TODO: read `Playlist` / `LocalDecks` from localStorage instead of mocks.
   // Order is picked once per visit: hardest cards first, shuffled inside each hardness bucket.
   const [items] = useState(() => {
-    const userDeck = structuredClone(userDeckMock);
-    shuffleByHardness(userDeck);
-    return getUserDeckItems(userDeck, userLocalDecksMock);
+    const playlist = structuredClone(playlistMock);
+    shuffleByHardness(playlist);
+    return getPlaylistItems(playlist, localDecksMock);
   });
   /** Index in `items`. `items.length` is the empty card after the last one */
   const [index, setIndex] = useState(0);
