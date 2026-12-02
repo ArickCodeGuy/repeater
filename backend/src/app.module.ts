@@ -2,6 +2,7 @@ import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AuthModule } from './auth/auth.module';
+import { DecksModule } from './decks/decks.module';
 import { PingController } from './ping/ping.controller';
 import type { Env } from './types';
 import { getDbConfig } from './utils/get-db-config';
@@ -15,6 +16,7 @@ import { validateEnv } from './utils/validate-env';
       useFactory: (config: ConfigService<Env, true>) => getDbConfig(config),
     }),
     AuthModule,
+    DecksModule,
   ],
   controllers: [PingController],
 })

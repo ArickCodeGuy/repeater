@@ -30,3 +30,18 @@ export type DeckItemDto = Pick<DeckItem, 'id' | 'question' | 'answer'>;
 export type DeckFullDto = DeckDto & {
   items: DeckItemDto[];
 };
+
+/**
+ * For updating and creating new items
+ * id === -1 means we need to create item
+ */
+export type DeckUpdateDto = Pick<Deck, 'id' | 'name' | 'description'> & {
+  items?: Pick<DeckItem, 'id' | 'question' | 'answer'>[];
+  delete_items?: DeckItem['id'][];
+};
+
+/** `DeckItem['id']` in `DeckUpdateDto['items']` that means "create this item" */
+export const NEW_DECK_ITEM_ID = -1;
+
+/** Body of `POST /api/v1/deck/create`. Every item must have `id === NEW_DECK_ITEM_ID` */
+export type DeckCreateDto = Omit<DeckUpdateDto, 'id' | 'delete_items'>;

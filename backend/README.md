@@ -40,11 +40,27 @@ The app refuses to start if a required param is missing.
 
 Swagger UI: `http://localhost:3000/docs` (JSON: `/docs-json`).
 
-| Method | Path            | Auth   | Description                     |
-| ------ | --------------- | ------ | ------------------------------- |
-| GET    | `/ping`         | —      | Health check, returns `pong`    |
-| POST   | `/auth/sign-up` | —      | Create user, returns JWT        |
-| POST   | `/auth/sign-in` | —      | Returns JWT                     |
-| GET    | `/auth/me`      | Bearer | Current user                    |
+All routes are under `/api/v1`.
+
+| Method | Path                   | Auth   | Description                                              |
+| ------ | ---------------------- | ------ | -------------------------------------------------------- |
+| GET    | `/api/v1/ping`         | —      | Health check, returns `pong`                             |
+| POST   | `/api/v1/auth/sign-up` | —      | Create user, returns `AuthResponse`                      |
+| POST   | `/api/v1/auth/sign-in` | —      | Returns `AuthResponse`                                   |
+| GET    | `/api/v1/auth/me`      | Bearer | Current user                                             |
+| POST   | `/api/v1/deck/create`  | Bearer | Body `DeckCreateDto`, all items `id: -1`. Returns `DeckFullDto` |
+| POST   | `/api/v1/deck/update`  | Bearer | Body `DeckUpdateDto`, returns `DeckFullDto` (see below)  |
+| DELETE | `/api/v1/deck/delete/{id}` | Bearer | Deletes the deck and its items. `204`; `403` if not the owner, `404` if missing |
+
+`/deck/update`:
+
+- Only the deck's owner can update it (`403` otherwise, `404` if it doesn't exist).
+- Items with `id: -1` are created; other items are updated and must belong to this deck (`400` otherwise).
+- `delete_items`: ids of items to delete. They must belong to this deck and can't also be in `items` (`400` otherwise).
+- Items not listed anywhere are left unchanged. `version` goes up by 1 on every successful update.
+- Runs in one transaction: on any error nothing is saved.
+
+Tables: `User`, `Deck` (`user_id` → `User`), `DeckItem` (`deck_id` → `Deck`).
+Deleting a user deletes their decks; deleting a deck deletes its items.
 
 Protect new routes with `@UseGuards(AuthGuard)` and read the user with `@CurrentUser()`.

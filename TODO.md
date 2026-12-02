@@ -24,8 +24,9 @@
 
 ### Backend
 
-- [ ] POST `/api/v1/deck/create` for creating deck (empty and with items)
-- [ ] POST `/api/v1/deck/update` for deck update
+- [x] POST `/api/v1/deck/create` for creating deck (empty and with items)
+- [x] POST `/api/v1/deck/update` for deck update
+- [x] DELETE `/api/v1/deck/{id}` for deck delete
 
 ### Frontend
 

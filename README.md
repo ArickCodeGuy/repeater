@@ -59,4 +59,30 @@ In middle should display question in a card (similar to duolingo guess the word 
 
 Deck items displayed in table. Columns:
 
-- ## Columns
+- id
+- name
+- description
+
+Table items:
+
+- id
+- type
+- value
+
+### User Deck Edit
+
+- deck_id
+- name
+- description
+
+Added items:
+
+- id
+- question
+- answer
+
+Deleted items:
+
+- id
+- question
+- answer

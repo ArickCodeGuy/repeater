@@ -1,0 +1,70 @@
+import { BadRequestException, Injectable } from '@nestjs/common';
+import { InjectDataSource } from '@nestjs/typeorm';
+import { NEW_DECK_ITEM_ID, type DeckFullDto } from '@repeater/shared';
+import { DataSource, type EntityManager } from 'typeorm';
+import { toDeckFullDto } from '../utils/to-deck-full-dto';
+import { DeckEntity } from './deck.entity';
+import { DeckItemEntity } from './deck-item.entity';
+import type { DeckCreateDto } from './dto/deck-create.dto';
+import type { DeckUpdateDto } from './dto/deck-update.dto';
+import { deleteDeckItems } from './delete-deck-items';
+import { findOwnDeck } from './find-own-deck';
+import { saveDeckItems } from './save-deck-items';
+
+@Injectable()
+export class DecksService {
+  constructor(@InjectDataSource() private readonly dataSource: DataSource) {}
+
+  create(userId: number, { name, description, items = [] }: DeckCreateDto): Promise<DeckFullDto> {
+    const existing = items.find((item) => item.id !== NEW_DECK_ITEM_ID);
+    if (existing) {
+      throw new BadRequestException(
+        `New deck can only have new items (id ${NEW_DECK_ITEM_ID}), got id ${existing.id}`,
+      );
+    }
+
+    return this.dataSource.transaction(async (manager) => {
+      const deck = await manager.save(
+        manager.create(DeckEntity, { name, description, version: 1, user_id: userId }),
+      );
+      await saveDeckItems(manager, deck.id, items);
+      return this.load(manager, deck);
+    });
+  }
+
+  update(userId: number, body: DeckUpdateDto): Promise<DeckFullDto> {
+    const { id, name, description, items = [], delete_items = [] } = body;
+    const deleted = new Set(delete_items);
+    const conflict = items.find((item) => deleted.has(item.id));
+    if (conflict) {
+      throw new BadRequestException(`Item ${conflict.id} is both in items and delete_items`);
+    }
+
+    return this.dataSource.transaction(async (manager) => {
+      // Locked, so concurrent updates can't skip a version
+      const deck = await findOwnDeck(manager, userId, id);
+
+      Object.assign(deck, { name, description, version: deck.version + 1 });
+      await manager.save(deck);
+      await deleteDeckItems(manager, deck.id, delete_items);
+      await saveDeckItems(manager, deck.id, items);
+      return this.load(manager, deck);
+    });
+  }
+
+  /** Deletes the deck; its items are deleted by the database (`ON DELETE CASCADE`) */
+  async delete(userId: number, id: number): Promise<void> {
+    await this.dataSource.transaction(async (manager) => {
+      await findOwnDeck(manager, userId, id);
+      await manager.delete(DeckEntity, { id });
+    });
+  }
+
+  private async load(manager: EntityManager, deck: DeckEntity): Promise<DeckFullDto> {
+    const items = await manager.find(DeckItemEntity, {
+      where: { deck_id: deck.id },
+      order: { id: 'ASC' },
+    });
+    return toDeckFullDto(deck, items);
+  }
+}

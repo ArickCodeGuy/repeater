@@ -1,0 +1,24 @@
+import { ApiProperty } from '@nestjs/swagger';
+import type { DeckUpdateDto as DeckUpdateDtoType } from '@repeater/shared';
+import { ArrayMaxSize, IsArray, IsInt, IsOptional, Min } from 'class-validator';
+import { DeckCreateDto } from './deck-create.dto';
+
+/**
+ * Items with `id === -1` are created, others are updated
+ * and must belong to this deck. Items not listed are left unchanged.
+ * `delete_items` must belong to this deck and can't also be in `items`.
+ */
+export class DeckUpdateDto extends DeckCreateDto implements DeckUpdateDtoType {
+  @ApiProperty({ example: 1 })
+  @IsInt()
+  @Min(1)
+  id: number;
+
+  @ApiProperty({ type: [Number], required: false, example: [2, 3], description: 'Ids of items to delete' })
+  @IsOptional()
+  @IsArray()
+  @ArrayMaxSize(5000)
+  @IsInt({ each: true })
+  @Min(1, { each: true })
+  delete_items?: number[];
+}
