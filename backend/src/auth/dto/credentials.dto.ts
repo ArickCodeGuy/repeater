@@ -1,7 +1,8 @@
 import { ApiProperty } from '@nestjs/swagger';
+import { CredentialsTypeDto } from '@repeater/shared';
 import { IsString, Length, Matches } from 'class-validator';
 
-export class CredentialsDto {
+export class CredentialsDto implements CredentialsTypeDto {
   @ApiProperty({ example: 'alice', minLength: 3, maxLength: 32 })
   @IsString()
   @Length(3, 32)

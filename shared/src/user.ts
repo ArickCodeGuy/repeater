@@ -11,3 +11,8 @@ export type UserDto = Pick<User, 'id' | 'username'>;
 export type AuthResponse = {
   token: string;
 };
+
+export type CredentialsTypeDto = {
+  username: string;
+  password: string;
+};

@@ -1,12 +1,16 @@
-import type { UserDto, AuthResponse } from '@repeater/shared';
+import type {
+  UserDto,
+  AuthResponse,
+  CredentialsTypeDto,
+} from '@repeater/shared';
 
 const API_PREFIX = '/api/v1/auth';
 const TOKEN_STORAGE_KEY = 'repeater:token';
 
-export function createAuthData(): UserDto {
+export function createAuthData(): CredentialsTypeDto {
   return {
-    id: 1,
     username: '',
+    password: '',
   };
 }
 

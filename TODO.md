@@ -34,3 +34,14 @@
 - [x] Create page for edit deck and edit playlist
 - [ ] On edit playlist. Make possible to add cards from deck to playlist.
 - [ ] Create card for displaying `DeckItemContent`
+
+## Third Iteration
+
+### Backend
+
+- [ ] Get `DeckFullDto`
+
+### Frontend
+
+- [ ] Display list of decks on main page
+- [ ] Display list of playlist on main page
