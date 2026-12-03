@@ -39,7 +39,7 @@ export function DeckPlay() {
   const item = items.at(index);
 
   return (
-    <div className="DeckPlay" ref={ref}>
+    <div className="GameView" ref={ref}>
       {/* `key`: a new card starts unflipped, so its answer is never visible mid-flip */}
       <DeckPlayCard
         key={index}
