@@ -1,6 +1,6 @@
 # TODO
 
-## First Iteration
+## Iteration 1
 
 ### Back
 
@@ -20,7 +20,7 @@
 - [x] Create main page
 - [x] Create deck learning page
 
-## Second Iteration
+## Iteration 2
 
 ### Backend
 
@@ -32,10 +32,8 @@
 
 - [x] Create mock deck.
 - [x] Create page for edit deck and edit playlist
-- [ ] On edit playlist. Make possible to add cards from deck to playlist.
-- [ ] Create card for displaying `DeckItemContent`
 
-## Third Iteration
+## Iteration 3
 
 ### Backend
 
@@ -47,7 +45,7 @@
 - [x] Display list of decks on main page
 - [x] Display list of playlist on main page
 
-## Fourth Iteration
+## Iteration 4
 
 ## Backend
 
@@ -56,3 +54,9 @@
 - [x] Create local deck.
 - [x] Create local playlist from deck.
 - [x] On `PlaylistView` added column `Success rate`.
+- [ ] Add group actions in `KTable`.
+- [ ] Add prop. Pass component in body cell `KTable`.
+- [ ] On edit playlist. Add group add to `added_items`.
+- [ ] On edit playlist. Add group action to add `deleted_items`.
+- [ ] Add action to move from `added_items` to `deleted_items`.
+- [ ] Create card for displaying `DeckItemContent`.
