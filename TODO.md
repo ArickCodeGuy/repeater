@@ -39,8 +39,8 @@
 
 ### Backend
 
-- [ ] GET `/api/v1/deck/full/:id` returns `DeckFullDto` by id
-- [ ] GET `/api/v1/deck/list?ids=1,2,3` returns `DeckDto[]`
+- [x] GET `/api/v1/deck/full/:id` returns `DeckFullDto` by id
+- [x] GET `/api/v1/deck/list?ids=1,2,3` returns `DeckDto[]`
 
 ### Frontend
 

@@ -51,6 +51,8 @@ All routes are under `/api/v1`.
 | POST   | `/api/v1/deck/create`  | Bearer | Body `DeckCreateDto`, all items `id: -1`. Returns `DeckFullDto` |
 | POST   | `/api/v1/deck/update`  | Bearer | Body `DeckUpdateDto`, returns `DeckFullDto` (see below)  |
 | DELETE | `/api/v1/deck/delete/{id}` | Bearer | Deletes the deck and its items. `204`; `403` if not the owner, `404` if missing |
+| GET    | `/api/v1/deck/full/{id}` | —    | `DeckFullDto` (deck + items ordered by id). `404` if missing |
+| GET    | `/api/v1/deck/list?ids=1,2,3` | — | `DeckDto[]` (no items) in the order of `ids`; missing ids skipped. Up to 500 ids |
 
 `/deck/update`:
 
