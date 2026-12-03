@@ -48,10 +48,10 @@ In middle should display question in a card (similar to duolingo guess the word 
 
 - Right. Go to next item. Mark as correct.
 - Left. Go next. Mark as incorrect.
-- Down. Show answer.
-- Up. Go back to main page.
-- At top left corner 2 actions.
-  - Go to back page
+- Up. Show answer.
+- Down. Go back to main page.
+- At top left corner actions:
+  - Go to main page
   - Go back to previous or next card
   - Delete item from deck
 
@@ -75,13 +75,13 @@ Table items:
 - name
 - description
 
-Added items:
+Added items table:
 
 - id
 - question
 - answer
 
-Deleted items:
+Deleted items table:
 
 - id
 - question
