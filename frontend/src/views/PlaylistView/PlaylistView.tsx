@@ -4,8 +4,8 @@ import { useState, type CSSProperties } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
-import { playlistsMock } from '../../mocks/playlists';
-import { localDecksMock } from '../../mocks/localDecks';
+import { findLocalDeck } from '../../storage/localDecksStorage';
+import { findPlaylist } from '../../storage/playlistsStorage';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
 import './styles.scss';
@@ -13,8 +13,7 @@ import './styles.scss';
 /** `/playlist/:id`: playlist fields, link to its deck, added and deleted cards */
 export function PlaylistView() {
   const { id } = useParams<'id'>();
-  // TODO: read `Playlist`s from localStorage instead of the mock
-  const playlist = playlistsMock.find((d) => String(d.id) === id);
+  const playlist = findPlaylist(id);
 
   return (
     <DefaultLayout>
@@ -34,8 +33,7 @@ function PlaylistForm({ playlist }: { playlist: Playlist }) {
   const [name, setName] = useState(playlist.name);
   const [description, setDescription] = useState(playlist.description);
 
-  // TODO: read `LocalDecks` from localStorage instead of the mock
-  const deck = localDecksMock.find((d) => d.id === playlist.deck_id);
+  const deck = findLocalDeck(playlist.deck_id);
   const addedItems = getDeckItemsByIds(deck, playlist.items);
   const deletedItems = getDeckItemsByIds(deck, playlist.deleted_items);
 

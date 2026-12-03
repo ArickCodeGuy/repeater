@@ -1,9 +1,10 @@
-import { DeckItemContentString, shuffleByHardness } from '@repeater/shared';
+import { DeckItemContentString } from '@repeater/shared';
 import { useRef, useState } from 'react';
+import { useParams } from 'react-router-dom';
 import { DeckPlayCard } from '../../components/DeckPlayCard/DeckPlayCard';
 import { useDirectionInput } from '../../hooks/useDirectionInput';
-import { playlistMock } from '../../mocks/playlists';
-import { localDecksMock } from '../../mocks/localDecks';
+import { readLocalDecks } from '../../storage/localDecksStorage';
+import { findPlaylist } from '../../storage/playlistsStorage';
 import { getPlaylistItems } from '../../utils/getPlaylistItems';
 import { parseDeckItemContent } from '../../utils/parseDeckItemContent';
 import './styles.scss';
@@ -13,12 +14,11 @@ const EMPTY_CONTENT = new DeckItemContentString('');
 
 export function DeckPlay() {
   const ref = useRef<HTMLDivElement>(null);
-  // TODO: read `Playlist` / `LocalDecks` from localStorage instead of mocks.
-  // Order is picked once per visit: hardest cards first, shuffled inside each hardness bucket.
+  const { id } = useParams<'id'>();
+  // Played in the saved order. "Shuffle and play" on the main page reorders it first
   const [items] = useState(() => {
-    const playlist = structuredClone(playlistMock);
-    shuffleByHardness(playlist);
-    return getPlaylistItems(playlist, localDecksMock);
+    const playlist = findPlaylist(id);
+    return playlist ? getPlaylistItems(playlist, readLocalDecks()) : [];
   });
   /** Index in `items`. `items.length` is the empty card after the last one */
   const [index, setIndex] = useState(0);

@@ -1,0 +1,80 @@
+.ListCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 110px;
+  padding: 14px 16px;
+  border-radius: var(--block-roundness);
+  background-color: var(--block-color);
+  border: 1px solid rgba(var(--rgba-contrast), 0.15);
+  transition: transform 0.15s, border-color 0.15s;
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(-2px);
+    border-color: rgba(var(--rgba-contrast), 0.4);
+  }
+
+  .ListCard-link {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    /* Stretched link: the whole card is clickable. Above the description
+       (its opacity puts it in its own layer), below the actions */
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      border-radius: inherit;
+    }
+
+    &:focus-visible {
+      outline: none;
+      &::after {
+        outline: 2px solid var(--contrast);
+      }
+    }
+  }
+
+  .ListCard-description {
+    margin: 0;
+    opacity: 0.7;
+    font-size: 0.9rem;
+  }
+
+  .ListCard-actions {
+    /* Above the stretched link */
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 6px;
+    margin-top: auto;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+.ListCard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 12px 0 28px;
+}
+
+.ListCard-empty {
+  margin: 12px 0 28px;
+  opacity: 0.6;
+}

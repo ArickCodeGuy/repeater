@@ -44,5 +44,5 @@
 
 ### Frontend
 
-- [ ] Display list of decks on main page
-- [ ] Display list of playlist on main page
+- [x] Display list of decks on main page
+- [x] Display list of playlist on main page
