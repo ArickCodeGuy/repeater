@@ -1,6 +1,6 @@
 import { store } from '../../store/store';
 import { alertShown, type Alert } from '../../store/alerts';
-import { AuthError } from '../../api/authController';
+import { ApiError, DEFAULT_ERROR_MESSAGES } from '../../api/ApiError';
 
 type ShowAlertOptions = {
   title?: string;
@@ -32,13 +32,7 @@ export function showErrorAlert(options: ShowAlertOptions): void {
   show('ERROR', options);
 }
 
-/**
- * Text for a failed request: the API's own message for known errors,
- * a generic one for network failures (`fetch` throws a `TypeError`)
- */
+/** Text for a failed request: `ApiError`'s message, a generic one for anything else */
 export function errorToMessage(err: unknown): string {
-  if (err instanceof AuthError) {
-    return err.message;
-  }
-  return 'Could not reach the server';
+  return err instanceof ApiError ? err.message : DEFAULT_ERROR_MESSAGES[0];
 }

@@ -13,6 +13,7 @@
   "dependencies": {
     "@repeater/shared": "workspace:*",
     "@reduxjs/toolkit": "^2.11.2",
+    "axios": "^1.22.0",
     "figmaclone-uikit": "file:figmaclone-uikit-0.0.19.tgz",
     "openapi-typescript": "^7.13.0",
     "react": "^19.2.4",

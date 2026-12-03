@@ -1,7 +1,8 @@
 import { configureStore, createListenerMiddleware } from '@reduxjs/toolkit';
 import popupReducer, { type PopupStore } from './popup';
-import authReducer, { type AuthStore } from './auth';
-import { setTokenSource, writeToken } from '../api/authController';
+import authReducer, { loggedOut, type AuthStore } from './auth';
+import { setTokenSource, setUnauthorizedHandler } from '../api/http';
+import { writeToken } from '../api/tokenStorage';
 import alertsReducer, { type AlertsStore } from './alerts';
 
 export type StoreState = {
@@ -25,6 +26,8 @@ export const store = configureStore({
     alerts: alertsReducer,
     auth: authReducer,
   },
+  // Without this the listener above never runs and the token is not saved
+  middleware: (getDefault) => getDefault().prepend(persistence.middleware),
 });
 
 // Keeps the explicit `StoreState` shape in sync with the reducers above
@@ -33,3 +36,4 @@ store.getState() satisfies StoreState;
 export type AppDispatch = typeof store.dispatch;
 
 setTokenSource(() => store.getState().auth.token);
+setUnauthorizedHandler(() => store.dispatch(loggedOut()));

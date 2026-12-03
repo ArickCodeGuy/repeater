@@ -3,12 +3,12 @@ import type { Playlist } from '../playlist.js';
 type ItemStat = Playlist['stats']['item_stats'][number];
 
 /**
- * Bucket index `0..bucketCount-1` for `hardness = success_count / total_count`.
- * Bucket `i` covers `[i / bucketCount, (i + 1) / bucketCount)`; hardness `1` goes to the last one.
- * No stats or `total_count === 0` means hardness `0`.
+ * Bucket index `0..bucketCount-1` for success rate `success_count / total_count`.
+ * Bucket `i` covers `[i / bucketCount, (i + 1) / bucketCount)`; success rate `1` goes to the last one.
+ * No stats or `total_count === 0` means success rate `0`.
  * Uses integer math, so e.g. `3 / 10` always lands in bucket `3`.
  */
-export const getHardnessBucket = (
+export const getSuccessBucket = (
   stat: ItemStat | undefined,
   bucketCount = 10,
 ): number => {

@@ -1,9 +1,14 @@
 import { KTitle } from 'figmaclone-uikit';
 import { DeckList } from '../../components/DeckList/DeckList';
 import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
+import { useNavigate } from 'react-router-dom';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
+import { replaceRouteParams } from '../../router/replaceRouteParams';
+import { NEW_ID } from '../../utils/newId';
 
 export function HomeView() {
+  const navigate = useNavigate();
+
   return (
     <DefaultLayout>
       <section className="section">
@@ -14,7 +19,16 @@ export function HomeView() {
               <PlaylistList />
             </div>
             <div className="kcol-12">
-              <KTitle children="Decks" />
+              <KTitle
+                children="Decks"
+                actions={[
+                  {
+                    // New deck
+                    iconLeft: 'plus',
+                    onClick: () => navigate(replaceRouteParams('DECK', { id: NEW_ID })),
+                  },
+                ]}
+              />
               <DeckList />
             </div>
           </div>

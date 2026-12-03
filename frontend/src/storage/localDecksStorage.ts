@@ -1,5 +1,6 @@
 import type { DeckFullDto, LocalDecks } from '@repeater/shared';
 import { localDecksMock } from '../mocks/localDecks';
+import { getNextLocalDeckId } from '../utils/getNextLocalDeckId';
 import { readStorage } from '../utils/readStorage';
 import { replaceById } from '../utils/replaceById';
 import { writeStorage } from '../utils/writeStorage';
@@ -16,8 +17,30 @@ export function writeLocalDecks(decks: LocalDecks): boolean {
   return writeStorage(LOCAL_DECKS_KEY, decks);
 }
 
-export function findLocalDeck(id: string | number | undefined): DeckFullDto | undefined {
+export function findLocalDeck(
+  id: string | number | undefined,
+): DeckFullDto | undefined {
   return readLocalDecks().find((deck) => String(deck.id) === String(id));
+}
+
+/** Saves a new local deck (no items) under the next free negative id */
+export function addLocalDeck(name: string, description: string): DeckFullDto {
+  const decks = readLocalDecks();
+  const deck: DeckFullDto = {
+    id: getNextLocalDeckId(decks),
+    name,
+    description,
+    version: 1,
+    user_id: null,
+    items: [],
+  };
+  writeLocalDecks([...decks, deck]);
+  return deck;
+}
+
+/** Puts `deck` in place of the stored deck `oldId` (e.g. a published local deck got a server id) */
+export function replaceLocalDeck(oldId: number, deck: DeckFullDto): void {
+  writeLocalDecks(readLocalDecks().map((d) => (d.id === oldId ? deck : d)));
 }
 
 /** Replaces the stored deck with the same `id` (or adds it). Returns the new list */

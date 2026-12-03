@@ -1,5 +1,5 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
-import { readToken } from '../api/authController';
+import { readToken } from '../api/tokenStorage';
 
 export type AuthStore = {
   /** JWT token, `null` when logged out. Written to localStorage by the listener in `store.ts` */

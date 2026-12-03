@@ -5,6 +5,12 @@
   padding-top: 20px;
   padding-bottom: 20px;
 
+  .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
   .deck-link a {
     color: inherit;
     text-decoration: underline;

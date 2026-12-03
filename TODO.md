@@ -46,3 +46,13 @@
 
 - [x] Display list of decks on main page
 - [x] Display list of playlist on main page
+
+## Fourth Iteration
+
+## Backend
+
+## Frontend
+
+- [x] Create local deck.
+- [x] Create local playlist from deck.
+- [x] On `PlaylistView` added column `Success rate`.

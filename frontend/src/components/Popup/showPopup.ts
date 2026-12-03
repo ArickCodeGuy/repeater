@@ -20,6 +20,11 @@ export function showLoginPopup(): void {
   openPopup('login', {});
 }
 
+/** Asks to confirm, then deletes playlist `id` */
+export function showDeletePlaylistPopup(id: number, name: string): void {
+  openPopup('deletePlaylist', { id, name });
+}
+
 export function closePopup(): void {
   store.dispatch(popupClosed());
 }

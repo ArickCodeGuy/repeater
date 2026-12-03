@@ -9,14 +9,34 @@ const HEAD: KTableHead<DeckItemsTableColumn> = [
   { key: 'answer', content: 'Answer' },
 ];
 
+const SUCCESS_HEAD: KTableHead<DeckItemsTableColumn> = [
+  ...HEAD,
+  { key: 'success', content: 'Success rate' },
+];
+
 const toText = (json: string) => deckItemContentToText(parseDeckItemContent(json));
 
-/** `DeckItem`s as a table: id, question and answer as text */
-export function DeckItemsTable({ items }: DeckItemsTableProps) {
+/**
+ * `DeckItem`s as a table: id, question and answer as text, optionally success rate.
+ * Never practiced cards have an empty success rate, sorted last.
+ */
+export function DeckItemsTable({ items, successRates }: DeckItemsTableProps) {
   const body: KTableBody<DeckItemsTableColumn> = items.map((item) => ({
     key: String(item.id),
-    content: { id: item.id, question: toText(item.question), answer: toText(item.answer) },
+    content: {
+      id: item.id,
+      question: toText(item.question),
+      answer: toText(item.answer),
+      success: successRates?.get(item.id) ?? null,
+    },
   }));
 
-  return <KTable head={HEAD} body={body} pageSize={20} emptyText="No cards yet" />;
+  return (
+    <KTable
+      head={successRates ? SUCCESS_HEAD : HEAD}
+      body={body}
+      pageSize={20}
+      emptyText="No cards yet"
+    />
+  );
 }

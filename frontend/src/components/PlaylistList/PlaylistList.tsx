@@ -1,11 +1,10 @@
-import { useState } from 'react';
-import { readPlaylists } from '../../storage/playlistsStorage';
+import { useStoredPlaylists } from '../../hooks/useStoredPlaylists';
 import { PlaylistCard } from '../PlaylistCard/PlaylistCard';
 import '../ListCard/styles.scss';
 
 /** Playlists saved in localStorage */
 export function PlaylistList() {
-  const [playlists] = useState(readPlaylists);
+  const playlists = useStoredPlaylists();
 
   if (!playlists.length) {
     return <p className="ListCard-empty">No playlists yet</p>;

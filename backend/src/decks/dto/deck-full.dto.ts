@@ -31,6 +31,9 @@ export class DeckDto implements DeckDtoType {
 }
 
 export class DeckFullDto extends DeckDto implements DeckFullDtoType {
+  @ApiProperty({ example: 1, description: 'Owner' })
+  user_id: number;
+
   @ApiProperty({ type: [DeckItemDto] })
   items: DeckItemDto[];
 }

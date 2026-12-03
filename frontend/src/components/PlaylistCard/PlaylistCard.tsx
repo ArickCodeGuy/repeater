@@ -1,8 +1,9 @@
-import { shuffleByHardness } from '@repeater/shared';
+import { shuffleBySuccess } from '@repeater/shared';
 import { useNavigate } from 'react-router-dom';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { savePlaylist } from '../../storage/playlistsStorage';
 import { ListCard } from '../ListCard/ListCard';
+import { showDeletePlaylistPopup } from '../Popup/showPopup';
 import type { PlaylistCardProps } from './types';
 
 /** Card click plays the playlist in its saved order */
@@ -10,10 +11,10 @@ export function PlaylistCard({ playlist }: PlaylistCardProps) {
   const navigate = useNavigate();
   const gameUrl = replaceRouteParams('GAME', { id: playlist.id });
 
-  /** Hardest cards first, shuffled inside each hardness bucket. Saved, then played */
+  /** Least successful cards first, shuffled inside each success-rate bucket. Saved, then played */
   const shuffleAndPlay = () => {
     const shuffled = structuredClone(playlist);
-    shuffleByHardness(shuffled);
+    shuffleBySuccess(shuffled);
     savePlaylist(shuffled);
     navigate(gameUrl);
   };
@@ -27,9 +28,15 @@ export function PlaylistCard({ playlist }: PlaylistCardProps) {
         {
           label: 'View playlist',
           icon: 'eye',
-          onClick: () => navigate(replaceRouteParams('PLAYLIST', { id: playlist.id })),
+          onClick: () =>
+            navigate(replaceRouteParams('PLAYLIST', { id: playlist.id })),
         },
         { label: 'Shuffle and play', icon: 'shuffle', onClick: shuffleAndPlay },
+        {
+          label: 'Delete playlist',
+          icon: 'trash',
+          onClick: () => showDeletePlaylistPopup(playlist.id, playlist.name),
+        },
       ]}
     />
   );

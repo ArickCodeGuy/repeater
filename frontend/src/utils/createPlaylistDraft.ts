@@ -1,0 +1,15 @@
+import type { DeckFullDto, Playlist } from '@repeater/shared';
+import { NEW_ID } from './newId';
+
+/** New, unsaved playlist of `deck`: deck's name and description, no cards, no stats */
+export function createPlaylistDraft(deck: DeckFullDto): Playlist {
+  return {
+    id: NEW_ID,
+    name: deck.name,
+    description: deck.description,
+    deck_id: deck.id,
+    items: [],
+    deleted_items: [],
+    stats: { item_stats: [] },
+  };
+}

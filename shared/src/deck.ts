@@ -28,6 +28,8 @@ export type DeckDto = Pick<Deck, 'id' | 'name' | 'description' | 'version'>;
 export type DeckItemDto = Pick<DeckItem, 'id' | 'question' | 'answer'>;
 
 export type DeckFullDto = DeckDto & {
+  /** Owner. `null` for local decks that were never published */
+  user_id: Deck['user_id'] | null;
   items: DeckItemDto[];
 };
 

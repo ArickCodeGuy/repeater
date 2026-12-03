@@ -14,8 +14,8 @@ const [france, japan, italy, germany, spain, canada, australia, brazil, , turkey
 
 /**
  * Mock of `Playlist`: 8 cards drawn from `capitalsDeckMock` (of 12).
- * `germany` was deleted by the user. Stats cover several hardness buckets;
- * cards without stats count as hardness `0`.
+ * `germany` was deleted by the user. Stats cover several success-rate buckets;
+ * cards without stats count as success rate `0`.
  */
 export const playlistMock: Playlist = {
   id: 1,
