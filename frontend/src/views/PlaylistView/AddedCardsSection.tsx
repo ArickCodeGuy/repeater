@@ -1,0 +1,70 @@
+import type { Playlist } from '@repeater/shared';
+import { KTitle } from 'figmaclone-uikit';
+import { useState } from 'react';
+import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
+import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
+import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
+import { getSuccessRate } from '../../utils/getSuccessRate';
+import type { usePlaylistForm } from './usePlaylistForm';
+
+type AddedCardsSectionProps = {
+  playlist: Playlist;
+  form: ReturnType<typeof usePlaylistForm>;
+};
+
+/** "Added cards": title actions, table with success rates and row actions, "Add from table" popup */
+export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
+  const [isAddShown, setAddShown] = useState(false);
+
+  const addedItems = getDeckItemsByIds(form.deck, form.items);
+  const stats = new Map(
+    playlist.stats.item_stats.map((stat) => [stat.id, stat]),
+  );
+  const successRates = new Map(
+    addedItems.map((item) => [item.id, getSuccessRate(stats.get(item.id))]),
+  );
+
+  return (
+    <>
+      <KTitle
+        actions={[
+          { iconLeft: 'trash', title: 'Remove All', onClick: form.removeAll },
+          {
+            iconLeft: 'table-list',
+            title: 'Add from table',
+            onClick: () => setAddShown(true),
+          },
+          { iconLeft: 'square-plus', title: 'Add all', onClick: form.addAll },
+        ]}
+      >
+        Added cards ({addedItems.length})
+      </KTitle>
+      <DeckItemsTable
+        items={addedItems}
+        successRates={successRates}
+        tableProps={{
+          actions: [
+            {
+              icon: 'circle-minus',
+              title: 'Remove item',
+              action: (row) => form.removeItem(Number(row.key)),
+            },
+            {
+              icon: 'ban',
+              title: 'Move to "Deleted cards"',
+              action: (row) => form.moveToDeleted(Number(row.key)),
+            },
+          ],
+        }}
+      />
+      <AddFromDeckPopup
+        isShown={isAddShown}
+        close={() => setAddShown(false)}
+        deck={form.deck}
+        items={form.items}
+        deletedItems={form.deletedItems}
+        onAdd={form.addFromTable}
+      />
+    </>
+  );
+}
