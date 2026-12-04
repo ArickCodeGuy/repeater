@@ -61,8 +61,7 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
       </div>
       <KTitle
         actions={[
-          // Add all
-          { iconLeft: 'square-plus', onClick: addAll },
+          { iconLeft: 'square-plus', title: 'Add all', onClick: addAll },
         ]}
       >
         Added cards ({addedItems.length})

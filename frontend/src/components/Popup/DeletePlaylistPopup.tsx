@@ -24,7 +24,7 @@ export function DeletePlaylistPopup({
         The deck stays.
       </p>
       <div className="actions">
-        <KButton presetStyle="SECONDARY" onClick={closePopup}>
+        <KButton presetStyle="SECONDARY" autoFocus onClick={closePopup}>
           Cancel
         </KButton>
         <KButton iconLeft="trash" onClick={confirm}>
