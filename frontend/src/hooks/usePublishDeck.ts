@@ -24,7 +24,12 @@ async function sendDeck(
 ): Promise<DeckFullDto> {
   const { id, name, description } = deck;
   if (isOwnDeck(deck, userId)) {
-    return deckController.update({ id, name, description });
+    // Cards created on this device have negative ids: the server creates them
+    const items = deck.items.map((item) => ({
+      ...item,
+      id: item.id < 0 ? NEW_DECK_ITEM_ID : item.id,
+    }));
+    return deckController.update({ id, name, description, items });
   }
 
   const items = deck.items.map(({ question, answer }) => ({
@@ -44,28 +49,29 @@ export function usePublishDeck() {
   const userId = useCurrentUserId();
   const [publishing, setPublishing] = useState(false);
 
-  const publish = async (deck: DeckFullDto) => {
+  /** Resolves with the published deck, or `null` if publishing failed */
+  const publish = async (deck: DeckFullDto): Promise<DeckFullDto | null> => {
     setPublishing(true);
     saveLocalDeck(deck); // Keep unsaved edits even if publishing fails
     try {
       const published = await sendDeck(deck, userId);
-      if (published.id !== deck.id) {
-        replaceLocalDeck(deck.id, published);
-        writePlaylists(remapPlaylistsToDeck(readPlaylists(), deck, published));
-      } else {
-        saveLocalDeck(published);
-      }
+      if (published.id !== deck.id) replaceLocalDeck(deck.id, published);
+      else saveLocalDeck(published);
+      // Item ids may have changed: new deck, or cards created on this device
+      writePlaylists(remapPlaylistsToDeck(readPlaylists(), deck, published));
       showSuccessAlert({
         title: `"${published.name}" published (version ${published.version})`,
       });
       if (published.id !== deck.id) {
         navigate(replaceRouteParams('DECK', { id: published.id }));
       }
+      return published;
     } catch (err) {
       showErrorAlert({
         title: 'Could not publish the deck',
         content: errorToMessage(err),
       });
+      return null;
     } finally {
       setPublishing(false);
     }

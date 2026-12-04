@@ -1,0 +1,10 @@
+.DeckItemContentEdit {
+  display: grid;
+  gap: 10px;
+
+  .unsupported {
+    align-self: center;
+    opacity: 0.6;
+    font-style: italic;
+  }
+}

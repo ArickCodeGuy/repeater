@@ -2,3 +2,4 @@
 - Always put types in `types.ts`: types used by both frontend and backend in `shared/src/types.ts` (imported as `@repeater/shared`), app-only types in that app's `src/types.ts`.
 - Try to keep file size small (less then 100 lines). Decompose into smaller files or components if possible.
 - Always use `pnpm` for package manager.
+- 2 spaces instead of tabs

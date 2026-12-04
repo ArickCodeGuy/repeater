@@ -23,8 +23,12 @@ export function findLocalDeck(
   return readLocalDecks().find((deck) => String(deck.id) === String(id));
 }
 
-/** Saves a new local deck (no items) under the next free negative id */
-export function addLocalDeck(name: string, description: string): DeckFullDto {
+/** Saves a new local deck under the next free negative id */
+export function addLocalDeck(
+  name: string,
+  description: string,
+  items: DeckFullDto['items'] = [],
+): DeckFullDto {
   const decks = readLocalDecks();
   const deck: DeckFullDto = {
     id: getNextLocalDeckId(decks),
@@ -32,7 +36,7 @@ export function addLocalDeck(name: string, description: string): DeckFullDto {
     description,
     version: 1,
     user_id: null,
-    items: [],
+    items,
   };
   writeLocalDecks([...decks, deck]);
   return deck;

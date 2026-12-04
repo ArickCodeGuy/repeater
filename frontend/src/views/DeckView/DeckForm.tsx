@@ -2,20 +2,13 @@ import type { DeckFullDto } from '@repeater/shared';
 import { KButton, KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
 import { useSelector } from 'react-redux';
-import { useNavigate } from 'react-router-dom';
-import { showSuccessAlert } from '../../components/Alert/showAlert';
+import { CreateCardPopup } from '../../components/CreateCardPopup/CreateCardPopup';
 import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { useCurrentUserId } from '../../hooks/useCurrentUserId';
-import { usePublishDeck } from '../../hooks/usePublishDeck';
-import { replaceRouteParams } from '../../router/replaceRouteParams';
-import {
-  addLocalDeck,
-  findLocalDeck,
-  saveLocalDeck,
-} from '../../storage/localDecksStorage';
 import { selectIsLoggedIn } from '../../store/auth';
 import { isOwnDeck } from '../../utils/isOwnDeck';
+import { useDeckForm } from './useDeckForm';
 
 type DeckFormProps = {
   deck: DeckFullDto;
@@ -24,29 +17,20 @@ type DeckFormProps = {
 };
 
 export function DeckForm({ deck, isCreate }: DeckFormProps) {
-  const navigate = useNavigate();
   const isLoggedIn = useSelector(selectIsLoggedIn);
   const userId = useCurrentUserId();
-  const { publish, publishing } = usePublishDeck();
-  const [name, setName] = useState(deck.name);
-  const [description, setDescription] = useState(deck.description);
-
-  /** Stored deck with the form's values. Read again: it may have changed since the page opened */
-  const edited = (): DeckFullDto => ({
-    ...(findLocalDeck(deck.id) ?? deck),
+  const {
     name,
+    setName,
     description,
-  });
-
-  const save = () => {
-    if (isCreate) {
-      const created = addLocalDeck(name.trim(), description);
-      navigate(replaceRouteParams('DECK', { id: created.id }));
-    } else {
-      saveLocalDeck(edited());
-    }
-    showSuccessAlert({ title: 'Deck saved' });
-  };
+    setDescription,
+    items,
+    addCard,
+    publishEdited,
+    publishing,
+    save,
+  } = useDeckForm(deck, isCreate);
+  const [isCreateCardShown, setCreateCardShown] = useState(false);
 
   const actions = (
     <div className="form-actions">
@@ -65,7 +49,7 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
                 ? 'Update your published deck'
                 : 'Publish as your new deck'
           }
-          onClick={() => void publish(edited())}
+          onClick={() => void publishEdited()}
         >
           Publish
         </KButton>
@@ -83,9 +67,24 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
         onNameChange={setName}
         onDescriptionChange={setDescription}
       />
-      <KTitle>Cards ({deck.items.length})</KTitle>
-      <DeckItemsTable items={deck.items} />
+      <KTitle
+        actions={[
+          {
+            iconLeft: 'plus',
+            title: 'Create new card',
+            onClick: () => setCreateCardShown(true),
+          },
+        ]}
+      >
+        Cards ({items.length})
+      </KTitle>
+      <DeckItemsTable items={items} />
       {actions}
+      <CreateCardPopup
+        isShown={isCreateCardShown}
+        close={() => setCreateCardShown(false)}
+        onCreate={addCard}
+      />
     </>
   );
 }

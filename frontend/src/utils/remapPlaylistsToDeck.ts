@@ -1,8 +1,9 @@
 import type { DeckFullDto, Playlist } from '@repeater/shared';
+import { matchPublishedItemIds } from './matchPublishedItemIds';
 
 /**
- * Playlists of `oldDeck` moved to `newDeck` (same deck under a new id, e.g. after publishing).
- * Item ids are matched by position: the server keeps the order of created items.
+ * Playlists of `oldDeck` moved to `newDeck`: the same deck after publishing,
+ * possibly under a new id and with new item ids (see `matchPublishedItemIds`).
  * Other playlists are returned unchanged.
  */
 export function remapPlaylistsToDeck(
@@ -10,7 +11,7 @@ export function remapPlaylistsToDeck(
   oldDeck: DeckFullDto,
   newDeck: DeckFullDto,
 ): Playlist[] {
-  const itemIds = new Map(oldDeck.items.map((item, i) => [item.id, newDeck.items[i]?.id]));
+  const itemIds = matchPublishedItemIds(oldDeck, newDeck);
   const mapIds = (ids: number[]) => ids.flatMap((id) => itemIds.get(id) ?? []);
 
   return playlists.map((playlist) =>

@@ -56,7 +56,7 @@
 - [x] On `PlaylistView` added column `Success rate`.
 - [x] Add group actions in `KTable`.
 - [x] Add action to move from `added_items` to `deleted_items`.
+- [x] Create card for displaying `DeckItemContent` (`DeckItemContentEdit`).
 - [ ] Add prop. Pass component in body cell `KTable`.
 - [ ] On edit playlist. Add group add to `added_items`.
 - [ ] On edit playlist. Add group action to add `deleted_items`.
-- [ ] Create card for displaying `DeckItemContent`.

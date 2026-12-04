@@ -1,0 +1,21 @@
+// `.KModal` has a fixed 500px height: fit the content instead
+.KModal.CreateCardPopup {
+  width: min(560px, 95vw);
+  height: auto;
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.CreateCardPopup {
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+}
