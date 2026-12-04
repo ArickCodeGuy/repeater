@@ -54,7 +54,7 @@
 - [x] Create local deck.
 - [x] Create local playlist from deck.
 - [x] On `PlaylistView` added column `Success rate`.
-- [ ] Add group actions in `KTable`.
+- [x] Add group actions in `KTable`.
 - [ ] Add prop. Pass component in body cell `KTable`.
 - [ ] On edit playlist. Add group add to `added_items`.
 - [ ] On edit playlist. Add group action to add `deleted_items`.

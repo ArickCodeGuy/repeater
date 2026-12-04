@@ -12,7 +12,9 @@ import {
   findPlaylist,
   savePlaylist,
 } from '../../storage/playlistsStorage';
+import { filterNewItemIds } from '../../utils/filterNewItemIds';
 import { getAddableItemIds } from '../../utils/getAddableItemIds';
+import { pluralizeCards } from '../../utils/pluralizeCards';
 
 /** State and actions of `PlaylistForm`. Changes are stored only on `save` */
 export function usePlaylistForm(playlist: Playlist, isCreate: boolean) {
@@ -31,6 +33,30 @@ export function usePlaylistForm(playlist: Playlist, isCreate: boolean) {
       return;
     }
     setItems([...items, ...toAdd]);
+  };
+
+  const removeAll = () => {
+    setItems([]);
+  };
+
+  /**
+   * Adds the cards `ids` picked in the "Add from table" popup.
+   * Already added and deleted cards are skipped; shows how many were added
+   */
+  const addFromTable = (ids: number[]) => {
+    const toAdd = filterNewItemIds(ids, items, playlist.deleted_items);
+    const skipped = ids.length - toAdd.length;
+    const skippedText = `${pluralizeCards(skipped)} already added or deleted`;
+
+    if (!toAdd.length) {
+      showWarningAlert({ title: 'No new cards added', content: skippedText });
+      return;
+    }
+    setItems([...items, ...toAdd]);
+    showSuccessAlert({
+      title: `Added ${pluralizeCards(toAdd.length)}`,
+      content: skipped ? `${skippedText}, skipped` : undefined,
+    });
   };
 
   const save = () => {
@@ -62,6 +88,8 @@ export function usePlaylistForm(playlist: Playlist, isCreate: boolean) {
     setDescription,
     items,
     addAll,
+    removeAll,
+    addFromTable,
     save,
   };
 }

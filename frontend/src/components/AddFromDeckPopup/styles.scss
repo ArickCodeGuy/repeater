@@ -1,0 +1,10 @@
+.AddFromDeckPopup {
+  width: min(760px, 95vw);
+  max-height: 90vh;
+  overflow: auto;
+
+  .hint {
+    margin: 0 0 12px;
+    opacity: 0.7;
+  }
+}

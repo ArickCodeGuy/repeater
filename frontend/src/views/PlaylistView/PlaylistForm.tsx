@@ -1,6 +1,8 @@
 import type { Playlist } from '@repeater/shared';
 import { KButton, KTitle } from 'figmaclone-uikit';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
 import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
@@ -23,8 +25,11 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
     setDescription,
     items,
     addAll,
+    removeAll,
+    addFromTable,
     save,
   } = usePlaylistForm(playlist, isCreate);
+  const [isAddShown, setAddShown] = useState(false);
 
   const addedItems = getDeckItemsByIds(deck, items);
   const deletedItems = getDeckItemsByIds(deck, playlist.deleted_items);
@@ -61,6 +66,16 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
       </div>
       <KTitle
         actions={[
+          {
+            iconLeft: 'trash',
+            title: 'Remove All',
+            onClick: removeAll,
+          },
+          {
+            iconLeft: 'table-list',
+            title: 'Add from table',
+            onClick: () => setAddShown(true),
+          },
           { iconLeft: 'square-plus', title: 'Add all', onClick: addAll },
         ]}
       >
@@ -70,6 +85,14 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
       <KTitle>Deleted cards ({deletedItems.length})</KTitle>
       <DeckItemsTable items={deletedItems} />
       {actions}
+      <AddFromDeckPopup
+        isShown={isAddShown}
+        close={() => setAddShown(false)}
+        deck={deck}
+        items={items}
+        deletedItems={playlist.deleted_items}
+        onAdd={addFromTable}
+      />
     </>
   );
 }
