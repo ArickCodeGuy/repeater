@@ -24,6 +24,7 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
     setDescription,
     items,
     addCard,
+    updateItem,
     deleteItems,
     publishEdited,
     publishing,
@@ -37,7 +38,7 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
         disabled={!name.trim()}
         onClick={save}
       >
-        {isCreate ? 'Create' : 'Save'}
+        {isCreate ? 'Create' : 'Save locally'}
       </KButton>
       {!isCreate && (
         <KButton
@@ -72,6 +73,7 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
       <DeckCardsSection
         items={items}
         addCard={addCard}
+        updateItem={updateItem}
         deleteItems={deleteItems}
       />
       {actions}

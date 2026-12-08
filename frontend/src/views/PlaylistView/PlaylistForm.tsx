@@ -19,8 +19,12 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
 
   const actions = (
     <div className="form-actions">
-      <KButton iconLeft="floppy-disk" disabled={!name.trim()} onClick={save}>
-        Save
+      <KButton
+        iconLeft={isCreate ? 'plus' : 'floppy-disk'}
+        disabled={!name.trim()}
+        onClick={save}
+      >
+        {isCreate ? 'Create' : 'Save locally'}
       </KButton>
     </div>
   );
@@ -37,7 +41,10 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
       />
       <div className="deck-link">
         Deck:{' '}
-        <Link to={replaceRouteParams('DECK', { id: playlist.deck_id })}>
+        <Link
+          to={replaceRouteParams('DECK', { id: playlist.deck_id })}
+          className="link"
+        >
           {deck ? deck.name : 'Not downloaded'} (#{playlist.deck_id})
         </Link>
       </div>

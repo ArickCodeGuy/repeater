@@ -5,20 +5,26 @@ import { CreateCardPopup } from '../../components/CreateCardPopup/CreateCardPopu
 import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
 import type { DeckItemsTableColumn } from '../../components/DeckItemsTable/types';
 import { useTableSelection } from '../../hooks/useTableSelection';
+import { useEditCard } from './useEditCard';
+
+type Id = DeckItemDto['id'];
 
 type DeckCardsSectionProps = {
   items: DeckItemDto[];
   addCard: (question: string, answer: string) => void;
-  deleteItems: (ids: DeckItemDto['id'][]) => void;
+  updateItem: (id: Id, question: string, answer: string) => void;
+  deleteItems: (ids: Id[]) => void;
 };
 
-/** "Cards": table with "Delete selected", "Create new card" popup */
+/** "Cards": table with row and group actions, new card and edit card popups */
 export function DeckCardsSection({
   items,
   addCard,
+  updateItem,
   deleteItems,
 }: DeckCardsSectionProps) {
   const [isCreateCardShown, setCreateCardShown] = useState(false);
+  const edit = useEditCard(items);
   const selection = useTableSelection<DeckItemsTableColumn>(
     items.map((item) => String(item.id)),
   );
@@ -39,6 +45,19 @@ export function DeckCardsSection({
       <DeckItemsTable
         items={items}
         tableProps={{
+          onRowDoubleClick: (row) => edit.open(Number(row.key)),
+          actions: [
+            {
+              icon: 'pen',
+              title: 'Edit item',
+              action: (row) => edit.open(Number(row.key)),
+            },
+            {
+              icon: 'trash',
+              title: 'Delete item',
+              action: (row) => deleteItems([Number(row.key)]),
+            },
+          ],
           selectable: true,
           selectedRows: selection.selectedRows,
           onSelectedRowsChange: selection.onSelectedRowsChange,
@@ -57,8 +76,19 @@ export function DeckCardsSection({
       <CreateCardPopup
         isShown={isCreateCardShown}
         close={() => setCreateCardShown(false)}
-        onCreate={addCard}
+        onSubmit={addCard}
       />
+      {edit.card && (
+        <CreateCardPopup
+          key={edit.key}
+          isShown={edit.isShown}
+          close={edit.close}
+          card={edit.card}
+          onSubmit={(question, answer) =>
+            edit.card && updateItem(edit.card.id, question, answer)
+          }
+        />
+      )}
     </>
   );
 }

@@ -31,7 +31,7 @@ export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
     items,
   });
 
-  const keepHint = `Press ${isCreate ? 'Create' : 'Save'} to keep it`;
+  const keepHint = `Press ${isCreate ? 'Create' : 'Save locally'} to keep it`;
 
   /**
    * New card with a temporary negative id; publishing creates it on the server.
@@ -41,6 +41,14 @@ export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
     const id = getNextLocalItemId([...deck.items, ...items]);
     setItems([...items, { id, question, answer }]);
     showSuccessAlert({ title: 'Card added', content: keepHint });
+  };
+
+  /** Changes both sides of card `id`; publishing updates it on the server */
+  const updateItem = (id: number, question: string, answer: string) => {
+    setItems(
+      items.map((it) => (it.id === id ? { ...it, question, answer } : it)),
+    );
+    showSuccessAlert({ title: 'Card updated', content: keepHint });
   };
 
   /** Removes cards from the deck; publishing deletes them on the server */
@@ -81,6 +89,7 @@ export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
     setDescription,
     items,
     addCard,
+    updateItem,
     deleteItems,
     publishEdited,
     publishing,

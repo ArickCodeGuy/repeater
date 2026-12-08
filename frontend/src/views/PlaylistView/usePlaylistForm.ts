@@ -34,7 +34,9 @@ export function usePlaylistForm(playlist: Playlist, isCreate: boolean) {
       // Read again: stats may have changed since the page opened
       savePlaylist({ ...(findPlaylist(playlist.id) ?? playlist), ...changes });
     }
-    showSuccessAlert({ title: 'Playlist saved' });
+    showSuccessAlert({
+      title: isCreate ? 'Playlist created' : 'Playlist saved',
+    });
   };
 
   return {
