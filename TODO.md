@@ -64,14 +64,30 @@
 
 ### Backend
 
+- [ ] Add tags to decks
+- [ ] Add search for tags, name, description
+- [ ] Add `is_public` boolean flag for decks
+- [ ] Add publish and unpublish endpoint for publishing and hiding decks
+
 ### Frontend
 
 - [x] Game page swipes animation
 - [x] Save and update stats locally
 - [x] Add final card on game finish with stats
 - [ ] Add header for play page
+  - [ ] Exit session (without save)
+  - [ ] Go to previous card (does not update stats)
+  - [ ] Go to next card (does not update stats)
+  - [ ] Session time on right
+- [ ] Add session time on game end card
 - [ ] Fix `KModal` flashing for 1 frame on page load
-- [ ] Add prop. Pass component in body cell `KTable`
 - [ ] Divide decks into online only and offline only.
 - [ ] Limit offline decks count to 5
 - [ ] Limit deck item count for deck to `1000`
+- [ ] Download deck as JSON
+- [ ] Creating deck from JSON
+
+## Backlog
+
+- [ ] Add prop. Pass component in body cell `KTable`
+- [ ] Create webapp from frontend
