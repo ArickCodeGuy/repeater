@@ -14,3 +14,52 @@
     touch-action: none;
   }
 }
+
+/* The top card and the next one share one grid cell: the next waits underneath */
+.GameView .stack {
+  display: grid;
+  width: 400px;
+  max-width: calc(100vw - 32px);
+
+  > * {
+    grid-area: 1 / 1;
+  }
+
+  .SwipeCard {
+    position: relative;
+    z-index: 1;
+    /* Tilts around a point below the card, like a card held at its bottom */
+    transform-origin: 50% 120%;
+    will-change: transform;
+  }
+
+  .next {
+    transition: transform 0.2s ease-out;
+  }
+
+  /* Red / green tint over the top card, faded in by the swipe distance */
+  .hint {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--block-roundness);
+    border: 3px solid;
+    pointer-events: none;
+
+    &.left {
+      border-color: #e5484d;
+      background: rgba(229, 72, 77, 0.18);
+    }
+
+    &.right {
+      border-color: #30a46c;
+      background: rgba(48, 164, 108, 0.18);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .SwipeCard,
+    .next {
+      transition: none !important;
+    }
+  }
+}
