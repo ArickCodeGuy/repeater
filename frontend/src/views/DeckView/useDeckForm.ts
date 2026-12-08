@@ -9,7 +9,10 @@ import {
   findLocalDeck,
   saveLocalDeck,
 } from '../../storage/localDecksStorage';
+import { readPlaylists, writePlaylists } from '../../storage/playlistsStorage';
+import { dropMissingPlaylistItems } from '../../utils/dropMissingPlaylistItems';
 import { getNextLocalItemId } from '../../utils/getNextLocalItemId';
+import { pluralizeCards } from '../../utils/pluralizeCards';
 
 /** State and actions of `DeckForm`. Changes are stored only on `save` */
 export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
@@ -28,10 +31,25 @@ export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
     items,
   });
 
-  /** New card with a temporary negative id; publishing creates it on the server */
+  const keepHint = `Press ${isCreate ? 'Create' : 'Save'} to keep it`;
+
+  /**
+   * New card with a temporary negative id; publishing creates it on the server.
+   * Ids of stored cards are not reused, even if deleted: playlists may still have them
+   */
   const addCard = (question: string, answer: string) => {
-    setItems([...items, { id: getNextLocalItemId(items), question, answer }]);
-    showSuccessAlert({ title: 'Card added', content: 'Press Save to keep it' });
+    const id = getNextLocalItemId([...deck.items, ...items]);
+    setItems([...items, { id, question, answer }]);
+    showSuccessAlert({ title: 'Card added', content: keepHint });
+  };
+
+  /** Removes cards from the deck; publishing deletes them on the server */
+  const deleteItems = (ids: number[]) => {
+    setItems(items.filter((item) => !ids.includes(item.id)));
+    showSuccessAlert({
+      title: `Deleted ${pluralizeCards(ids.length)}`,
+      content: keepHint,
+    });
   };
 
   /**
@@ -48,9 +66,12 @@ export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
       const created = addLocalDeck(name.trim(), description, items);
       navigate(replaceRouteParams('DECK', { id: created.id }));
     } else {
-      saveLocalDeck(edited());
+      const saved = edited();
+      saveLocalDeck(saved);
+      // Playlists of this deck forget the deleted cards
+      writePlaylists(dropMissingPlaylistItems(readPlaylists(), saved));
     }
-    showSuccessAlert({ title: 'Deck saved' });
+    showSuccessAlert({ title: isCreate ? 'Deck created' : 'Deck saved' });
   };
 
   return {
@@ -60,6 +81,7 @@ export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
     setDescription,
     items,
     addCard,
+    deleteItems,
     publishEdited,
     publishing,
     save,

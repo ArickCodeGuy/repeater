@@ -1,13 +1,11 @@
 import type { DeckFullDto } from '@repeater/shared';
 import { KButton, KTitle } from 'figmaclone-uikit';
-import { useState } from 'react';
 import { useSelector } from 'react-redux';
-import { CreateCardPopup } from '../../components/CreateCardPopup/CreateCardPopup';
-import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { useCurrentUserId } from '../../hooks/useCurrentUserId';
 import { selectIsLoggedIn } from '../../store/auth';
 import { isOwnDeck } from '../../utils/isOwnDeck';
+import { DeckCardsSection } from './DeckCardsSection';
 import { useDeckForm } from './useDeckForm';
 
 type DeckFormProps = {
@@ -26,16 +24,20 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
     setDescription,
     items,
     addCard,
+    deleteItems,
     publishEdited,
     publishing,
     save,
   } = useDeckForm(deck, isCreate);
-  const [isCreateCardShown, setCreateCardShown] = useState(false);
 
   const actions = (
     <div className="form-actions">
-      <KButton iconLeft="floppy-disk" disabled={!name.trim()} onClick={save}>
-        Save
+      <KButton
+        iconLeft={isCreate ? 'plus' : 'floppy-disk'}
+        disabled={!name.trim()}
+        onClick={save}
+      >
+        {isCreate ? 'Create' : 'Save'}
       </KButton>
       {!isCreate && (
         <KButton
@@ -67,24 +69,12 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
         onNameChange={setName}
         onDescriptionChange={setDescription}
       />
-      <KTitle
-        actions={[
-          {
-            iconLeft: 'plus',
-            title: 'Create new card',
-            onClick: () => setCreateCardShown(true),
-          },
-        ]}
-      >
-        Cards ({items.length})
-      </KTitle>
-      <DeckItemsTable items={items} />
-      {actions}
-      <CreateCardPopup
-        isShown={isCreateCardShown}
-        close={() => setCreateCardShown(false)}
-        onCreate={addCard}
+      <DeckCardsSection
+        items={items}
+        addCard={addCard}
+        deleteItems={deleteItems}
       />
+      {actions}
     </>
   );
 }

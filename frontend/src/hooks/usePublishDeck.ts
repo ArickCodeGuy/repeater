@@ -10,6 +10,7 @@ import {
 import { replaceRouteParams } from '../router/replaceRouteParams';
 import { replaceLocalDeck, saveLocalDeck } from '../storage/localDecksStorage';
 import { readPlaylists, writePlaylists } from '../storage/playlistsStorage';
+import { getDeletedItemIds } from '../utils/getDeletedItemIds';
 import { isOwnDeck } from '../utils/isOwnDeck';
 import { remapPlaylistsToDeck } from '../utils/remapPlaylistsToDeck';
 import { useCurrentUserId } from './useCurrentUserId';
@@ -29,7 +30,16 @@ async function sendDeck(
       ...item,
       id: item.id < 0 ? NEW_DECK_ITEM_ID : item.id,
     }));
-    return deckController.update({ id, name, description, items });
+    // The server keeps cards missing from `items`: delete them explicitly
+    const server = await deckController.getFull(id);
+    const delete_items = getDeletedItemIds(server.items, deck.items);
+    return deckController.update({
+      id,
+      name,
+      description,
+      items,
+      delete_items,
+    });
   }
 
   const items = deck.items.map(({ question, answer }) => ({
