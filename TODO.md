@@ -66,9 +66,9 @@
 
 ### Frontend
 
+- [x] Game page swipes animation
+- [x] Save and update stats locally
+- [x] Add final card on game finish with stats
+- [ ] Add header for play page
 - [ ] Fix `KModal` flashing for 1 frame on page load
 - [ ] Add prop. Pass component in body cell `KTable`
-- [x] Game page swipes animation
-- [ ] Save and update stats locally
-- [ ] Add header for play page
-- [ ] Add final card on game finish with stats
