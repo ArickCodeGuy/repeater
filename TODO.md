@@ -74,3 +74,4 @@
 - [ ] Add prop. Pass component in body cell `KTable`
 - [ ] Divide decks into online only and offline only.
 - [ ] Limit offline decks count to 5
+- [ ] Limit deck item count for deck to `1000`
