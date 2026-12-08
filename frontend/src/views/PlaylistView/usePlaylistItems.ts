@@ -20,7 +20,8 @@ export function usePlaylistItems(
 ) {
   const [items, setItems] = useState(playlist.items);
   const [deletedItems, setDeletedItems] = useState(playlist.deleted_items);
-  const without = (ids: Id[], id: Id) => ids.filter((x) => x !== id);
+  const without = (ids: Id[], removed: Id[]) =>
+    ids.filter((id) => !removed.includes(id));
 
   /** Adds every deck card that isn't added or deleted yet */
   const addAll = () => {
@@ -54,17 +55,18 @@ export function usePlaylistItems(
     });
   };
 
-  /** Out of the playlist; it can be added again */
-  const removeItem = (id: Id) => setItems(without(items, id));
+  /** Out of the playlist; they can be added again */
+  const removeItems = (ids: Id[]) => setItems(without(items, ids));
 
-  /** Out of the playlist and into "Deleted cards", so it can't be added */
-  const moveToDeleted = (id: Id) => {
-    setItems(without(items, id));
-    setDeletedItems([...without(deletedItems, id), id]);
+  /** Out of the playlist and into "Deleted cards", so they can't be added */
+  const moveToDeleted = (ids: Id[]) => {
+    setItems(without(items, ids));
+    setDeletedItems([...without(deletedItems, ids), ...ids]);
   };
 
   /** Out of "Deleted cards"; it can be added again */
-  const removeDeleted = (id: Id) => setDeletedItems(without(deletedItems, id));
+  const removeDeleted = (id: Id) =>
+    setDeletedItems(without(deletedItems, [id]));
 
   const removeAllDeleted = () => setDeletedItems([]);
 
@@ -74,7 +76,7 @@ export function usePlaylistItems(
     addAll,
     removeAll,
     addFromTable,
-    removeItem,
+    removeItems,
     moveToDeleted,
     removeDeleted,
     removeAllDeleted,

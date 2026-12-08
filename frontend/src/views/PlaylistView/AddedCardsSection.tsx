@@ -7,6 +7,8 @@ import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
 import { getSuccessRate } from '../../utils/getSuccessRate';
 import type { usePlaylistForm } from './usePlaylistForm';
 
+const toId = (row: { key: string | number }) => Number(row.key);
+
 type AddedCardsSectionProps = {
   playlist: Playlist;
   form: ReturnType<typeof usePlaylistForm>;
@@ -48,16 +50,29 @@ export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
         items={addedItems}
         successRates={successRates}
         tableProps={{
+          selectable: true,
+          selectActions: [
+            {
+              iconLeft: 'circle-minus',
+              children: 'Remove selected',
+              action: (rows) => form.removeItems(rows.map(toId)),
+            },
+            {
+              iconLeft: 'ban',
+              children: 'Move selected to "Deleted cards"',
+              action: (rows) => form.moveToDeleted(rows.map(toId)),
+            },
+          ],
           actions: [
             {
               icon: 'circle-minus',
               title: 'Remove item',
-              action: (row) => form.removeItem(Number(row.key)),
+              action: (row) => form.removeItems([toId(row)]),
             },
             {
               icon: 'ban',
               title: 'Move to "Deleted cards"',
-              action: (row) => form.moveToDeleted(Number(row.key)),
+              action: (row) => form.moveToDeleted([toId(row)]),
             },
           ],
         }}
