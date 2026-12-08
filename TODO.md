@@ -72,3 +72,5 @@
 - [ ] Add header for play page
 - [ ] Fix `KModal` flashing for 1 frame on page load
 - [ ] Add prop. Pass component in body cell `KTable`
+- [ ] Divide decks into online only and offline only.
+- [ ] Limit offline decks count to 5
