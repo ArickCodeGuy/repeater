@@ -23,6 +23,11 @@ export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
   const successRates = new Map(
     addedItems.map((item) => [item.id, getSuccessRate(stats.get(item.id))]),
   );
+  // Only cards that are neither added nor deleted can be picked
+  const usedIds = new Set([...form.items, ...form.deletedItems]);
+  const availableItems = (form.deck?.items ?? []).filter(
+    (item) => !usedIds.has(item.id),
+  );
 
   return (
     <>
@@ -31,7 +36,7 @@ export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
           { iconLeft: 'trash', title: 'Remove All', onClick: form.removeAll },
           {
             iconLeft: 'table-list',
-            title: 'Add from table',
+            title: 'Add from deck',
             onClick: () => setAddShown(true),
           },
           { iconLeft: 'square-plus', title: 'Add all', onClick: form.addAll },
@@ -60,9 +65,8 @@ export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
       <AddFromDeckPopup
         isShown={isAddShown}
         close={() => setAddShown(false)}
-        deck={form.deck}
-        items={form.items}
-        deletedItems={form.deletedItems}
+        deckName={form.deck?.name}
+        items={availableItems}
         onAdd={form.addFromTable}
       />
     </>

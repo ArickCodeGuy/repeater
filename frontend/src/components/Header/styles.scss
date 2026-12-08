@@ -7,6 +7,11 @@
     align-items: center;
     justify-content: space-between;
   }
+
+  .left {
+    display: flex;
+    gap: var(--column-gap);
+  }
 }
 
 .Burger {

@@ -1,6 +1,8 @@
 import './styles.scss';
 import { KButton } from 'figmaclone-uikit';
 import { showLoginPopup } from '../Popup/showPopup';
+import { Link } from 'react-router-dom';
+import { ROUTER_ROUTES } from '../../router/constants';
 
 export function Burger() {
   return (
@@ -16,9 +18,16 @@ export function Header() {
   return (
     <header className="Header">
       <div className="container">
-        <Burger />
+        <div className="left">
+          {/* <Burger /> */}
+          <Link to={ROUTER_ROUTES.HOME} className="link">
+            Go Home
+          </Link>
+        </div>
 
-        <KButton onClick={showLoginPopup}>Login</KButton>
+        <div className="right">
+          <KButton onClick={showLoginPopup}>Login</KButton>
+        </div>
       </div>
     </header>
   );

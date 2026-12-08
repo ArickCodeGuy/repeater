@@ -1,14 +1,12 @@
-import type { DeckFullDto, DeckItem } from '@repeater/shared';
+import type { DeckItem } from '@repeater/shared';
 
 export type AddFromDeckPopupProps = {
   isShown: boolean;
   close: () => void;
-  /** Cards to pick from. `undefined` if the deck is not downloaded */
-  deck: DeckFullDto | undefined;
-  /** Already added, marked "Added" */
-  items: DeckItem['id'][];
-  /** Deleted, marked "Deleted" */
-  deletedItems: DeckItem['id'][];
+  /** Shown in the title. `undefined` if the deck is not downloaded */
+  deckName: string | undefined;
+  /** Cards to pick from */
+  items: DeckItem[];
   /** Picked ids. The popup closes right after */
   onAdd: (ids: DeckItem['id'][]) => void;
 };

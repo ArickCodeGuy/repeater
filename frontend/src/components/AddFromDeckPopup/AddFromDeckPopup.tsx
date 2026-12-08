@@ -11,9 +11,8 @@ import type { AddFromDeckPopupProps } from './types';
 export function AddFromDeckPopup({
   isShown,
   close,
-  deck,
+  deckName,
   items,
-  deletedItems,
   onAdd,
 }: AddFromDeckPopupProps) {
   // Remounts the table after closing, so the next opening starts unselected
@@ -27,30 +26,20 @@ export function AddFromDeckPopup({
     closeAndReset();
   };
 
-  const added = new Set(items);
-  const deleted = new Set(deletedItems);
-  const statuses = new Map(
-    (deck?.items ?? []).map((item) => [
-      item.id,
-      added.has(item.id) ? 'Added' : deleted.has(item.id) ? 'Deleted' : null,
-    ]),
-  );
-
   return (
     <KModal
       className="AddFromDeckPopup"
       isShown={isShown}
       close={closeAndReset}
     >
-      <KTitle>Add cards from "{deck?.name ?? 'deck'}"</KTitle>
+      <KTitle>Add cards from "{deckName ?? 'deck'}"</KTitle>
       <p className="hint">
         Double click a card to add it, or check several and press "Add all
-        selected". Added and deleted cards are skipped.
+        selected". Only cards that are not added or deleted are listed.
       </p>
       <DeckItemsTable
         key={tableKey}
-        items={deck?.items ?? []}
-        statuses={statuses}
+        items={items}
         tableProps={{
           selectable: true,
           onRowDoubleClick: (row) => add([Number(row.key)]),
