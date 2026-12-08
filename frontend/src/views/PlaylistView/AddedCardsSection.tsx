@@ -2,19 +2,18 @@ import type { Playlist } from '@repeater/shared';
 import { KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
 import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
-import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
+import { getAddableItemIds } from '../../utils/getAddableItemIds';
 import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
 import { getSuccessRate } from '../../utils/getSuccessRate';
+import { AddedCardsTable } from './AddedCardsTable';
 import type { usePlaylistForm } from './usePlaylistForm';
-
-const toId = (row: { key: string | number }) => Number(row.key);
 
 type AddedCardsSectionProps = {
   playlist: Playlist;
   form: ReturnType<typeof usePlaylistForm>;
 };
 
-/** "Added cards": title actions, table with success rates and row actions, "Add from table" popup */
+/** "Added cards": title actions, table with success rates, "Add from deck" popup */
 export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
   const [isAddShown, setAddShown] = useState(false);
 
@@ -26,9 +25,9 @@ export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
     addedItems.map((item) => [item.id, getSuccessRate(stats.get(item.id))]),
   );
   // Only cards that are neither added nor deleted can be picked
-  const usedIds = new Set([...form.items, ...form.deletedItems]);
-  const availableItems = (form.deck?.items ?? []).filter(
-    (item) => !usedIds.has(item.id),
+  const availableItems = getDeckItemsByIds(
+    form.deck,
+    getAddableItemIds(form.deck, form.items, form.deletedItems),
   );
 
   return (
@@ -46,36 +45,10 @@ export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
       >
         Added cards ({addedItems.length})
       </KTitle>
-      <DeckItemsTable
+      <AddedCardsTable
         items={addedItems}
         successRates={successRates}
-        tableProps={{
-          selectable: true,
-          selectActions: [
-            {
-              iconLeft: 'circle-minus',
-              children: 'Remove selected',
-              action: (rows) => form.removeItems(rows.map(toId)),
-            },
-            {
-              iconLeft: 'ban',
-              children: 'Move selected to "Deleted cards"',
-              action: (rows) => form.moveToDeleted(rows.map(toId)),
-            },
-          ],
-          actions: [
-            {
-              icon: 'circle-minus',
-              title: 'Remove item',
-              action: (row) => form.removeItems([toId(row)]),
-            },
-            {
-              icon: 'ban',
-              title: 'Move to "Deleted cards"',
-              action: (row) => form.moveToDeleted([toId(row)]),
-            },
-          ],
-        }}
+        form={form}
       />
       <AddFromDeckPopup
         isShown={isAddShown}

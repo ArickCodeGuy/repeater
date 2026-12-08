@@ -13,6 +13,11 @@ export type DeckItemsTableProps = {
   /** Passed to `KTable`. Row `key` is the item id as a string */
   tableProps?: Pick<
     KTableProps<DeckItemsTableColumn>,
-    'selectable' | 'selectActions' | 'onRowDoubleClick' | 'actions'
+    | 'selectable'
+    | 'selectedRows'
+    | 'onSelectedRowsChange'
+    | 'selectActions'
+    | 'onRowDoubleClick'
+    | 'actions'
   >;
 };
