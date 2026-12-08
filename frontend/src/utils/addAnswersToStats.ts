@@ -1,0 +1,18 @@
+import type { DeckItem, Playlist } from '@repeater/shared';
+
+/** `stats` after a game: each answered card is shown once more, and succeeded if `true` */
+export function addAnswersToStats(
+  stats: Playlist['stats'],
+  answers: Map<DeckItem['id'], boolean>,
+): Playlist['stats'] {
+  const byId = new Map(stats.item_stats.map((stat) => [stat.id, stat]));
+  answers.forEach((correct, id) => {
+    const stat = byId.get(id) ?? { id, total_count: 0, success_count: 0 };
+    byId.set(id, {
+      id,
+      total_count: stat.total_count + 1,
+      success_count: stat.success_count + (correct ? 1 : 0),
+    });
+  });
+  return { item_stats: [...byId.values()] };
+}
