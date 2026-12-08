@@ -19,6 +19,17 @@ export function usePlaylistForm(playlist: Playlist, isCreate: boolean) {
   const deck = findLocalDeck(playlist.deck_id);
   /** Added and deleted cards. Saved together with name and description */
   const cards = usePlaylistItems(playlist, deck);
+  /** Practice stats. Not part of the form: changed in storage right away */
+  const [stats, setStats] = useState(playlist.stats);
+
+  /** Deletes the practice stats of the stored playlist */
+  const resetProgress = () => {
+    const empty: Playlist['stats'] = { item_stats: [] };
+    const stored = findPlaylist(playlist.id);
+    if (stored) savePlaylist({ ...stored, stats: empty });
+    setStats(empty);
+    showSuccessAlert({ title: 'Progress reset' });
+  };
 
   const save = () => {
     const changes = {
@@ -46,6 +57,8 @@ export function usePlaylistForm(playlist: Playlist, isCreate: boolean) {
     description,
     setDescription,
     ...cards,
+    stats,
+    resetProgress,
     save,
   };
 }

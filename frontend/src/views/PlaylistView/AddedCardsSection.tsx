@@ -1,4 +1,3 @@
-import type { Playlist } from '@repeater/shared';
 import { KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
 import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
@@ -9,18 +8,15 @@ import { AddedCardsTable } from './AddedCardsTable';
 import type { usePlaylistForm } from './usePlaylistForm';
 
 type AddedCardsSectionProps = {
-  playlist: Playlist;
   form: ReturnType<typeof usePlaylistForm>;
 };
 
 /** "Added cards": title actions, table with success rates, "Add from deck" popup */
-export function AddedCardsSection({ playlist, form }: AddedCardsSectionProps) {
+export function AddedCardsSection({ form }: AddedCardsSectionProps) {
   const [isAddShown, setAddShown] = useState(false);
 
   const addedItems = getDeckItemsByIds(form.deck, form.items);
-  const stats = new Map(
-    playlist.stats.item_stats.map((stat) => [stat.id, stat]),
-  );
+  const stats = new Map(form.stats.item_stats.map((stat) => [stat.id, stat]));
   const successRates = new Map(
     addedItems.map((item) => [item.id, getSuccessRate(stats.get(item.id))]),
   );
