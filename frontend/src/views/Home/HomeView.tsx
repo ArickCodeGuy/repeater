@@ -6,6 +6,7 @@ import { OnlineDeckList } from '../../components/OnlineDeckList/OnlineDeckList';
 import { OnlinePlaylistList } from '../../components/OnlinePlaylistList/OnlinePlaylistList';
 import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
 import { useNavigate } from 'react-router-dom';
+import { useCreateDeckFromFile } from '../../hooks/useCreateDeckFromFile';
 import { useUserInfo } from '../../hooks/useUserInfo';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
@@ -14,6 +15,7 @@ import { NEW_ID } from '../../utils/newId';
 export function HomeView() {
   const navigate = useNavigate();
   const userInfo = useUserInfo();
+  const createDeckFromFile = useCreateDeckFromFile();
 
   /** Online section content: the list once loaded, otherwise the request's state */
   const online = (list: (info: UserInfoDto) => ReactNode) => {
@@ -51,6 +53,11 @@ export function HomeView() {
                     iconLeft: 'plus',
                     onClick: () =>
                       navigate(replaceRouteParams('DECK', { id: NEW_ID })),
+                  },
+                  {
+                    iconLeft: 'file-import',
+                    title: 'Create from file',
+                    onClick: () => void createDeckFromFile(),
                   },
                 ]}
               />

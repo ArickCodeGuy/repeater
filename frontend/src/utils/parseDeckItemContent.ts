@@ -1,7 +1,7 @@
 import { DeckItemContentString, type DeckItemContent } from '@repeater/shared';
 
 /** Known content classes. Add new `DeckItemContent` implementations here */
-const CONTENT_CLASSES = [DeckItemContentString];
+export const CONTENT_CLASSES = [DeckItemContentString];
 
 /**
  * Parses `DeckItem['question' | 'answer']`.

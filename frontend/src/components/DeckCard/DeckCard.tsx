@@ -1,6 +1,9 @@
 import { useNavigate } from 'react-router-dom';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
+import { deckToFile } from '../../utils/deckToFile';
+import { downloadJson } from '../../utils/downloadJson';
 import { getCreatePlaylistUrl } from '../../utils/getCreatePlaylistUrl';
+import { toFileName } from '../../utils/toFileName';
 import { ListCard } from '../ListCard/ListCard';
 import { showDeleteDeckPopup } from '../Popup/showPopup';
 import type { ListCardAction } from '../ListCard/types';
@@ -15,6 +18,12 @@ export function DeckCard({ deck }: DeckCardProps) {
       label: 'Create playlist',
       icon: 'plus',
       onClick: () => navigate(getCreatePlaylistUrl(deck.id)),
+    },
+    {
+      label: 'Download as JSON',
+      icon: 'file-arrow-down',
+      onClick: () =>
+        downloadJson(`${toFileName(deck.name)}.json`, deckToFile(deck)),
     },
     {
       label: 'Delete deck',
