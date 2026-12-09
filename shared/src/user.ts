@@ -1,3 +1,6 @@
+import { Deck } from './deck.js';
+import { Playlist } from './playlist.js';
+
 /** Table `User` */
 export type User = {
   id: number;
@@ -15,4 +18,9 @@ export type AuthResponse = {
 export type CredentialsTypeDto = {
   username: string;
   password: string;
+};
+
+export type UserInfoDto = {
+  decks: Deck[];
+  playlists: Playlist[];
 };

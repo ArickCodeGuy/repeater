@@ -7,15 +7,10 @@ import { Deck, DeckFullDto, DeckItem } from './deck.js';
  *
  * After that adds cards to it
  */
-export type Playlist = {
-  /** Unique among the user's playlists. Used in `/playlist/:id` */
-  id: number;
-  /** User given name. By default Deck['name'] */
-  name: string;
-  /** User given description. By default Deck['description'] */
-  description: string;
-
-  deck_id: Deck['id'];
+export type PlaylistDto = Pick<
+  Playlist,
+  'id' | 'deck_id' | 'description' | 'name'
+> & {
   /**
    * User should be able to add new items.
    * And remove old items.
@@ -35,9 +30,20 @@ export type Playlist = {
   };
 };
 
-/**
- * Stored in localStorage as JSON string
- *
- * Downloaded decks + locally stored decks
- */
-export type LocalDecks = DeckFullDto[];
+/** Table */
+export type Playlist = {
+  /** Unique among the user's playlists. Used in `/playlist/:id` */
+  id: number;
+  /** User given name. By default Deck['name'] */
+  name: string;
+  /** User given description. By default Deck['description'] */
+  description: string;
+
+  deck_id: Deck['id'];
+
+  items: DeckItem['id'][];
+  deleted_items: DeckItem['id'][];
+
+  /** JSON parsed from `PlaylistDto['stats']` */
+  stats: string;
+};

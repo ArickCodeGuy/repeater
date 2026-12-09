@@ -15,21 +15,30 @@ export function HomeView() {
         <div className="container">
           <div className="krow">
             <div className="kcol-12">
-              <KTitle children="Playlists" />
+              <KTitle children="Local Playlists" />
               <PlaylistList />
             </div>
             <div className="kcol-12">
               <KTitle
-                children="Decks"
+                children="Local Decks"
                 actions={[
                   {
                     // New deck
                     iconLeft: 'plus',
-                    onClick: () => navigate(replaceRouteParams('DECK', { id: NEW_ID })),
+                    onClick: () =>
+                      navigate(replaceRouteParams('DECK', { id: NEW_ID })),
                   },
                 ]}
               />
               <DeckList />
+            </div>
+            <div className="kcol-12">
+              <KTitle children="Online Playlists" />
+              {/* TODO: fetch from server if logged in */}
+            </div>
+            <div className="kcol-12">
+              <KTitle children="Online Decks" />
+              {/* TODO: fetch from server if logged in */}
             </div>
           </div>
         </div>

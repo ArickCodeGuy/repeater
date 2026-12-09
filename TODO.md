@@ -68,12 +68,20 @@
 - [x] Add publish and unpublish endpoint for publishing and hiding decks
 - [ ] Add search for tags, name, description
 - [ ] Add tags to decks
+- [ ] Create `UserPlaylist` table
+- [ ] Create `UserDeck` table
+- [ ] Create GET `/api/v1/user/info` returns `UserInfoDto`
+- [ ] Create POST `/api/v1/user-playlist`
+- [ ] Create DELETE `/api/v1/user-playlist`
+- [ ] Create POST `/api/v1/user-deck`
+- [ ] Create DELETE `/api/v1/user-deck`
 
 ### Frontend
 
 - [x] Game page swipes animation
 - [x] Save and update stats locally
 - [x] Add final card on game finish with stats
+- [ ] On main page fetch `user-info` and use it
 - [ ] Add header for play page
   - [ ] Exit session (without save)
   - [ ] Go to previous card (does not update stats)
