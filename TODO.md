@@ -121,3 +121,4 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
+- [ ] Autofocus on `KInput`

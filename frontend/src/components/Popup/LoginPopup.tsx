@@ -60,6 +60,7 @@ export function LoginPopup() {
               value={formData.username ?? ''}
               label="Username"
               required
+              autofocus
               onChange={(username) => setFormData({ ...formData, username })}
               inputProps={{ autoComplete: 'username' }}
             />
@@ -86,7 +87,11 @@ export function LoginPopup() {
             />
           </div>
           <div className="kcol-12">
-            <KButton type="submit" disabled={isLoading}>
+            <KButton
+              type="submit"
+              disabled={isLoading}
+              style={{ width: '100%' }}
+            >
               {mode === 'login' ? 'Log in' : 'Sign up'}
             </KButton>
           </div>

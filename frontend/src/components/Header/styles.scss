@@ -12,6 +12,15 @@
     display: flex;
     gap: var(--column-gap);
   }
+
+  .right {
+    display: flex;
+    align-items: center;
+    gap: var(--column-gap);
+  }
+
+  .name {
+  }
 }
 
 .Burger {

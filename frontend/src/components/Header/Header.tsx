@@ -26,6 +26,11 @@ export function Header() {
         </div>
 
         <div className="right">
+          {/* TODO: if logged in display name */}
+          <div className="name">Name</div>
+          {/* TODO: Log out on click */}
+          <KButton presetStyle="SECONDARY"> Log out </KButton>
+          {/* TODO: Hide if logged in */}
           <KButton onClick={showLoginPopup} presetStyle="SECONDARY">
             Login
           </KButton>
