@@ -87,11 +87,11 @@
   - [ ] Session time on right
 - [ ] Add session time on game end card
 - [ ] Fix `KModal` flashing for 1 frame on page load
-- [ ] Divide decks into online only and offline only.
 - [ ] Limit offline decks count to 5
 - [ ] Limit deck item count for deck to `1000`
-- [ ] Download deck as JSON
-- [ ] Creating deck from JSON
+- [x] Divide decks into online only and offline only.
+- [x] Download deck as JSON
+- [x] Creating deck from JSON
 
 ## Backlog
 
