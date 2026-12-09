@@ -1,7 +1,11 @@
 /// <reference types="vitest" />
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
+import { VitePWA } from 'vite-plugin-pwa';
 import { DEFAULT_BACKEND_URL, DEFAULT_PORT } from './constants';
+
+/** Matches the app's dark theme (`--bgc-dark` of the uikit) */
+const THEME_COLOR = '#282828';
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
@@ -11,7 +15,46 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
 
   return {
-    plugins: [react()],
+    plugins: [
+      react(),
+      // Installable app: manifest + service worker that caches the app's files, so it opens
+      // offline. API requests always go to the network. Updates install on the next visit
+      VitePWA({
+        registerType: 'autoUpdate',
+        includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
+        manifest: {
+          id: '/',
+          name: 'Repeater - Learning Made Easy',
+          short_name: 'Repeater',
+          description:
+            'Flash cards: swipe to answer and repeat what you get wrong',
+          start_url: '/',
+          scope: '/',
+          display: 'standalone',
+          orientation: 'portrait',
+          theme_color: THEME_COLOR,
+          background_color: THEME_COLOR,
+          icons: [
+            { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+            { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+            {
+              src: '/icons/maskable-512.png',
+              sizes: '512x512',
+              type: 'image/png',
+              purpose: 'maskable',
+            },
+          ],
+        },
+        workbox: {
+          // Any page (`/deck/5`, `/game/1`…) opens the cached app offline
+          navigateFallback: '/index.html',
+          navigateFallbackDenylist: [/^\/api\//, /^\/docs/],
+          globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2}'],
+          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+          cleanupOutdatedCaches: true,
+        },
+      }),
+    ],
     server: {
       port: Number(env.PORT) || DEFAULT_PORT,
       proxy: {

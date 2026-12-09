@@ -102,6 +102,7 @@
 - [x] Fix `KModal` flashing for 1 frame on page load
 - [x] Fix `autofocus` on `KButton`
 - [x] `presetStyle` for `KTitle` actions
+- [x] Create webapp from frontend
 - [ ] Record `totalTime` in game stats
 - [ ] Limit offline decks count to `10`
 - [ ] Limit playlist count to `64` (front and back)
@@ -120,4 +121,3 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
-- [ ] Create webapp from frontend
