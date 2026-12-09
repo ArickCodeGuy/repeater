@@ -5,7 +5,6 @@ export * from './utils/shuffle.js';
 export * from './utils/shuffleBySuccess.js';
 export * from './utils/getSuccessBucket.js';
 export * from './deckItemContent/index.js';
-export * from './userPlaylist.js';
 export * from './userDeck.js';
 export * from './limits.js';
 export * from './game.js';

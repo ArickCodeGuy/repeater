@@ -1,9 +1,19 @@
-import { Body, Controller, HttpCode, Post, UseGuards } from '@nestjs/common';
+import {
+  Body,
+  Controller,
+  Delete,
+  HttpCode,
+  Param,
+  ParseIntPipe,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
 import {
   ApiBadRequestResponse,
   ApiBearerAuth,
   ApiConflictResponse,
   ApiCreatedResponse,
+  ApiNoContentResponse,
   ApiNotFoundResponse,
   ApiOkResponse,
   ApiTags,
@@ -29,7 +39,7 @@ export class PlaylistsController {
   @Post('create')
   @ApiCreatedResponse({
     type: PlaylistFullDto,
-    description: 'New playlist, saved to your playlists',
+    description: 'New playlist of yours',
   })
   @ApiBadRequestResponse({ description: 'Cards repeated, in both lists, or not in the deck' })
   @ApiNotFoundResponse({ description: "Deck not found, or another user's private deck" })
@@ -47,12 +57,21 @@ export class PlaylistsController {
   @ApiBadRequestResponse({ description: 'Cards repeated, in both lists, or not in the deck' })
   @ApiNotFoundResponse({
     description:
-      "Playlist not in your playlists, or its deck missing or another user's private deck",
+      "Playlist not found or not yours, or its deck missing or another user's private deck",
   })
   update(
     @CurrentUser() user: JwtPayload,
     @Body() body: PlaylistUpdateDto,
   ): Promise<PlaylistFullDtoType> {
     return this.playlists.update(user.sub, body);
+  }
+
+  @Delete('delete/:id')
+  @HttpCode(204)
+  @ApiNoContentResponse({ description: 'Playlist deleted with its stats' })
+  @ApiBadRequestResponse({ description: '`id` is not an integer' })
+  @ApiNotFoundResponse({ description: 'Playlist not found, or not yours' })
+  remove(@CurrentUser() user: JwtPayload, @Param('id', ParseIntPipe) id: number): Promise<void> {
+    return this.playlists.remove(user.sub, id);
   }
 }

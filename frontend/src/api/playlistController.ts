@@ -10,7 +10,7 @@ const PLAYLIST_ERRORS: Record<number, string> = {
   404: 'Deck not found',
 };
 
-/** Creates an online playlist, saved to the user's online playlists. Needs sign in */
+/** Creates an online playlist of the user. Needs sign in */
 function create(data: PlaylistCreateDto): Promise<PlaylistFullDto> {
   return request(
     { method: 'POST', url: '/playlist/create', data },
@@ -18,12 +18,20 @@ function create(data: PlaylistCreateDto): Promise<PlaylistFullDto> {
   );
 }
 
-/** Replaces an online playlist (stats included) saved to the user's account. Needs sign in */
+/** Replaces the user's online playlist, stats included. Needs sign in */
 function update(data: PlaylistUpdateDto): Promise<PlaylistFullDto> {
   return request(
     { method: 'POST', url: '/playlist/update', data },
-    { ...PLAYLIST_ERRORS, 404: 'Playlist not found in your online playlists' },
+    { ...PLAYLIST_ERRORS, 404: 'Playlist not found' },
   );
 }
 
-export const playlistController = { create, update };
+/** Deletes the user's online playlist with its stats. Needs sign in */
+function remove(id: number): Promise<void> {
+  return request(
+    { method: 'DELETE', url: `/playlist/delete/${id}` },
+    { ...PLAYLIST_ERRORS, 404: 'Playlist not found' },
+  );
+}
+
+export const playlistController = { create, update, remove };

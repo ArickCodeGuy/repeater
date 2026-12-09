@@ -7,7 +7,6 @@ import { PingController } from './ping/ping.controller';
 import { PlaylistsModule } from './playlists/playlists.module';
 import { UserDecksModule } from './user-decks/user-decks.module';
 import { UserInfoModule } from './user-info/user-info.module';
-import { UserPlaylistsModule } from './user-playlists/user-playlists.module';
 import type { Env } from './types';
 import { getDbConfig } from './utils/get-db-config';
 import { validateEnv } from './utils/validate-env';
@@ -23,7 +22,6 @@ import { validateEnv } from './utils/validate-env';
     DecksModule,
     UserDecksModule,
     PlaylistsModule,
-    UserPlaylistsModule,
     UserInfoModule,
   ],
   controllers: [PingController],

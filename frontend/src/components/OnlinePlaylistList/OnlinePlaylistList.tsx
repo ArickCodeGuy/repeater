@@ -1,50 +1,28 @@
 import type { PlaylistDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { userController } from '../../api/userController';
 import { getGameUrl } from '../../utils/getGameUrl';
-import {
-  errorToMessage,
-  showErrorAlert,
-  showSuccessAlert,
-} from '../Alert/showAlert';
+import { getPlaylistUrl } from '../../utils/getPlaylistUrl';
 import { ListCard } from '../ListCard/ListCard';
 import '../ListCard/styles.scss';
+import { DeleteOnlinePlaylistPopup } from './DeleteOnlinePlaylistPopup';
 
 type OnlinePlaylistListProps = {
   playlists: PlaylistDto[];
-  /** Called after a playlist is removed from the account */
+  /** Called after a playlist is deleted */
   onChanged: () => void;
 };
 
 /**
- * Playlists saved to the account. Card click plays the playlist in its saved order;
- * stats of the game are saved on the server
+ * The user's online playlists, with the same actions as local ones.
+ * Card click plays the playlist in its saved order; stats of the game are saved on the server
  */
 export function OnlinePlaylistList({
   playlists,
   onChanged,
 }: OnlinePlaylistListProps) {
   const navigate = useNavigate();
-  const [busyId, setBusyId] = useState<number | null>(null);
-
-  const remove = async (playlist: PlaylistDto) => {
-    setBusyId(playlist.id);
-    try {
-      await userController.removePlaylist(playlist.id);
-      showSuccessAlert({
-        title: `"${playlist.name}" removed from your online playlists`,
-      });
-      onChanged();
-    } catch (err) {
-      showErrorAlert({
-        title: 'Could not remove the playlist',
-        content: errorToMessage(err),
-      });
-    } finally {
-      setBusyId(null);
-    }
-  };
+  const [deleting, setDeleting] = useState<PlaylistDto | null>(null);
 
   if (!playlists.length) {
     return <p className="ListCard-empty">No online playlists yet</p>;
@@ -60,6 +38,13 @@ export function OnlinePlaylistList({
           to={getGameUrl(playlist.id, { online: true })}
           actions={[
             {
+              label: 'View playlist',
+              icon: 'eye',
+              onClick: () =>
+                navigate(getPlaylistUrl(playlist.id, { online: true })),
+            },
+            {
+              // Least successful cards first, for this game only: the saved order stays
               label: 'Shuffle by hardness and play',
               icon: 'shuffle',
               onClick: () =>
@@ -71,14 +56,18 @@ export function OnlinePlaylistList({
                 ),
             },
             {
-              label: 'Remove from online playlists',
+              label: 'Delete playlist',
               icon: 'trash',
-              onClick: () => void remove(playlist),
-              disabled: busyId === playlist.id,
+              onClick: () => setDeleting(playlist),
             },
           ]}
         />
       ))}
+      <DeleteOnlinePlaylistPopup
+        playlist={deleting}
+        close={() => setDeleting(null)}
+        onDeleted={onChanged}
+      />
     </div>
   );
 }

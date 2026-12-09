@@ -1,7 +1,7 @@
 /** Decks stored in the browser (localStorage). Frontend only */
 export const MAX_LOCAL_DECKS = 10;
 
-/** Playlists per user: stored in the browser, and saved to an account (`UserPlaylist`) */
+/** Playlists per user: stored in the browser, and online (`Playlist.user_id`) */
 export const MAX_USER_PLAYLISTS = 64;
 
 /** Cards (items) in one deck, local or on the server */

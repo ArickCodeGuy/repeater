@@ -1,13 +1,12 @@
 import type { DeckFullDto, PlaylistFullDto } from '@repeater/shared';
 import { KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { PlaylistStats } from '../../components/PlaylistStats/PlaylistStats';
 import { ResetProgressPopup } from '../../components/ResetProgressPopup/ResetProgressPopup';
-import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { AddedCardsSection } from './AddedCardsSection';
 import { DeletedCardsSection } from './DeletedCardsSection';
+import { PlaylistDeckLink } from './PlaylistDeckLink';
 import { PlaylistFormActions } from './PlaylistFormActions';
 import { useCreateOnlinePlaylist } from './useCreateOnlinePlaylist';
 import { usePlaylistForm } from './usePlaylistForm';
@@ -17,7 +16,10 @@ type PlaylistFormProps = {
   playlist: PlaylistFullDto;
   /** New playlist: saving creates it */
   isCreate: boolean;
-  /** New online playlist: deck fetched from the server. Created there with "Create online" */
+  /**
+   * Online playlist: its deck, fetched from the server. A new one is created there with
+   * "Create online"; an existing one is saved there
+   */
   onlineDeck?: DeckFullDto;
 };
 
@@ -31,17 +33,19 @@ export function PlaylistForm({
   const { createOnline, creating } = useCreateOnlinePlaylist();
   const { deck, name, setName, description, setDescription, save } = form;
   const [isResetShown, setResetShown] = useState(false);
-  const shuffleAndPlay = useShuffleAndPlay(playlist.id, save);
+  const shuffleAndPlay = useShuffleAndPlay(playlist.id, save, isOnline);
   const { item_stats, play_count, total_time } = form.stats;
   const hasProgress = item_stats.length > 0 || play_count > 0 || total_time > 0;
 
   return (
     <>
       <KTitle>
-        {isOnline
-          ? 'New online playlist'
-          : isCreate
-            ? 'New playlist'
+        {isCreate
+          ? isOnline
+            ? 'New online playlist'
+            : 'New playlist'
+          : isOnline
+            ? 'Editing online playlist'
             : 'Editing playlist'}
       </KTitle>
       <NameDescriptionFields
@@ -51,15 +55,7 @@ export function PlaylistForm({
         onNameChange={setName}
         onDescriptionChange={setDescription}
       />
-      <div className="deck-link">
-        Deck:{' '}
-        <Link
-          to={replaceRouteParams('DECK', { id: playlist.deck_id })}
-          className="link"
-        >
-          {deck ? deck.name : 'Not downloaded'} (#{playlist.deck_id})
-        </Link>
-      </div>
+      <PlaylistDeckLink deckId={playlist.deck_id} deck={deck} />
       {!isCreate && (
         <>
           <KTitle>Stats</KTitle>
@@ -72,6 +68,7 @@ export function PlaylistForm({
         isCreate={isCreate}
         isOnline={isOnline}
         creating={creating}
+        saving={form.saving}
         onCreateOnline={() =>
           void createOnline({
             name,
@@ -84,7 +81,7 @@ export function PlaylistForm({
         canSave={name.trim() !== ''}
         canPlay={name.trim() !== '' && form.items.length > 0}
         hasProgress={hasProgress}
-        onSave={() => save()}
+        onSave={() => void save()}
         onResetProgress={() => setResetShown(true)}
         onShuffleAndPlay={shuffleAndPlay}
       />
@@ -92,7 +89,7 @@ export function PlaylistForm({
         isShown={isResetShown}
         close={() => setResetShown(false)}
         name={name || playlist.name}
-        onConfirm={form.resetProgress}
+        onConfirm={() => void form.resetProgress()}
       />
     </>
   );

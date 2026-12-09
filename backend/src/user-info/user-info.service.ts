@@ -5,7 +5,6 @@ import { DataSource } from 'typeorm';
 import { DeckEntity } from '../decks/deck.entity';
 import { PlaylistEntity } from '../playlists/playlist.entity';
 import { UserDeckEntity } from '../user-decks/user-deck.entity';
-import { UserPlaylistEntity } from '../user-playlists/user-playlist.entity';
 import { toDeckDto } from '../utils/to-deck-dto';
 
 @Injectable()
@@ -13,7 +12,7 @@ export class UserInfoService {
   constructor(@InjectDataSource() private readonly dataSource: DataSource) {}
 
   /**
-   * Decks and playlists saved to the account, without items or stats
+   * Decks saved to the account and the user's own playlists, without items or stats
    * (the full ones are fetched where needed). A saved deck that its owner
    * made private since is left out (the link stays, it's back once public again)
    */
@@ -31,12 +30,7 @@ export class UserInfoService {
       manager
         .createQueryBuilder(PlaylistEntity, 'playlist')
         .select(['playlist.id', 'playlist.name', 'playlist.description'])
-        .innerJoin(
-          UserPlaylistEntity,
-          'up',
-          'up.playlist_id = playlist.id AND up.user_id = :userId',
-          { userId },
-        )
+        .where('playlist.user_id = :userId', { userId })
         .orderBy('playlist.id', 'ASC')
         .getMany(),
     ]);

@@ -6,9 +6,11 @@ import type { ShuffleMode } from './useShuffleAndPlay';
 type PlaylistFormActionsProps = {
   /** New playlist: only "Create" */
   isCreate: boolean;
-  /** New online playlist: only "Create online" */
+  /** Online playlist: a new one has only "Create online" */
   isOnline: boolean;
   creating: boolean;
+  /** Saving or resetting progress */
+  saving: boolean;
   onCreateOnline: () => void;
   canSave: boolean;
   /** Saved with at least one added card */
@@ -24,7 +26,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
   const { isCreate, canSave, canPlay, hasProgress } = props;
   const isLoggedIn = useSelector(selectIsLoggedIn);
 
-  if (props.isOnline) {
+  if (props.isOnline && isCreate) {
     return (
       <div className="form-actions">
         <KButton
@@ -47,7 +49,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
     <div className="form-actions">
       <KButton
         iconLeft={isCreate ? 'plus' : 'floppy-disk'}
-        disabled={!canSave}
+        disabled={!canSave || props.saving}
         onClick={props.onSave}
       >
         {isCreate ? 'Create' : 'Save'}
@@ -57,7 +59,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
           <KButton
             iconLeft="rotate-left"
             presetStyle="SECONDARY"
-            disabled={!hasProgress}
+            disabled={!hasProgress || props.saving}
             title={
               hasProgress
                 ? "Delete the practice stats of this playlist's cards"
@@ -70,7 +72,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
           <KButton
             iconLeft="shuffle"
             presetStyle="SECONDARY"
-            disabled={!canPlay}
+            disabled={!canPlay || props.saving}
             title="Save, shuffle the added cards randomly and play"
             onClick={() => props.onShuffleAndPlay('random')}
           >
@@ -79,7 +81,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
           <KButton
             iconLeft="shuffle"
             presetStyle="SECONDARY"
-            disabled={!canPlay}
+            disabled={!canPlay || props.saving}
             title="Save, put the least successful cards first and play"
             onClick={() => props.onShuffleAndPlay('byHardness')}
           >

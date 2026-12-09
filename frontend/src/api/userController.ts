@@ -6,7 +6,7 @@ const USER_ERRORS: Record<number, string> = {
   404: 'Not found',
 };
 
-/** Decks and playlists saved to the signed-in user's account */
+/** Decks saved to the signed-in user's account, and the user's online playlists */
 function getInfo(signal?: AbortSignal): Promise<UserInfoDto> {
   return request({ url: '/user/info', signal }, USER_ERRORS);
 }
@@ -21,23 +21,8 @@ function removeDeck(id: number): Promise<void> {
   return request({ method: 'DELETE', url: `/user-deck/${id}` }, USER_ERRORS);
 }
 
-/** Saves playlist `id` to the account */
-function addPlaylist(id: number): Promise<void> {
-  return request({ method: 'POST', url: `/user-playlist/${id}` }, USER_ERRORS);
-}
-
-/** Removes playlist `id` from the account; the playlist itself stays */
-function removePlaylist(id: number): Promise<void> {
-  return request(
-    { method: 'DELETE', url: `/user-playlist/${id}` },
-    USER_ERRORS,
-  );
-}
-
 export const userController = {
   getInfo,
   addDeck,
   removeDeck,
-  addPlaylist,
-  removePlaylist,
 };

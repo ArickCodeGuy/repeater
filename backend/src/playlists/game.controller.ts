@@ -27,7 +27,7 @@ export class GameController {
   @ApiBadRequestResponse({ description: '`playlist_id` is not an integer' })
   @ApiNotFoundResponse({
     description:
-      "Playlist not in your playlists, or its deck missing or another user's private deck",
+      "Playlist not found or not yours, or its deck missing or another user's private deck",
   })
   get(
     @CurrentUser() user: JwtPayload,

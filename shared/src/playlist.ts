@@ -73,3 +73,6 @@ export type PlaylistCreateDto = Pick<
  * The playlist must be saved to the user's playlists; cards follow `PlaylistCreateDto`'s rules
  */
 export type PlaylistUpdateDto = Omit<PlaylistFullDto, 'deck_id'>;
+
+/** User stored playlist in localStorage (stats as an object, not a JSON string) */
+export type LocalPlaylists = PlaylistFullDto[];

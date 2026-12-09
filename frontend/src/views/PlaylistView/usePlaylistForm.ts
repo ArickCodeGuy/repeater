@@ -9,59 +9,61 @@ import {
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { findLocalDeck } from '../../storage/localDecksStorage';
 import {
-  addPlaylist,
-  findPlaylist,
-  savePlaylist,
-} from '../../storage/playlistsStorage';
-import { createEmptyStats } from '../../utils/createEmptyStats';
+  resetPlaylistStats,
+  storePlaylist,
+  type PlaylistChanges,
+} from '../../utils/playlistStore';
 import { usePlaylistItems } from './usePlaylistItems';
 
-/**
- * State and actions of `PlaylistForm`. Changes are stored only on `save`.
- * `onlineDeck`: deck of a new online playlist, fetched from the server
- */
+/** `PlaylistForm` state. Stored on `save`: on the server when `onlineDeck` is given, else locally */
 export function usePlaylistForm(
   playlist: PlaylistFullDto,
   isCreate: boolean,
   onlineDeck?: DeckFullDto,
 ) {
   const navigate = useNavigate();
+  const isOnline = onlineDeck !== undefined;
   const [name, setName] = useState(playlist.name);
   const [description, setDescription] = useState(playlist.description);
   const deck = onlineDeck ?? findLocalDeck(playlist.deck_id);
   /** Added and deleted cards. Saved together with name and description */
   const cards = usePlaylistItems(playlist, deck);
-  /** Practice stats. Not part of the form: changed in storage right away */
+  /** Practice stats: changed in storage right away, not on `save` */
   const [stats, setStats] = useState(playlist.stats);
+  const [saving, setSaving] = useState(false);
 
   /** Deletes the practice stats of the stored playlist, play count and time included */
-  const resetProgress = () => {
-    const empty = createEmptyStats();
-    const stored = findPlaylist(playlist.id);
-    if (stored) savePlaylist({ ...stored, stats: empty });
-    setStats(empty);
-    showSuccessAlert({ title: 'Progress reset' });
+  const resetProgress = async () => {
+    setSaving(true);
+    try {
+      setStats(await resetPlaylistStats(playlist.id, isOnline));
+      showSuccessAlert({ title: 'Progress reset' });
+    } catch (err) {
+      showErrorAlert({
+        title: 'Could not reset progress',
+        content: errorToMessage(err),
+      });
+    } finally {
+      setSaving(false);
+    }
   };
 
-  /** Stores the form. `quiet`: no success alert. Returns whether it was stored */
-  const save = ({ quiet = false } = {}): boolean => {
-    const changes = {
+  /** Stores the form. `quiet`: no success alert. Resolves with whether it was stored */
+  const save = async ({ quiet = false } = {}): Promise<boolean> => {
+    const changes: PlaylistChanges = {
       name: isCreate ? name.trim() : name,
       description,
       items: cards.items,
       deleted_items: cards.deletedItems,
     };
+    setSaving(true);
     try {
-      if (isCreate) {
-        const created = addPlaylist({ ...playlist, ...changes });
-        navigate(replaceRouteParams('PLAYLIST', { id: created.id }));
-      } else {
-        // Read again: stats may have changed since the page opened
-        savePlaylist({
-          ...(findPlaylist(playlist.id) ?? playlist),
-          ...changes,
-        });
-      }
+      const stored = await storePlaylist(playlist, changes, {
+        isCreate,
+        online: isOnline,
+      });
+      setStats(stored.stats);
+      if (isCreate) navigate(replaceRouteParams('PLAYLIST', { id: stored.id }));
     } catch (err) {
       showErrorAlert({
         title: isCreate
@@ -70,6 +72,8 @@ export function usePlaylistForm(
         content: errorToMessage(err),
       });
       return false;
+    } finally {
+      setSaving(false);
     }
     if (!quiet) {
       showSuccessAlert({
@@ -87,6 +91,7 @@ export function usePlaylistForm(
     setDescription,
     ...cards,
     stats,
+    saving,
     resetProgress,
     save,
   };
