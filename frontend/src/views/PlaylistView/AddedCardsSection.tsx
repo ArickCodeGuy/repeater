@@ -36,7 +36,7 @@ export function AddedCardsSection({ form }: AddedCardsSectionProps) {
             title: 'Add from deck',
             onClick: () => setAddShown(true),
           },
-          { iconLeft: 'square-plus', title: 'Add all', onClick: form.addAll },
+          { iconLeft: 'plus', title: 'Add all', onClick: form.addAll },
         ]}
       >
         Added cards ({addedItems.length})

@@ -1,4 +1,4 @@
-import type { DeckFullDto, DeckItem, PlaylistDto } from '@repeater/shared';
+import type { DeckFullDto, DeckItem, PlaylistFullDto } from '@repeater/shared';
 import { useState } from 'react';
 import {
   showSuccessAlert,
@@ -15,7 +15,7 @@ type Id = DeckItem['id'];
  * Only form state: stored by `usePlaylistForm().save`. Stats are kept for removed cards
  */
 export function usePlaylistItems(
-  playlist: PlaylistDto,
+  playlist: PlaylistFullDto,
   deck: DeckFullDto | undefined,
 ) {
   const [items, setItems] = useState(playlist.items);

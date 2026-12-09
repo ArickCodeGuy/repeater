@@ -1,4 +1,4 @@
-import type { PlaylistDto } from '@repeater/shared';
+import type { PlaylistFullDto } from '@repeater/shared';
 import { playlistsMock } from '../mocks/playlists';
 import { getNextPlaylistId } from '../utils/getNextPlaylistId';
 import { readStorage } from '../utils/readStorage';
@@ -11,12 +11,12 @@ const PLAYLISTS_KEY = 'repeater:playlists';
 export const PLAYLISTS_CHANGED_EVENT = 'repeater:playlists-changed';
 
 /** Saved playlists. In dev, mocks are shown until something is saved */
-export function readPlaylists(): PlaylistDto[] {
+export function readPlaylists(): PlaylistFullDto[] {
   const fallback = import.meta.env.DEV ? playlistsMock : [];
-  return readStorage<PlaylistDto[]>(PLAYLISTS_KEY, fallback, Array.isArray);
+  return readStorage<PlaylistFullDto[]>(PLAYLISTS_KEY, fallback, Array.isArray);
 }
 
-export function writePlaylists(playlists: PlaylistDto[]): boolean {
+export function writePlaylists(playlists: PlaylistFullDto[]): boolean {
   const written = writeStorage(PLAYLISTS_KEY, playlists);
   window.dispatchEvent(new Event(PLAYLISTS_CHANGED_EVENT));
   return written;
@@ -31,12 +31,12 @@ export function removePlaylist(id: number): boolean {
 
 export function findPlaylist(
   id: string | number | undefined,
-): PlaylistDto | undefined {
+): PlaylistFullDto | undefined {
   return readPlaylists().find((playlist) => String(playlist.id) === String(id));
 }
 
 /** Saves `draft` as a new playlist under the next free id, first in the list */
-export function addPlaylist(draft: PlaylistDto): PlaylistDto {
+export function addPlaylist(draft: PlaylistFullDto): PlaylistFullDto {
   const playlists = readPlaylists();
   const playlist = { ...draft, id: getNextPlaylistId(playlists) };
   writePlaylists([playlist, ...playlists]);
@@ -44,6 +44,6 @@ export function addPlaylist(draft: PlaylistDto): PlaylistDto {
 }
 
 /** Saves `playlist` first in the list, replacing the one with the same `id` */
-export function savePlaylist(playlist: PlaylistDto): boolean {
+export function savePlaylist(playlist: PlaylistFullDto): boolean {
   return writePlaylists(putFirst(readPlaylists(), playlist));
 }

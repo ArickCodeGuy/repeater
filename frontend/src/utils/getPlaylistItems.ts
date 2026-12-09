@@ -1,10 +1,10 @@
-import type { DeckItemDto, LocalDecks, PlaylistDto } from '@repeater/shared';
+import type { DeckItemDto, LocalDecks, PlaylistFullDto } from '@repeater/shared';
 
 /**
  * Items of `playlist` in `playlist.items` order, taken from its deck in `localDecks`.
  * Skips ids that are deleted or missing from the deck.
  */
-export function getPlaylistItems(playlist: PlaylistDto, localDecks: LocalDecks): DeckItemDto[] {
+export function getPlaylistItems(playlist: PlaylistFullDto, localDecks: LocalDecks): DeckItemDto[] {
   const deck = localDecks.find((d) => d.id === playlist.deck_id);
   if (!deck) return [];
 

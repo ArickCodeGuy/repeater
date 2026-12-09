@@ -46,6 +46,6 @@ export type Playlist = {
   items: DeckItem['id'][];
   deleted_items: DeckItem['id'][];
 
-  /** JSON parsed from `PlaylistDto['stats']` */
+  /** JSON string of `PlaylistFullDto['stats']` */
   stats: string;
 };

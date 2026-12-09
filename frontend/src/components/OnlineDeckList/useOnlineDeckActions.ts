@@ -1,4 +1,4 @@
-import type { Deck } from '@repeater/shared';
+import type { DeckDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { deckController } from '../../api/deckController';
@@ -32,7 +32,7 @@ export function useOnlineDeckActions(onChanged: () => void) {
   };
 
   /** Stores the deck in this browser, then opens it */
-  const download = (deck: Deck) =>
+  const download = (deck: DeckDto) =>
     run(
       deck.id,
       async () => {
@@ -44,7 +44,7 @@ export function useOnlineDeckActions(onChanged: () => void) {
     );
 
   /** Removes the deck from the account; the deck itself stays */
-  const remove = (deck: Deck) =>
+  const remove = (deck: DeckDto) =>
     run(
       deck.id,
       async () => {

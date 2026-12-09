@@ -13,7 +13,7 @@ export function DeckCard({ deck }: DeckCardProps) {
   const actions: ListCardAction[] = [
     {
       label: 'Create playlist',
-      icon: 'square-plus',
+      icon: 'plus',
       onClick: () => navigate(getCreatePlaylistUrl(deck.id)),
     },
     {

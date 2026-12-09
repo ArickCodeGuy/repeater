@@ -1,4 +1,4 @@
-import type { Deck } from '@repeater/shared';
+import type { DeckDto } from '@repeater/shared';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { findLocalDeck } from '../../storage/localDecksStorage';
 import { ListCard } from '../ListCard/ListCard';
@@ -7,7 +7,7 @@ import '../ListCard/styles.scss';
 import { useOnlineDeckActions } from './useOnlineDeckActions';
 
 type OnlineDeckListProps = {
-  decks: Deck[];
+  decks: DeckDto[];
   /** Called after a deck is removed from the account */
   onChanged: () => void;
 };

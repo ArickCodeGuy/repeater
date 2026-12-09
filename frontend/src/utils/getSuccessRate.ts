@@ -1,6 +1,6 @@
-import type { PlaylistDto } from '@repeater/shared';
+import type { PlaylistFullDto } from '@repeater/shared';
 
-type ItemStat = PlaylistDto['stats']['item_stats'][number];
+type ItemStat = PlaylistFullDto['stats']['item_stats'][number];
 
 /** `success_count / total_count` as `"75%"`, or `null` if the card was never practiced */
 export function getSuccessRate(stat: ItemStat | undefined): string | null {

@@ -99,6 +99,7 @@
 
 - [ ] Add search for tags, name, description
 - [ ] Add tags to decks
+- [ ] GET `/api/v1/playlist/full/:id`
 
 ### Frontend
 

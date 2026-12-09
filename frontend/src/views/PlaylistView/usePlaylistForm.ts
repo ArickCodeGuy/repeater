@@ -1,4 +1,4 @@
-import type { PlaylistDto } from '@repeater/shared';
+import type { PlaylistFullDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { showSuccessAlert } from '../../components/Alert/showAlert';
@@ -12,7 +12,7 @@ import {
 import { usePlaylistItems } from './usePlaylistItems';
 
 /** State and actions of `PlaylistForm`. Changes are stored only on `save` */
-export function usePlaylistForm(playlist: PlaylistDto, isCreate: boolean) {
+export function usePlaylistForm(playlist: PlaylistFullDto, isCreate: boolean) {
   const navigate = useNavigate();
   const [name, setName] = useState(playlist.name);
   const [description, setDescription] = useState(playlist.description);
@@ -24,7 +24,7 @@ export function usePlaylistForm(playlist: PlaylistDto, isCreate: boolean) {
 
   /** Deletes the practice stats of the stored playlist */
   const resetProgress = () => {
-    const empty: PlaylistDto['stats'] = { item_stats: [] };
+    const empty: PlaylistFullDto['stats'] = { item_stats: [] };
     const stored = findPlaylist(playlist.id);
     if (stored) savePlaylist({ ...stored, stats: empty });
     setStats(empty);

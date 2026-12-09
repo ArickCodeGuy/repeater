@@ -1,7 +1,6 @@
-import type { Playlist } from '@repeater/shared';
+import type { PlaylistDto } from '@repeater/shared';
 import { useState } from 'react';
 import { userController } from '../../api/userController';
-import { pluralizeCards } from '../../utils/pluralizeCards';
 import {
   errorToMessage,
   showErrorAlert,
@@ -11,7 +10,7 @@ import { ListCard } from '../ListCard/ListCard';
 import '../ListCard/styles.scss';
 
 type OnlinePlaylistListProps = {
-  playlists: Playlist[];
+  playlists: PlaylistDto[];
   /** Called after a playlist is removed from the account */
   onChanged: () => void;
 };
@@ -23,7 +22,7 @@ export function OnlinePlaylistList({
 }: OnlinePlaylistListProps) {
   const [busyId, setBusyId] = useState<number | null>(null);
 
-  const remove = async (playlist: Playlist) => {
+  const remove = async (playlist: PlaylistDto) => {
     setBusyId(playlist.id);
     try {
       await userController.removePlaylist(playlist.id);
@@ -51,12 +50,7 @@ export function OnlinePlaylistList({
         <ListCard
           key={playlist.id}
           title={playlist.name}
-          description={[
-            pluralizeCards(playlist.items.length),
-            playlist.description,
-          ]
-            .filter(Boolean)
-            .join(' · ')}
+          description={playlist.description}
           actions={[
             {
               label: 'Remove from online playlists',

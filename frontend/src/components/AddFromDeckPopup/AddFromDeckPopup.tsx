@@ -45,7 +45,7 @@ export function AddFromDeckPopup({
           onRowDoubleClick: (row) => add([Number(row.key)]),
           selectActions: [
             {
-              iconLeft: 'square-plus',
+              iconLeft: 'plus',
               children: 'Add all selected',
               action: (rows) => add(rows.map((row) => Number(row.key))),
             },

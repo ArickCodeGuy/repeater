@@ -1,4 +1,4 @@
-import type { PlaylistDto } from '@repeater/shared';
+import type { PlaylistFullDto } from '@repeater/shared';
 import { KButton, KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -10,7 +10,7 @@ import { DeletedCardsSection } from './DeletedCardsSection';
 import { usePlaylistForm } from './usePlaylistForm';
 
 type PlaylistFormProps = {
-  playlist: PlaylistDto;
+  playlist: PlaylistFullDto;
   /** New playlist: saving creates it */
   isCreate: boolean;
 };

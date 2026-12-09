@@ -1,6 +1,6 @@
-import type { PlaylistDto } from '../playlist.js';
+import type { PlaylistFullDto } from '../playlist.js';
 
-type ItemStat = PlaylistDto['stats']['item_stats'][number];
+type ItemStat = PlaylistFullDto['stats']['item_stats'][number];
 
 /**
  * Bucket index `0..bucketCount-1` for success rate `success_count / total_count`.

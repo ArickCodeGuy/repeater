@@ -1,4 +1,4 @@
-import { Playlist, PlaylistDto } from './playlist.js';
+import { Playlist, PlaylistFullDto } from './playlist.js';
 import { User } from './user.js';
 
 /** Table */
@@ -8,4 +8,4 @@ export type UserPlaylists = {
 };
 
 /** User stored playlist in localStorage (stats as an object, not a JSON string) */
-export type LocalPlaylists = PlaylistDto[];
+export type LocalPlaylists = PlaylistFullDto[];
