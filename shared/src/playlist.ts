@@ -27,6 +27,8 @@ export type PlaylistFullDto = Pick<
       /** Counted as correct */
       success_count: number;
     }[];
+    total_time: number;
+    play_count: number;
   };
 };
 

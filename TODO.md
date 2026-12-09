@@ -99,9 +99,9 @@
 
 ### Frontend
 
-- [ ] Fix `KModal` flashing for 1 frame on page load
-- [ ] Fix `autofocus` on `KButton`
-- [ ] `presetStyle` for `KTitle` actions
+- [x] Fix `KModal` flashing for 1 frame on page load
+- [x] Fix `autofocus` on `KButton`
+- [x] `presetStyle` for `KTitle` actions
 - [ ] Record `totalTime` in game stats
 - [ ] Limit offline decks count to `10`
 - [ ] Limit playlist count to `64` (front and back)
