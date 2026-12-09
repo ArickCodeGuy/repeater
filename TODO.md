@@ -80,15 +80,12 @@
 - [x] Save and update stats locally
 - [x] Add final card on game finish with stats
 - [x] On main page fetch `user-info` and use it
-- [ ] Add header for play page
-  - [ ] Exit session (without save)
-  - [ ] Go to previous card (does not update stats)
-  - [ ] Go to next card (does not update stats)
-  - [ ] Session time on right
-- [ ] Add session time on game end card
-- [ ] Fix `KModal` flashing for 1 frame on page load
-- [ ] Limit offline decks count to 5
-- [ ] Limit deck item count for deck to `1000`
+- [x] Add header for play page
+  - [x] Exit session (without save)
+  - [x] Go to previous card (does not update stats)
+  - [x] Go to next card (does not update stats)
+  - [x] Session time on right
+- [x] Add session time on game end card
 - [x] Divide decks into online only and offline only.
 - [x] Download deck as JSON
 - [x] Creating deck from JSON
@@ -105,3 +102,7 @@
 
 - [ ] Add prop. Pass component in body cell `KTable`
 - [ ] Create webapp from frontend
+- [ ] Fix `KModal` flashing for 1 frame on page load
+- [ ] Fix `autofocus` on `KButton`
+- [ ] Limit offline decks count to 5
+- [ ] Limit deck item count for deck to `1000`

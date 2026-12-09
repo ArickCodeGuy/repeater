@@ -3,9 +3,17 @@
   width: 100vw;
   height: 100vh;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column;
   user-select: none; /* no text selection on mouse drag */
+
+  /* Swipe area below the header: swipes there move the card */
+  .GameView-area {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 
   /* Swipes are handled in JS. Set on children too: scrollable card sides
      would otherwise let the browser take the gesture and cancel the swipe */

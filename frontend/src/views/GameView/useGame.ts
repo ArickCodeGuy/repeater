@@ -55,5 +55,29 @@ export function useGame(playlistId: string | undefined) {
 
   const flip = () => setShowAnswer((shown) => !shown);
 
-  return { game, index, item, itemAt, isEnd, showAnswer, answer, up, flip };
+  /** Moving between cards records no answer. Not past the last card: the end card saves stats */
+  const canPrevious = !isEnd && index > 0;
+  const canNext = !isEnd && index < ids.length - 1;
+  const previous = () => {
+    if (game && canPrevious) show({ ...game, current_idx: index - 1 });
+  };
+  const next = () => {
+    if (game && canNext) show({ ...game, current_idx: index + 1 });
+  };
+
+  return {
+    game,
+    index,
+    item,
+    itemAt,
+    isEnd,
+    showAnswer,
+    answer,
+    up,
+    flip,
+    canPrevious,
+    canNext,
+    previous,
+    next,
+  };
 }
