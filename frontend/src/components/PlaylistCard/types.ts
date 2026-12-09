@@ -1,5 +1,5 @@
-import type { Playlist } from '@repeater/shared';
+import type { PlaylistDto } from '@repeater/shared';
 
 export type PlaylistCardProps = {
-  playlist: Playlist;
+  playlist: PlaylistDto;
 };

@@ -1,4 +1,4 @@
-import type { DeckFullDto, Playlist } from '@repeater/shared';
+import type { DeckFullDto, PlaylistDto } from '@repeater/shared';
 import { matchPublishedItemIds } from './matchPublishedItemIds';
 
 /**
@@ -7,10 +7,10 @@ import { matchPublishedItemIds } from './matchPublishedItemIds';
  * Other playlists are returned unchanged.
  */
 export function remapPlaylistsToDeck(
-  playlists: Playlist[],
+  playlists: PlaylistDto[],
   oldDeck: DeckFullDto,
   newDeck: DeckFullDto,
-): Playlist[] {
+): PlaylistDto[] {
   const itemIds = matchPublishedItemIds(oldDeck, newDeck);
   const mapIds = (ids: number[]) => ids.flatMap((id) => itemIds.get(id) ?? []);
 

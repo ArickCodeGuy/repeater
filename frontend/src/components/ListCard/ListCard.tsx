@@ -7,15 +7,26 @@ import type { ListCardProps } from './types';
 const DESCRIPTION_MAX_LENGTH = 30;
 
 /**
- * Card for main page lists. The whole card is a link to `to`;
+ * Card for main page lists. The whole card is a link to `to` (if given);
  * action buttons sit above the link, so clicking them doesn't follow it.
  */
-export function ListCard({ title, description, to, actions = [] }: ListCardProps) {
+export function ListCard({
+  title,
+  description,
+  to,
+  actions = [],
+}: ListCardProps) {
   return (
     <article className="ListCard">
-      <Link className="ListCard-link" to={to} title={title}>
-        {title}
-      </Link>
+      {to ? (
+        <Link className="ListCard-link" to={to} title={title}>
+          {title}
+        </Link>
+      ) : (
+        <span className="ListCard-link" title={title}>
+          {title}
+        </span>
+      )}
       <p className="ListCard-description" title={description}>
         {truncate(description, DESCRIPTION_MAX_LENGTH)}
       </p>

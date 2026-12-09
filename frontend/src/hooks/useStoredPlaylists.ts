@@ -1,4 +1,4 @@
-import type { Playlist } from '@repeater/shared';
+import type { PlaylistDto } from '@repeater/shared';
 import { useEffect, useState } from 'react';
 import {
   PLAYLISTS_CHANGED_EVENT,
@@ -6,7 +6,7 @@ import {
 } from '../storage/playlistsStorage';
 
 /** Saved playlists, re-read whenever they change in this tab or another one */
-export function useStoredPlaylists(): Playlist[] {
+export function useStoredPlaylists(): PlaylistDto[] {
   const [playlists, setPlaylists] = useState(readPlaylists);
 
   useEffect(() => {

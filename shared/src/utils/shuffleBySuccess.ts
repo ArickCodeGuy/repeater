@@ -1,5 +1,5 @@
 import type { DeckItem } from '../deck.js';
-import type { Playlist } from '../playlist.js';
+import type { PlaylistDto } from '../playlist.js';
 import { getSuccessBucket } from './getSuccessBucket.js';
 import { shuffle } from './shuffle.js';
 
@@ -15,7 +15,7 @@ const BUCKET_COUNT = 10;
  * @param random Returns a number in `[0, 1)`. Override for deterministic tests.
  */
 export const shuffleBySuccess = (
-  playlist: Playlist,
+  playlist: PlaylistDto,
   random: () => number = Math.random,
 ): void => {
   const stats = new Map(playlist.stats.item_stats.map((stat) => [stat.id, stat]));

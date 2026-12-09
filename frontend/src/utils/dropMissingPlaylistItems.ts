@@ -1,13 +1,13 @@
-import type { DeckFullDto, Playlist } from '@repeater/shared';
+import type { DeckFullDto, PlaylistDto } from '@repeater/shared';
 
 /**
  * Playlists of `deck` without the cards that are no longer in it
  * (from `items`, `deleted_items` and stats). Other playlists are returned unchanged.
  */
 export function dropMissingPlaylistItems(
-  playlists: Playlist[],
+  playlists: PlaylistDto[],
   deck: DeckFullDto,
-): Playlist[] {
+): PlaylistDto[] {
   const ids = new Set(deck.items.map((item) => item.id));
   const keep = (id: number) => ids.has(id);
 

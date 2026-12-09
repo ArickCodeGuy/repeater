@@ -12,7 +12,7 @@ export type ListCardProps = {
   title: string;
   /** Shown truncated to `DESCRIPTION_MAX_LENGTH`; full text on hover */
   description: string;
-  /** Where clicking the card leads */
-  to: string;
+  /** Where clicking the card leads. Without it the card is not a link */
+  to?: string;
   actions?: ListCardAction[];
 };

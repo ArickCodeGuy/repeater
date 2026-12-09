@@ -1,4 +1,4 @@
-import type { Playlist } from '@repeater/shared';
+import type { PlaylistDto } from '@repeater/shared';
 import { playlistsMock } from '../mocks/playlists';
 import { getNextPlaylistId } from '../utils/getNextPlaylistId';
 import { readStorage } from '../utils/readStorage';
@@ -11,12 +11,12 @@ const PLAYLISTS_KEY = 'repeater:playlists';
 export const PLAYLISTS_CHANGED_EVENT = 'repeater:playlists-changed';
 
 /** Saved playlists. In dev, mocks are shown until something is saved */
-export function readPlaylists(): Playlist[] {
+export function readPlaylists(): PlaylistDto[] {
   const fallback = import.meta.env.DEV ? playlistsMock : [];
-  return readStorage<Playlist[]>(PLAYLISTS_KEY, fallback, Array.isArray);
+  return readStorage<PlaylistDto[]>(PLAYLISTS_KEY, fallback, Array.isArray);
 }
 
-export function writePlaylists(playlists: Playlist[]): boolean {
+export function writePlaylists(playlists: PlaylistDto[]): boolean {
   const written = writeStorage(PLAYLISTS_KEY, playlists);
   window.dispatchEvent(new Event(PLAYLISTS_CHANGED_EVENT));
   return written;
@@ -31,12 +31,12 @@ export function removePlaylist(id: number): boolean {
 
 export function findPlaylist(
   id: string | number | undefined,
-): Playlist | undefined {
+): PlaylistDto | undefined {
   return readPlaylists().find((playlist) => String(playlist.id) === String(id));
 }
 
 /** Saves `draft` as a new playlist under the next free id. Returns the saved playlist */
-export function addPlaylist(draft: Playlist): Playlist {
+export function addPlaylist(draft: PlaylistDto): PlaylistDto {
   const playlists = readPlaylists();
   const playlist = { ...draft, id: getNextPlaylistId(playlists) };
   writePlaylists([...playlists, playlist]);
@@ -44,6 +44,6 @@ export function addPlaylist(draft: Playlist): Playlist {
 }
 
 /** Replaces the stored playlist with the same `id` (or adds it) */
-export function savePlaylist(playlist: Playlist): boolean {
+export function savePlaylist(playlist: PlaylistDto): boolean {
   return writePlaylists(replaceById(readPlaylists(), playlist));
 }

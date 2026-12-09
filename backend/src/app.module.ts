@@ -4,6 +4,9 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AuthModule } from './auth/auth.module';
 import { DecksModule } from './decks/decks.module';
 import { PingController } from './ping/ping.controller';
+import { UserDecksModule } from './user-decks/user-decks.module';
+import { UserInfoModule } from './user-info/user-info.module';
+import { UserPlaylistsModule } from './user-playlists/user-playlists.module';
 import type { Env } from './types';
 import { getDbConfig } from './utils/get-db-config';
 import { validateEnv } from './utils/validate-env';
@@ -17,6 +20,9 @@ import { validateEnv } from './utils/validate-env';
     }),
     AuthModule,
     DecksModule,
+    UserDecksModule,
+    UserPlaylistsModule,
+    UserInfoModule,
   ],
   controllers: [PingController],
 })

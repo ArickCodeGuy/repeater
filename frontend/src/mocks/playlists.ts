@@ -1,7 +1,7 @@
-import type { DeckItem, Playlist } from '@repeater/shared';
+import type { DeckItem, PlaylistDto } from '@repeater/shared';
 import { capitalsDeckMock, wordsDeckMock } from './localDecks';
 
-type ItemStat = Playlist['stats']['item_stats'][number];
+type ItemStat = PlaylistDto['stats']['item_stats'][number];
 
 const stat = (id: DeckItem['id'], success_count: number, total_count: number): ItemStat => ({
   id,
@@ -13,11 +13,11 @@ const [france, japan, italy, germany, spain, canada, australia, brazil, , turkey
   capitalsDeckMock.items.map((item) => item.id);
 
 /**
- * Mock of `Playlist`: 8 cards drawn from `capitalsDeckMock` (of 12).
+ * Mock of `PlaylistDto`: 8 cards drawn from `capitalsDeckMock` (of 12).
  * `germany` was deleted by the user. Stats cover several success-rate buckets;
  * cards without stats count as success rate `0`.
  */
-export const playlistMock: Playlist = {
+export const playlistMock: PlaylistDto = {
   id: 1,
   name: 'My capitals',
   description: 'Capitals I keep forgetting',
@@ -40,7 +40,7 @@ export const playlistMock: Playlist = {
 const [apple, house, water, friend, book] = wordsDeckMock.items.map((item) => item.id);
 
 /** Second mock: words deck, no stats yet, 2 cards deleted */
-export const wordsPlaylistMock: Playlist = {
+export const wordsPlaylistMock: PlaylistDto = {
   id: 2,
   name: 'English words',
   description: wordsDeckMock.description,
@@ -50,5 +50,5 @@ export const wordsPlaylistMock: Playlist = {
   stats: { item_stats: [] },
 };
 
-/** Mock of the user's saved `Playlist`s */
-export const playlistsMock: Playlist[] = [playlistMock, wordsPlaylistMock];
+/** Mock of the user's saved `PlaylistDto`s */
+export const playlistsMock: PlaylistDto[] = [playlistMock, wordsPlaylistMock];

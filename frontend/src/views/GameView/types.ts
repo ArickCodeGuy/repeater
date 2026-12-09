@@ -1,9 +1,9 @@
-import { DeckFullDto, DeckItem, Playlist } from '@repeater/shared';
+import { DeckFullDto, DeckItem, PlaylistDto } from '@repeater/shared';
 
 export type GameState = {
-  playlist: Playlist;
+  playlist: PlaylistDto;
   deck: DeckFullDto;
-  /** Playlist['items'][current_idx] */
+  /** PlaylistDto['items'][current_idx] */
   current_idx: number;
   answers: Map<DeckItem['id'], boolean>;
 };

@@ -3,6 +3,7 @@ import { InjectDataSource } from '@nestjs/typeorm';
 import { NEW_DECK_ITEM_ID, type DeckDto, type DeckFullDto } from '@repeater/shared';
 import { DataSource, type EntityManager } from 'typeorm';
 import { toDeckDto } from '../utils/to-deck-dto';
+import { UserDeckEntity } from '../user-decks/user-deck.entity';
 import { toDeckFullDto } from '../utils/to-deck-full-dto';
 import { DeckEntity } from './deck.entity';
 import { DeckItemEntity } from './deck-item.entity';
@@ -16,7 +17,7 @@ import { saveDeckItems } from './save-deck-items';
 export class DecksService {
   constructor(@InjectDataSource() private readonly dataSource: DataSource) {}
 
-  /** New decks are private until published */
+  /** New decks are private until published, and saved to the owner's decks (`UserDeck`) */
   create(userId: number, { name, description, items = [] }: DeckCreateDto): Promise<DeckFullDto> {
     const existing = items.find((item) => item.id !== NEW_DECK_ITEM_ID);
     if (existing) {
@@ -29,6 +30,7 @@ export class DecksService {
       const deck = await manager.save(
         manager.create(DeckEntity, { name, description, user_id: userId }),
       );
+      await manager.insert(UserDeckEntity, { user_id: userId, deck_id: deck.id });
       await saveDeckItems(manager, deck.id, items);
       return this.load(manager, deck);
     });

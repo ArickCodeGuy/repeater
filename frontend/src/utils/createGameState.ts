@@ -1,4 +1,4 @@
-import type { LocalDecks, Playlist } from '@repeater/shared';
+import type { LocalDecks, PlaylistDto } from '@repeater/shared';
 import type { GameState } from '../views/GameView/types';
 import { getPlaylistItems } from './getPlaylistItems';
 
@@ -8,7 +8,7 @@ import { getPlaylistItems } from './getPlaylistItems';
  * so `current_idx` always points to a card of `deck`
  */
 export function createGameState(
-  playlist: Playlist | undefined,
+  playlist: PlaylistDto | undefined,
   localDecks: LocalDecks,
 ): GameState | null {
   const deck = playlist && localDecks.find((d) => d.id === playlist.deck_id);
