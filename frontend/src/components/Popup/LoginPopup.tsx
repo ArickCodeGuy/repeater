@@ -60,9 +60,8 @@ export function LoginPopup() {
               value={formData.username ?? ''}
               label="Username"
               required
-              autofocus
               onChange={(username) => setFormData({ ...formData, username })}
-              inputProps={{ autoComplete: 'username' }}
+              inputProps={{ autoComplete: 'username', autoFocus: true }}
             />
           </div>
           <div className="kcol-12">

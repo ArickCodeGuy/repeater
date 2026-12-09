@@ -1,0 +1,22 @@
+// `.KModal` has a fixed 500px height: fit the content instead
+.KModal.DeleteOnlineDeckPopup {
+  width: min(420px, 95vw);
+  height: auto;
+}
+
+.DeleteOnlineDeckPopup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  p {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+}

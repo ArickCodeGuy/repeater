@@ -1,4 +1,9 @@
-import type { DeckCreateDto, DeckDto, DeckFullDto, DeckUpdateDto } from '@repeater/shared';
+import type {
+  DeckCreateDto,
+  DeckDto,
+  DeckFullDto,
+  DeckUpdateDto,
+} from '@repeater/shared';
 import { request } from './http';
 
 const DECK_ERRORS: Record<number, string> = {
@@ -10,7 +15,10 @@ const DECK_ERRORS: Record<number, string> = {
 /** Decks with `ids` (no items), in the order of `ids`. Missing ids are skipped. Public */
 function getList(ids: number[], signal?: AbortSignal): Promise<DeckDto[]> {
   if (!ids.length) return Promise.resolve([]);
-  return request({ url: '/deck/list', params: { ids: ids.join(',') }, signal }, DECK_ERRORS);
+  return request(
+    { url: '/deck/list', params: { ids: ids.join(',') }, signal },
+    DECK_ERRORS,
+  );
 }
 
 /** Deck with all items. Public */
@@ -28,9 +36,18 @@ function update(data: DeckUpdateDto): Promise<DeckFullDto> {
   return request({ method: 'POST', url: '/deck/update', data }, DECK_ERRORS);
 }
 
+/** Deletes the user's own deck from the server, for everyone. Needs sign in */
+function remove(id: number): Promise<void> {
+  return request(
+    { method: 'DELETE', url: `/deck/delete/${id}` },
+    { ...DECK_ERRORS, 403: 'You can only delete your own decks' },
+  );
+}
+
 export const deckController = {
   getList,
   getFull,
   create,
   update,
+  remove,
 };

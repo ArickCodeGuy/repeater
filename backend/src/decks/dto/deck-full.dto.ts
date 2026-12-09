@@ -28,12 +28,12 @@ export class DeckDto implements DeckDtoType {
 
   @ApiProperty({ example: false, description: 'Readable by other users' })
   is_public: boolean;
+
+  @ApiProperty({ example: 1, description: 'Owner' })
+  user_id: number;
 }
 
 export class DeckFullDto extends DeckDto implements DeckFullDtoType {
-  @ApiProperty({ example: 1, description: 'Owner' })
-  user_id: number;
-
   @ApiProperty({ type: [DeckItemDto] })
   items: DeckItemDto[];
 }

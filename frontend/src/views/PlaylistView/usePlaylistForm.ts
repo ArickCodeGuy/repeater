@@ -36,7 +36,8 @@ export function usePlaylistForm(playlist: PlaylistFullDto, isCreate: boolean) {
     showSuccessAlert({ title: 'Progress reset' });
   };
 
-  const save = () => {
+  /** Stores the form. `quiet`: no success alert. Returns whether it was stored */
+  const save = ({ quiet = false } = {}): boolean => {
     const changes = {
       name: isCreate ? name.trim() : name,
       description,
@@ -61,11 +62,14 @@ export function usePlaylistForm(playlist: PlaylistFullDto, isCreate: boolean) {
           : 'Could not save the playlist',
         content: errorToMessage(err),
       });
-      return;
+      return false;
     }
-    showSuccessAlert({
-      title: isCreate ? 'Playlist created' : 'Playlist saved',
-    });
+    if (!quiet) {
+      showSuccessAlert({
+        title: isCreate ? 'Playlist created' : 'Playlist saved',
+      });
+    }
+    return true;
   };
 
   return {

@@ -23,11 +23,11 @@ export type DeckItem = {
   deck_id: Deck['id'];
 };
 
-export type DeckDto = Pick<Deck, 'id' | 'name' | 'description' | 'is_public'>;
+export type DeckDto = Pick<Deck, 'id' | 'name' | 'description' | 'is_public' | 'user_id'>;
 
 export type DeckItemDto = Pick<DeckItem, 'id' | 'question' | 'answer'>;
 
-export type DeckFullDto = DeckDto & {
+export type DeckFullDto = Omit<DeckDto, 'user_id'> & {
   /** Owner. `null` for local decks that were never published */
   user_id: Deck['user_id'] | null;
   items: DeckItemDto[];

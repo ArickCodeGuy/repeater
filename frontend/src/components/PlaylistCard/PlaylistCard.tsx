@@ -31,7 +31,11 @@ export function PlaylistCard({ playlist }: PlaylistCardProps) {
           onClick: () =>
             navigate(replaceRouteParams('PLAYLIST', { id: playlist.id })),
         },
-        { label: 'Shuffle and play', icon: 'shuffle', onClick: shuffleAndPlay },
+        {
+          label: 'Shuffle by hardness and play',
+          icon: 'shuffle',
+          onClick: shuffleAndPlay,
+        },
         {
           label: 'Delete playlist',
           icon: 'trash',

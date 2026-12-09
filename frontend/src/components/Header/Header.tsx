@@ -1,8 +1,12 @@
 import './styles.scss';
 import { KButton } from 'figmaclone-uikit';
-import { showLoginPopup } from '../Popup/showPopup';
+import { useDispatch } from 'react-redux';
 import { Link } from 'react-router-dom';
+import { useCurrentUserName } from '../../hooks/useCurrentUserName';
 import { ROUTER_ROUTES } from '../../router/constants';
+import { loggedOut } from '../../store/auth';
+import { showSuccessAlert } from '../Alert/showAlert';
+import { showLoginPopup } from '../Popup/showPopup';
 
 export function Burger() {
   return (
@@ -14,7 +18,16 @@ export function Burger() {
   );
 }
 
+/** "Go Home" on the left; the signed in user's name and "Log out", or "Login", on the right */
 export function Header() {
+  const dispatch = useDispatch();
+  const userName = useCurrentUserName();
+
+  const logOut = () => {
+    dispatch(loggedOut());
+    showSuccessAlert({ title: 'Logged out' });
+  };
+
   return (
     <header className="Header">
       <div className="container">
@@ -26,14 +39,20 @@ export function Header() {
         </div>
 
         <div className="right">
-          {/* TODO: if logged in display name */}
-          <div className="name">Name</div>
-          {/* TODO: Log out on click */}
-          <KButton presetStyle="SECONDARY"> Log out </KButton>
-          {/* TODO: Hide if logged in */}
-          <KButton onClick={showLoginPopup} presetStyle="SECONDARY">
-            Login
-          </KButton>
+          {userName !== null ? (
+            <>
+              <div className="name" title={userName}>
+                {userName}
+              </div>
+              <KButton presetStyle="SECONDARY" onClick={logOut}>
+                Log out
+              </KButton>
+            </>
+          ) : (
+            <KButton onClick={showLoginPopup} presetStyle="SECONDARY">
+              Login
+            </KButton>
+          )}
         </div>
       </div>
     </header>
