@@ -1,4 +1,4 @@
-import type { DeckItemDto } from '@repeater/shared';
+import { MAX_DECK_ITEMS, type DeckItemDto } from '@repeater/shared';
 import type { DeckDraft } from '../types';
 import { isDeckItemContentEmpty } from './isDeckItemContentEmpty';
 import { CONTENT_CLASSES, parseDeckItemContent } from './parseDeckItemContent';
@@ -6,7 +6,6 @@ import { CONTENT_CLASSES, parseDeckItemContent } from './parseDeckItemContent';
 /** Same limits as the backend, so an imported deck can be published */
 const MAX_NAME = 200;
 const MAX_DESCRIPTION = 2000;
-const MAX_CARDS = 5000;
 const MAX_SIDE = 10_000;
 
 const isObject = (v: unknown): v is Record<string, unknown> =>
@@ -55,7 +54,9 @@ export function parseDeckFile(text: string): DeckDraft {
     );
   }
   if (!Array.isArray(items)) throw new Error('"items" must be a list of cards');
-  if (items.length > MAX_CARDS) throw new Error(`More than ${MAX_CARDS} cards`);
+  if (items.length > MAX_DECK_ITEMS) {
+    throw new Error(`More than ${MAX_DECK_ITEMS} cards (${items.length})`);
+  }
 
   const cards = items.map((item: unknown, i): DeckItemDto => {
     if (!isObject(item)) throw new Error(`Card ${i + 1} must be an object`);

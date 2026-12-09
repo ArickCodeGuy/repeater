@@ -1,6 +1,7 @@
 import { store } from '../../store/store';
 import { alertShown, type Alert } from '../../store/alerts';
 import { ApiError, DEFAULT_ERROR_MESSAGES } from '../../api/ApiError';
+import { LimitError } from '../../storage/LimitError';
 
 type ShowAlertOptions = {
   title?: string;
@@ -32,7 +33,9 @@ export function showErrorAlert(options: ShowAlertOptions): void {
   show('ERROR', options);
 }
 
-/** Text for a failed request: `ApiError`'s message, a generic one for anything else */
+/** Text for a failed action: the message of `ApiError` or `LimitError`, a generic one otherwise */
 export function errorToMessage(err: unknown): string {
-  return err instanceof ApiError ? err.message : DEFAULT_ERROR_MESSAGES[0];
+  return err instanceof ApiError || err instanceof LimitError
+    ? err.message
+    : DEFAULT_ERROR_MESSAGES[0];
 }

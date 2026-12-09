@@ -10,6 +10,7 @@ import {
 } from '@nestjs/common';
 import {
   ApiBadRequestResponse,
+  ApiConflictResponse,
   ApiBearerAuth,
   ApiCreatedResponse,
   ApiForbiddenResponse,
@@ -39,7 +40,10 @@ export class DecksController {
 
   @Post('create')
   @ApiCreatedResponse({ type: DeckFullDto })
-  @ApiBadRequestResponse({ description: 'Invalid body, or an item id other than -1' })
+  @ApiConflictResponse({ description: 'You already have 64 online decks' })
+  @ApiBadRequestResponse({
+    description: 'Invalid body (more than 1024 items included), or an item id other than -1',
+  })
   create(@CurrentUser() user: JwtPayload, @Body() body: DeckCreateDto): Promise<DeckFullDtoType> {
     return this.decks.create(user.sub, body);
   }
@@ -48,7 +52,9 @@ export class DecksController {
   @HttpCode(200)
   @ApiOkResponse({ type: DeckFullDto })
   @ApiBadRequestResponse({
-    description: 'Invalid body, or an item (in items or delete_items) not belonging to this deck',
+    description:
+      'Invalid body, an item (in items or delete_items) not belonging to this deck, ' +
+      'or the deck would have more than 1024 items',
   })
   @ApiForbiddenResponse({ description: 'Deck belongs to another user' })
   @ApiNotFoundResponse({ description: 'Deck not found' })

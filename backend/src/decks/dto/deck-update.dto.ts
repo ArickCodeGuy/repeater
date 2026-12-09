@@ -1,5 +1,5 @@
 import { ApiProperty } from '@nestjs/swagger';
-import type { DeckUpdateDto as DeckUpdateDtoType } from '@repeater/shared';
+import { MAX_DECK_ITEMS, type DeckUpdateDto as DeckUpdateDtoType } from '@repeater/shared';
 import { ArrayMaxSize, IsArray, IsInt, IsOptional, Min } from 'class-validator';
 import { DeckCreateDto } from './deck-create.dto';
 
@@ -14,10 +14,15 @@ export class DeckUpdateDto extends DeckCreateDto implements DeckUpdateDtoType {
   @Min(1)
   id: number;
 
-  @ApiProperty({ type: [Number], required: false, example: [2, 3], description: 'Ids of items to delete' })
+  @ApiProperty({
+    type: [Number],
+    required: false,
+    example: [2, 3],
+    description: 'Ids of items to delete',
+  })
   @IsOptional()
   @IsArray()
-  @ArrayMaxSize(5000)
+  @ArrayMaxSize(MAX_DECK_ITEMS)
   @IsInt({ each: true })
   @Min(1, { each: true })
   delete_items?: number[];

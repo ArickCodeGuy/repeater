@@ -1,6 +1,7 @@
 import { KTitle } from 'figmaclone-uikit';
 import type { UserInfoDto } from '@repeater/shared';
 import type { ReactNode } from 'react';
+import { showErrorAlert } from '../../components/Alert/showAlert';
 import { DeckList } from '../../components/DeckList/DeckList';
 import { OnlineDeckList } from '../../components/OnlineDeckList/OnlineDeckList';
 import { OnlinePlaylistList } from '../../components/OnlinePlaylistList/OnlinePlaylistList';
@@ -8,6 +9,8 @@ import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
 import { useNavigate } from 'react-router-dom';
 import { useCreateDeckFromFile } from '../../hooks/useCreateDeckFromFile';
 import { useUserInfo } from '../../hooks/useUserInfo';
+import { canAddLocalDeck } from '../../storage/localDecksStorage';
+import { LOCAL_DECKS_LIMIT_MESSAGE } from '../../storage/LimitError';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { NEW_ID } from '../../utils/newId';
@@ -52,7 +55,12 @@ export function HomeView() {
                     // New deck
                     iconLeft: 'plus',
                     onClick: () =>
-                      navigate(replaceRouteParams('DECK', { id: NEW_ID })),
+                      canAddLocalDeck()
+                        ? navigate(replaceRouteParams('DECK', { id: NEW_ID }))
+                        : showErrorAlert({
+                            title: 'Deck limit reached',
+                            content: LOCAL_DECKS_LIMIT_MESSAGE,
+                          }),
                   },
                   {
                     iconLeft: 'file-import',

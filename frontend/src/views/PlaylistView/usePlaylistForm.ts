@@ -1,7 +1,11 @@
 import type { PlaylistFullDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { showSuccessAlert } from '../../components/Alert/showAlert';
+import {
+  errorToMessage,
+  showErrorAlert,
+  showSuccessAlert,
+} from '../../components/Alert/showAlert';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { findLocalDeck } from '../../storage/localDecksStorage';
 import {
@@ -39,12 +43,25 @@ export function usePlaylistForm(playlist: PlaylistFullDto, isCreate: boolean) {
       items: cards.items,
       deleted_items: cards.deletedItems,
     };
-    if (isCreate) {
-      const created = addPlaylist({ ...playlist, ...changes });
-      navigate(replaceRouteParams('PLAYLIST', { id: created.id }));
-    } else {
-      // Read again: stats may have changed since the page opened
-      savePlaylist({ ...(findPlaylist(playlist.id) ?? playlist), ...changes });
+    try {
+      if (isCreate) {
+        const created = addPlaylist({ ...playlist, ...changes });
+        navigate(replaceRouteParams('PLAYLIST', { id: created.id }));
+      } else {
+        // Read again: stats may have changed since the page opened
+        savePlaylist({
+          ...(findPlaylist(playlist.id) ?? playlist),
+          ...changes,
+        });
+      }
+    } catch (err) {
+      showErrorAlert({
+        title: isCreate
+          ? 'Could not create the playlist'
+          : 'Could not save the playlist',
+        content: errorToMessage(err),
+      });
+      return;
     }
     showSuccessAlert({
       title: isCreate ? 'Playlist created' : 'Playlist saved',

@@ -2,6 +2,7 @@ import { Controller, Delete, HttpCode, Param, ParseIntPipe, Post, UseGuards } fr
 import {
   ApiBadRequestResponse,
   ApiBearerAuth,
+  ApiConflictResponse,
   ApiNoContentResponse,
   ApiNotFoundResponse,
   ApiTags,
@@ -25,6 +26,7 @@ export class UserPlaylistsController {
   @HttpCode(204)
   @ApiNoContentResponse({ description: 'Playlist is in your playlists (saving twice is fine)' })
   @ApiNotFoundResponse({ description: 'Playlist not found' })
+  @ApiConflictResponse({ description: 'You already have 64 playlists saved' })
   add(@CurrentUser() user: JwtPayload, @Param('id', ParseIntPipe) id: number): Promise<void> {
     return this.userPlaylists.add(user.sub, id);
   }

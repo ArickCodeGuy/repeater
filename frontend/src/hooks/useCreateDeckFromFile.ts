@@ -1,5 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import { showErrorAlert } from '../components/Alert/showAlert';
+import { canAddLocalDeck } from '../storage/localDecksStorage';
+import { LOCAL_DECKS_LIMIT_MESSAGE } from '../storage/LimitError';
 import { replaceRouteParams } from '../router/replaceRouteParams';
 import type { DeckCreateRouteState } from '../views/DeckView/types';
 import { NEW_ID } from '../utils/newId';
@@ -17,6 +19,13 @@ export function useCreateDeckFromFile(): () => Promise<void> {
   const navigate = useNavigate();
 
   return async () => {
+    if (!canAddLocalDeck()) {
+      showErrorAlert({
+        title: 'Deck limit reached',
+        content: LOCAL_DECKS_LIMIT_MESSAGE,
+      });
+      return;
+    }
     const file = await pickFile('.json,application/json');
     if (!file) return;
     try {

@@ -4,6 +4,9 @@ import { deckToFile } from '../../utils/deckToFile';
 import { downloadJson } from '../../utils/downloadJson';
 import { getCreatePlaylistUrl } from '../../utils/getCreatePlaylistUrl';
 import { toFileName } from '../../utils/toFileName';
+import { canAddPlaylist } from '../../storage/playlistsStorage';
+import { PLAYLISTS_LIMIT_MESSAGE } from '../../storage/LimitError';
+import { showErrorAlert } from '../Alert/showAlert';
 import { ListCard } from '../ListCard/ListCard';
 import { showDeleteDeckPopup } from '../Popup/showPopup';
 import type { ListCardAction } from '../ListCard/types';
@@ -17,7 +20,13 @@ export function DeckCard({ deck }: DeckCardProps) {
     {
       label: 'Create playlist',
       icon: 'plus',
-      onClick: () => navigate(getCreatePlaylistUrl(deck.id)),
+      onClick: () =>
+        canAddPlaylist()
+          ? navigate(getCreatePlaylistUrl(deck.id))
+          : showErrorAlert({
+              title: 'Playlist limit reached',
+              content: PLAYLISTS_LIMIT_MESSAGE,
+            }),
     },
     {
       label: 'Download as JSON',

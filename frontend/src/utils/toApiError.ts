@@ -10,8 +10,8 @@ const serverMessage = (data: unknown): string | undefined => {
 
 /**
  * Any request error -> `ApiError` with a user-facing message.
- * `messages` override the defaults by status. For `400` without an override
- * the server's own validation message is used (e.g. "password must be longer...").
+ * `messages` override the defaults by status. For `400` and `409` without an override
+ * the server's own message is used (e.g. "password must be longer...", a limit reached).
  */
 export function toApiError(err: unknown, messages: Record<number, string> = {}): ApiError {
   if (err instanceof ApiError) return err;
@@ -20,7 +20,7 @@ export function toApiError(err: unknown, messages: Record<number, string> = {}):
   }
 
   const { status, data } = err.response;
-  const fromServer = status === 400 ? serverMessage(data) : undefined;
+  const fromServer = status === 400 || status === 409 ? serverMessage(data) : undefined;
   const message =
     messages[status] ?? fromServer ?? DEFAULT_ERROR_MESSAGES[status] ?? SERVER_ERROR_MESSAGE;
   return new ApiError(status, message);

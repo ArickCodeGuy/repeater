@@ -1,10 +1,10 @@
-import type { DeckItemDto } from '@repeater/shared';
+import { MAX_DECK_ITEMS, type DeckItemDto } from '@repeater/shared';
 import { KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
+import { showErrorAlert } from '../../components/Alert/showAlert';
 import { CreateCardPopup } from '../../components/CreateCardPopup/CreateCardPopup';
-import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
-import type { DeckItemsTableColumn } from '../../components/DeckItemsTable/types';
-import { useTableSelection } from '../../hooks/useTableSelection';
+import { DECK_ITEMS_LIMIT_MESSAGE } from '../../storage/LimitError';
+import { DeckCardsTable } from './DeckCardsTable';
 import { useEditCard } from './useEditCard';
 
 type Id = DeckItemDto['id'];
@@ -16,7 +16,7 @@ type DeckCardsSectionProps = {
   deleteItems: (ids: Id[]) => void;
 };
 
-/** "Cards": table with row and group actions, new card and edit card popups */
+/** "Cards": title with "Create new card", the cards table, new card and edit card popups */
 export function DeckCardsSection({
   items,
   addCard,
@@ -25,9 +25,16 @@ export function DeckCardsSection({
 }: DeckCardsSectionProps) {
   const [isCreateCardShown, setCreateCardShown] = useState(false);
   const edit = useEditCard(items);
-  const selection = useTableSelection<DeckItemsTableColumn>(
-    items.map((item) => String(item.id)),
-  );
+
+  /** The new card popup, unless the deck is full */
+  const openCreateCard = () => {
+    if (items.length < MAX_DECK_ITEMS) setCreateCardShown(true);
+    else
+      showErrorAlert({
+        title: 'Deck is full',
+        content: DECK_ITEMS_LIMIT_MESSAGE,
+      });
+  };
 
   return (
     <>
@@ -36,42 +43,16 @@ export function DeckCardsSection({
           {
             iconLeft: 'plus',
             title: 'Create new card',
-            onClick: () => setCreateCardShown(true),
+            onClick: openCreateCard,
           },
         ]}
       >
         Cards ({items.length})
       </KTitle>
-      <DeckItemsTable
+      <DeckCardsTable
         items={items}
-        tableProps={{
-          onRowDoubleClick: (row) => edit.open(Number(row.key)),
-          actions: [
-            {
-              icon: 'pen',
-              title: 'Edit item',
-              action: (row) => edit.open(Number(row.key)),
-            },
-            {
-              icon: 'trash',
-              title: 'Delete item',
-              action: (row) => deleteItems([Number(row.key)]),
-            },
-          ],
-          selectable: true,
-          selectedRows: selection.selectedRows,
-          onSelectedRowsChange: selection.onSelectedRowsChange,
-          selectActions: [
-            {
-              iconLeft: 'trash',
-              children: 'Delete selected',
-              action: (rows) => {
-                deleteItems(rows.map((row) => Number(row.key)));
-                selection.clear();
-              },
-            },
-          ],
-        }}
+        onEdit={edit.open}
+        deleteItems={deleteItems}
       />
       <CreateCardPopup
         isShown={isCreateCardShown}

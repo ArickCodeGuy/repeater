@@ -1,5 +1,5 @@
 import { ApiProperty } from '@nestjs/swagger';
-import type { DeckCreateDto as DeckCreateDtoType } from '@repeater/shared';
+import { MAX_DECK_ITEMS, type DeckCreateDto as DeckCreateDtoType } from '@repeater/shared';
 import { Type } from 'class-transformer';
 import {
   ArrayMaxSize,
@@ -23,10 +23,10 @@ export class DeckCreateDto implements DeckCreateDtoType {
   @MaxLength(2000)
   description: string;
 
-  @ApiProperty({ type: [DeckItemUpdateDto], required: false })
+  @ApiProperty({ type: [DeckItemUpdateDto], required: false, maxItems: MAX_DECK_ITEMS })
   @IsOptional()
   @IsArray()
-  @ArrayMaxSize(5000)
+  @ArrayMaxSize(MAX_DECK_ITEMS)
   @ValidateNested({ each: true })
   @Type(() => DeckItemUpdateDto)
   items?: DeckItemUpdateDto[];

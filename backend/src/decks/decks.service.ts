@@ -1,8 +1,9 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { InjectDataSource } from '@nestjs/typeorm';
-import { NEW_DECK_ITEM_ID, type DeckDto, type DeckFullDto } from '@repeater/shared';
+import { MAX_DECK_ITEMS, NEW_DECK_ITEM_ID, type DeckDto, type DeckFullDto } from '@repeater/shared';
 import { DataSource, type EntityManager } from 'typeorm';
 import { toDeckDto } from '../utils/to-deck-dto';
+import { assertUserDecksLimit } from '../user-decks/assert-user-decks-limit';
 import { UserDeckEntity } from '../user-decks/user-deck.entity';
 import { toDeckFullDto } from '../utils/to-deck-full-dto';
 import { DeckEntity } from './deck.entity';
@@ -17,7 +18,10 @@ import { saveDeckItems } from './save-deck-items';
 export class DecksService {
   constructor(@InjectDataSource() private readonly dataSource: DataSource) {}
 
-  /** New decks are private until published, and saved to the owner's decks (`UserDeck`) */
+  /**
+   * New decks are private until published, and saved to the owner's decks (`UserDeck`).
+   * `409` if the owner already has `MAX_USER_DECKS` decks saved
+   */
   create(userId: number, { name, description, items = [] }: DeckCreateDto): Promise<DeckFullDto> {
     const existing = items.find((item) => item.id !== NEW_DECK_ITEM_ID);
     if (existing) {
@@ -27,6 +31,8 @@ export class DecksService {
     }
 
     return this.dataSource.transaction(async (manager) => {
+      // The new deck is saved to the owner's decks: refuse before creating it
+      await assertUserDecksLimit(manager, userId);
       const deck = await manager.save(
         manager.create(DeckEntity, { name, description, user_id: userId }),
       );
@@ -52,6 +58,13 @@ export class DecksService {
       await manager.save(deck);
       await deleteDeckItems(manager, deck.id, delete_items);
       await saveDeckItems(manager, deck.id, items);
+      // Checked after the changes: throwing rolls them back
+      const count = await manager.countBy(DeckItemEntity, { deck_id: deck.id });
+      if (count > MAX_DECK_ITEMS) {
+        throw new BadRequestException(
+          `A deck can have at most ${MAX_DECK_ITEMS} items, this update would make ${count}`,
+        );
+      }
       return this.load(manager, deck);
     });
   }
