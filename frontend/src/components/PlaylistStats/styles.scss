@@ -1,0 +1,88 @@
+.PlaylistStats {
+  /* Success groups, worst to best; not practiced is neutral */
+  --stats-b0: #ef4444;
+  --stats-b1: #f97316;
+  --stats-b2: #eab308;
+  --stats-b3: #84cc16;
+  --stats-b4: #22c55e;
+  --stats-none: rgba(var(--rgba-contrast), 0.2);
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 10px;
+    margin: 0;
+  }
+
+  .tile {
+    padding: 10px 12px;
+    border-radius: var(--block-roundness);
+    background-color: var(--block-color);
+
+    dt {
+      font-size: 0.85em;
+      opacity: 0.75;
+    }
+
+    dd {
+      margin: 4px 0 0;
+      color: var(--color-primary);
+      font-size: 1.3em;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  .bar {
+    display: flex;
+    gap: 2px;
+    height: 12px;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+
+  .segment {
+    flex-basis: 0;
+    min-width: 4px;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9em;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .empty {
+      opacity: 0.45;
+    }
+  }
+
+  .swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+  }
+
+  @for $i from 0 through 4 {
+    .b#{$i} {
+      background-color: var(--stats-b#{$i});
+    }
+  }
+
+  .none {
+    background-color: var(--stats-none);
+  }
+}

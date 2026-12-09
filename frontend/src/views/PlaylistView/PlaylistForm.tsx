@@ -3,6 +3,7 @@ import { KButton, KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
+import { PlaylistStats } from '../../components/PlaylistStats/PlaylistStats';
 import { ResetProgressPopup } from '../../components/ResetProgressPopup/ResetProgressPopup';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { AddedCardsSection } from './AddedCardsSection';
@@ -19,6 +20,8 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
   const form = usePlaylistForm(playlist, isCreate);
   const { deck, name, setName, description, setDescription, save } = form;
   const [isResetShown, setResetShown] = useState(false);
+  const { item_stats, play_count, total_time } = form.stats;
+  const hasProgress = item_stats.length > 0 || play_count > 0 || total_time > 0;
 
   const actions = (
     <div className="form-actions">
@@ -33,9 +36,9 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
         <KButton
           iconLeft="rotate-left"
           presetStyle="SECONDARY"
-          disabled={!form.stats.item_stats.length}
+          disabled={!hasProgress}
           title={
-            form.stats.item_stats.length
+            hasProgress
               ? "Delete the practice stats of this playlist's cards"
               : 'No progress yet'
           }
@@ -66,6 +69,12 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
           {deck ? deck.name : 'Not downloaded'} (#{playlist.deck_id})
         </Link>
       </div>
+      {!isCreate && (
+        <>
+          <KTitle>Stats</KTitle>
+          <PlaylistStats stats={form.stats} items={form.items} />
+        </>
+      )}
       <AddedCardsSection form={form} />
       <DeletedCardsSection form={form} />
       {actions}

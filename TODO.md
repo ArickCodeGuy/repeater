@@ -104,10 +104,10 @@
 - [x] `presetStyle` for `KTitle` actions
 - [x] Create webapp from frontend
 - [x] Record `total_time` and `play_count` in game stats
+- [x] Playlist edit add stats section
 - [ ] Limit offline decks count to `10`
 - [ ] Limit playlist count to `64` (front and back)
 - [ ] Limit deck item count for deck to `1024` (front and back)
-- [ ] Playlist edit add stats section
 - [ ] Shuffle and play on playlist page
 - [ ] Publish unpublish on deck page
 - [ ] Save to server on deck page
