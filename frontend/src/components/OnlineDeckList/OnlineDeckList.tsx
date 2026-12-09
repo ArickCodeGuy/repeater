@@ -47,21 +47,11 @@ export function OnlineDeckList({ decks, onChanged }: OnlineDeckListProps) {
         });
         const actions: ListCardAction[] = [
           action('Create playlist', 'plus', () => void createPlaylist(deck)),
-          ...(isDownloaded
-            ? []
-            : [
-                action(
-                  'Save locally',
-                  'cloud-arrow-down',
-                  () => void download(deck),
-                ),
-              ]),
           action(
             'Download as JSON',
             'file-arrow-down',
             () => void downloadJson(deck),
           ),
-          action('Remove from online decks', 'xmark', () => void remove(deck)),
           ...(deck.user_id === userId
             ? [action('Delete deck', 'trash', () => setDeleting(deck))]
             : []),

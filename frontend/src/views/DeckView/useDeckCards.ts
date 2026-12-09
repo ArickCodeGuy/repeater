@@ -8,11 +8,11 @@ import { DECK_ITEMS_LIMIT_MESSAGE } from '../../storage/LimitError';
 import { getNextLocalItemId } from '../../utils/getNextLocalItemId';
 import { pluralizeCards } from '../../utils/pluralizeCards';
 
-/** Cards of `DeckForm` and their changes. Stored only when the form is saved */
-export function useDeckCards(deck: DeckFullDto, isCreate: boolean) {
+/** Cards of `DeckForm` and their changes. Stored only when the form is saved (`saveLabel` button) */
+export function useDeckCards(deck: DeckFullDto, saveLabel: string) {
   const [items, setItems] = useState(deck.items);
 
-  const keepHint = `Press ${isCreate ? 'Create' : 'Save locally'} to keep it`;
+  const keepHint = `Press ${saveLabel} to keep it`;
 
   /**
    * New card with a temporary negative id; publishing creates it on the server.

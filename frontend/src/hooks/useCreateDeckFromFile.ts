@@ -13,13 +13,16 @@ const MAX_FILE_BYTES = 10 * 1024 * 1024;
 
 /**
  * "Create from file": asks for a deck JSON file and opens the create page filled from it.
- * Shows an error alert if the file can't be read
+ * Shows an error alert if the file can't be read.
+ * `online`: the create page creates the deck on the server (no local deck limit then)
  */
-export function useCreateDeckFromFile(): () => Promise<void> {
+export function useCreateDeckFromFile({
+  online = false,
+} = {}): () => Promise<void> {
   const navigate = useNavigate();
 
   return async () => {
-    if (!canAddLocalDeck()) {
+    if (!online && !canAddLocalDeck()) {
       showErrorAlert({
         title: 'Deck limit reached',
         content: LOCAL_DECKS_LIMIT_MESSAGE,
@@ -33,6 +36,7 @@ export function useCreateDeckFromFile(): () => Promise<void> {
         throw new Error('The file is larger than 10 MB');
       const state: DeckCreateRouteState = {
         draft: parseDeckFile(await file.text()),
+        online,
       };
       navigate(replaceRouteParams('DECK', { id: NEW_ID }), { state });
     } catch (err) {

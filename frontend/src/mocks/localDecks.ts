@@ -29,7 +29,7 @@ const createDeck = (
 });
 
 export const capitalsDeckMock = createDeck(
-  1,
+  -2,
   'Capitals',
   'Capitals of the world',
   101,
@@ -50,7 +50,7 @@ export const capitalsDeckMock = createDeck(
 );
 
 export const wordsDeckMock = createDeck(
-  2,
+  -3,
   'English words',
   'English → Russian',
   201,

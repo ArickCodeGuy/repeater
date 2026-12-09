@@ -26,7 +26,8 @@ export function DeckView() {
   const { id } = useParams<'id'>();
   const location = useLocation();
   const isCreate = isNewId(id);
-  const draft = (location.state as DeckCreateRouteState)?.draft;
+  const state = location.state as DeckCreateRouteState;
+  const draft = state?.draft;
   const deck = isCreate ? { ...NEW_DECK, ...draft } : findLocalDeck(id);
 
   return (
@@ -38,6 +39,7 @@ export function DeckView() {
             key={`${deck.id}:${location.key}`}
             deck={deck}
             isCreate={isCreate}
+            isOnline={isCreate && state?.online === true}
           />
         ) : (
           <KTitle>Deck not found</KTitle>

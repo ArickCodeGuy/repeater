@@ -17,8 +17,15 @@ import { readPlaylists, writePlaylists } from '../../storage/playlistsStorage';
 import { dropMissingPlaylistItems } from '../../utils/dropMissingPlaylistItems';
 import { useDeckCards } from './useDeckCards';
 
-/** State and actions of `DeckForm`. Changes are stored only on `save` */
-export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
+/**
+ * State and actions of `DeckForm`. Changes are stored only on `save`.
+ * `saveLabel`: text of the button that stores them, for hints
+ */
+export function useDeckForm(
+  deck: DeckFullDto,
+  isCreate: boolean,
+  saveLabel: string,
+) {
   const navigate = useNavigate();
   const { publish, publishing } = usePublishDeck();
   const [name, setName] = useState(deck.name);
@@ -26,7 +33,7 @@ export function useDeckForm(deck: DeckFullDto, isCreate: boolean) {
   /** Cards. Saved together with name and description */
   const { items, setItems, addCard, updateItem, deleteItems } = useDeckCards(
     deck,
-    isCreate,
+    saveLabel,
   );
 
   /** Stored deck with the form's values. Read again: it may have changed since the page opened */

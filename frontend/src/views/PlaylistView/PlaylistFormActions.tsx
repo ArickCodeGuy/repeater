@@ -24,7 +24,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
         disabled={!canSave}
         onClick={props.onSave}
       >
-        {isCreate ? 'Create' : 'Save locally'}
+        {isCreate ? 'Create' : 'Save'}
       </KButton>
       {!isCreate && (
         <>

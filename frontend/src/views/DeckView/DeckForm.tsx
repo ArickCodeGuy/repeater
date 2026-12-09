@@ -1,22 +1,22 @@
 import type { DeckFullDto } from '@repeater/shared';
-import { KButton, KTitle } from 'figmaclone-uikit';
-import { useSelector } from 'react-redux';
+import { KTitle } from 'figmaclone-uikit';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
-import { useCurrentUserId } from '../../hooks/useCurrentUserId';
-import { selectIsLoggedIn } from '../../store/auth';
-import { isOwnDeck } from '../../utils/isOwnDeck';
 import { DeckCardsSection } from './DeckCardsSection';
+import { DeckFormActions } from './DeckFormActions';
+import { useCreateOnlineDeck } from './useCreateOnlineDeck';
 import { useDeckForm } from './useDeckForm';
 
 type DeckFormProps = {
   deck: DeckFullDto;
   /** New deck: saving creates it, publishing is not available yet */
   isCreate: boolean;
+  /** New deck created on the server ("Create online"), not in this browser */
+  isOnline?: boolean;
 };
 
-export function DeckForm({ deck, isCreate }: DeckFormProps) {
-  const isLoggedIn = useSelector(selectIsLoggedIn);
-  const userId = useCurrentUserId();
+export function DeckForm({ deck, isCreate, isOnline = false }: DeckFormProps) {
+  const { createOnline, creating } = useCreateOnlineDeck();
+  const saveLabel = isOnline ? 'Create online' : isCreate ? 'Create' : 'Save';
   const {
     name,
     setName,
@@ -29,40 +29,13 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
     publishEdited,
     publishing,
     save,
-  } = useDeckForm(deck, isCreate);
-
-  const actions = (
-    <div className="form-actions">
-      <KButton
-        iconLeft={isCreate ? 'plus' : 'floppy-disk'}
-        disabled={!name.trim()}
-        onClick={save}
-      >
-        {isCreate ? 'Create' : 'Save locally'}
-      </KButton>
-      {!isCreate && (
-        <KButton
-          iconLeft="cloud-arrow-up"
-          presetStyle="SECONDARY"
-          disabled={!isLoggedIn || publishing || !name.trim()}
-          title={
-            !isLoggedIn
-              ? 'Sign in to publish'
-              : isOwnDeck(deck, userId)
-                ? 'Update your published deck'
-                : 'Publish as your new deck'
-          }
-          onClick={() => void publishEdited()}
-        >
-          Publish
-        </KButton>
-      )}
-    </div>
-  );
+  } = useDeckForm(deck, isCreate, saveLabel);
 
   return (
     <>
-      <KTitle>{isCreate ? 'New deck' : 'Editing deck'}</KTitle>
+      <KTitle>
+        {isOnline ? 'New online deck' : isCreate ? 'New deck' : 'Editing deck'}
+      </KTitle>
       <NameDescriptionFields
         id={isCreate ? 'New' : String(deck.id)}
         name={name}
@@ -76,7 +49,18 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
         updateItem={updateItem}
         deleteItems={deleteItems}
       />
-      {actions}
+      <DeckFormActions
+        deck={deck}
+        isCreate={isCreate}
+        isOnline={isOnline}
+        saveLabel={saveLabel}
+        canSave={name.trim() !== ''}
+        onSave={save}
+        creating={creating}
+        onCreateOnline={() => void createOnline(name, description, items)}
+        publishing={publishing}
+        onPublish={() => void publishEdited()}
+      />
     </>
   );
 }

@@ -1,24 +1,19 @@
 import { KTitle } from 'figmaclone-uikit';
 import type { UserInfoDto } from '@repeater/shared';
 import type { ReactNode } from 'react';
-import { showErrorAlert } from '../../components/Alert/showAlert';
 import { DeckList } from '../../components/DeckList/DeckList';
 import { OnlineDeckList } from '../../components/OnlineDeckList/OnlineDeckList';
 import { OnlinePlaylistList } from '../../components/OnlinePlaylistList/OnlinePlaylistList';
 import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
-import { useNavigate } from 'react-router-dom';
-import { useCreateDeckFromFile } from '../../hooks/useCreateDeckFromFile';
 import { useUserInfo } from '../../hooks/useUserInfo';
-import { canAddLocalDeck } from '../../storage/localDecksStorage';
-import { LOCAL_DECKS_LIMIT_MESSAGE } from '../../storage/LimitError';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
-import { replaceRouteParams } from '../../router/replaceRouteParams';
-import { NEW_ID } from '../../utils/newId';
+import { useDeckTitleActions } from './useDeckTitleActions';
 
 export function HomeView() {
-  const navigate = useNavigate();
   const userInfo = useUserInfo();
-  const createDeckFromFile = useCreateDeckFromFile();
+  const deckActions = useDeckTitleActions(
+    userInfo.status === 'loaded' ? userInfo.info : null,
+  );
 
   /** Online section content: the list once loaded, otherwise the request's state */
   const online = (list: (info: UserInfoDto) => ReactNode) => {
@@ -48,27 +43,7 @@ export function HomeView() {
               <PlaylistList />
             </div>
             <div className="kcol-12">
-              <KTitle
-                children="Local Decks"
-                actions={[
-                  {
-                    iconLeft: 'plus',
-                    title: 'New deck',
-                    onClick: () =>
-                      canAddLocalDeck()
-                        ? navigate(replaceRouteParams('DECK', { id: NEW_ID }))
-                        : showErrorAlert({
-                            title: 'Deck limit reached',
-                            content: LOCAL_DECKS_LIMIT_MESSAGE,
-                          }),
-                  },
-                  {
-                    iconLeft: 'file-import',
-                    title: 'Create from file',
-                    onClick: () => void createDeckFromFile(),
-                  },
-                ]}
-              />
+              <KTitle children="Local Decks" actions={deckActions.local} />
               <DeckList />
             </div>
             <div className="kcol-12">
@@ -81,7 +56,7 @@ export function HomeView() {
               ))}
             </div>
             <div className="kcol-12">
-              <KTitle children="Online Decks" />
+              <KTitle children="Online Decks" actions={deckActions.online} />
               {online((info) => (
                 <OnlineDeckList
                   decks={info.decks}
