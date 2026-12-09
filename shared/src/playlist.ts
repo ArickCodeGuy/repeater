@@ -7,7 +7,7 @@ import { Deck, DeckFullDto, DeckItem } from './deck.js';
  *
  * After that adds cards to it
  */
-export type PlaylistDto = Pick<
+export type PlaylistFullDto = Pick<
   Playlist,
   'id' | 'deck_id' | 'description' | 'name'
 > & {
@@ -29,6 +29,8 @@ export type PlaylistDto = Pick<
     }[];
   };
 };
+
+export type PlaylistDto = Pick<Playlist, 'id' | 'name' | 'description'>;
 
 /** Table */
 export type Playlist = {

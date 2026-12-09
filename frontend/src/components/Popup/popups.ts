@@ -1,5 +1,6 @@
 import type { ComponentType } from 'react';
 import type { PopupContentProps, PopupName } from '../../store/popup';
+import { DeleteDeckPopup } from './DeleteDeckPopup';
 import { DeletePlaylistPopup } from './DeletePlaylistPopup';
 import { LoginPopup } from './LoginPopup';
 import { KModalProps } from 'figmaclone-uikit';
@@ -9,6 +10,7 @@ export const POPUPS: { [N in PopupName]: ComponentType<PopupContentProps[N]> } =
   {
     login: LoginPopup,
     deletePlaylist: DeletePlaylistPopup,
+    deleteDeck: DeleteDeckPopup,
   };
 
 export const POPUPS_PROPS: Record<PopupName, KModalProps> = {
@@ -22,6 +24,12 @@ export const POPUPS_PROPS: Record<PopupName, KModalProps> = {
     style: {
       width: '320px',
       height: '220px',
+    },
+  },
+  deleteDeck: {
+    style: {
+      width: '360px',
+      height: 'auto',
     },
   },
 };

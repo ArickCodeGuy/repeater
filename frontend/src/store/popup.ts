@@ -2,12 +2,13 @@ import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
 import type { KModalProps } from 'figmaclone-uikit';
 
 /** Popups that can be shown. Each name maps to a component in `components/Popup/popups.ts` */
-export type PopupName = 'login' | 'deletePlaylist';
+export type PopupName = 'login' | 'deletePlaylist' | 'deleteDeck';
 
 /** Props of each popup's content component. Plain data only, it is stored in Redux */
 export type PopupContentProps = {
   login: Record<string, never>;
   deletePlaylist: { id: number; name: string };
+  deleteDeck: { id: number; name: string };
 };
 
 /** Serializable part of `KModalProps`. `children` and `close` come from `PopupHost` */

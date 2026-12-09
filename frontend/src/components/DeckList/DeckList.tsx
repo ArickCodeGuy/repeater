@@ -1,11 +1,10 @@
-import { useState } from 'react';
-import { readLocalDecks } from '../../storage/localDecksStorage';
+import { useStoredDecks } from '../../hooks/useStoredDecks';
 import { DeckCard } from '../DeckCard/DeckCard';
 import '../ListCard/styles.scss';
 
 /** Decks saved in localStorage (downloaded + local) */
 export function DeckList() {
-  const [decks] = useState(readLocalDecks);
+  const decks = useStoredDecks();
 
   if (!decks.length) {
     return <p className="ListCard-empty">No decks yet</p>;

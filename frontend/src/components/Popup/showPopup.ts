@@ -25,6 +25,11 @@ export function showDeletePlaylistPopup(id: number, name: string): void {
   openPopup('deletePlaylist', { id, name });
 }
 
+/** Asks to confirm, then deletes local deck `id` (playlists of it are kept) */
+export function showDeleteDeckPopup(id: number, name: string): void {
+  openPopup('deleteDeck', { id, name });
+}
+
 export function closePopup(): void {
   store.dispatch(popupClosed());
 }

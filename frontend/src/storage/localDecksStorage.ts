@@ -2,10 +2,13 @@ import type { DeckFullDto, LocalDecks } from '@repeater/shared';
 import { localDecksMock } from '../mocks/localDecks';
 import { getNextLocalDeckId } from '../utils/getNextLocalDeckId';
 import { readStorage } from '../utils/readStorage';
-import { replaceById } from '../utils/replaceById';
+import { putFirst } from '../utils/putFirst';
 import { writeStorage } from '../utils/writeStorage';
 
 const LOCAL_DECKS_KEY = 'repeater:localDecks';
+
+/** Fired on `window` after local decks are written. See `useStoredDecks` */
+export const LOCAL_DECKS_CHANGED_EVENT = 'repeater:local-decks-changed';
 
 /** Downloaded + local decks. In dev, mocks are shown until something is saved */
 export function readLocalDecks(): LocalDecks {
@@ -14,7 +17,14 @@ export function readLocalDecks(): LocalDecks {
 }
 
 export function writeLocalDecks(decks: LocalDecks): boolean {
-  return writeStorage(LOCAL_DECKS_KEY, decks);
+  const written = writeStorage(LOCAL_DECKS_KEY, decks);
+  window.dispatchEvent(new Event(LOCAL_DECKS_CHANGED_EVENT));
+  return written;
+}
+
+/** Deletes local deck `id`. Playlists of the deck are kept */
+export function removeLocalDeck(id: number): boolean {
+  return writeLocalDecks(readLocalDecks().filter((deck) => deck.id !== id));
 }
 
 export function findLocalDeck(
@@ -23,7 +33,7 @@ export function findLocalDeck(
   return readLocalDecks().find((deck) => String(deck.id) === String(id));
 }
 
-/** Saves a new local deck under the next free negative id */
+/** Saves a new local deck under the next free negative id, first in the list */
 export function addLocalDeck(
   name: string,
   description: string,
@@ -38,18 +48,22 @@ export function addLocalDeck(
     user_id: null,
     items,
   };
-  writeLocalDecks([...decks, deck]);
+  writeLocalDecks([deck, ...decks]);
   return deck;
 }
 
-/** Puts `deck` in place of the stored deck `oldId` (e.g. a published local deck got a server id) */
+/**
+ * Replaces the stored deck `oldId` with `deck`, moved first in the list
+ * (e.g. a published local deck got a server id)
+ */
 export function replaceLocalDeck(oldId: number, deck: DeckFullDto): void {
-  writeLocalDecks(readLocalDecks().map((d) => (d.id === oldId ? deck : d)));
+  const others = readLocalDecks().filter((d) => d.id !== oldId);
+  writeLocalDecks(putFirst(others, deck));
 }
 
-/** Replaces the stored deck with the same `id` (or adds it). Returns the new list */
+/** Saves `deck` first in the list, replacing the one with the same `id`. Returns the new list */
 export function saveLocalDeck(deck: DeckFullDto): LocalDecks {
-  const decks = replaceById(readLocalDecks(), deck);
+  const decks = putFirst(readLocalDecks(), deck);
   writeLocalDecks(decks);
   return decks;
 }

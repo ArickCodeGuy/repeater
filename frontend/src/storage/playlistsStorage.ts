@@ -2,7 +2,7 @@ import type { PlaylistDto } from '@repeater/shared';
 import { playlistsMock } from '../mocks/playlists';
 import { getNextPlaylistId } from '../utils/getNextPlaylistId';
 import { readStorage } from '../utils/readStorage';
-import { replaceById } from '../utils/replaceById';
+import { putFirst } from '../utils/putFirst';
 import { writeStorage } from '../utils/writeStorage';
 
 const PLAYLISTS_KEY = 'repeater:playlists';
@@ -35,15 +35,15 @@ export function findPlaylist(
   return readPlaylists().find((playlist) => String(playlist.id) === String(id));
 }
 
-/** Saves `draft` as a new playlist under the next free id. Returns the saved playlist */
+/** Saves `draft` as a new playlist under the next free id, first in the list */
 export function addPlaylist(draft: PlaylistDto): PlaylistDto {
   const playlists = readPlaylists();
   const playlist = { ...draft, id: getNextPlaylistId(playlists) };
-  writePlaylists([...playlists, playlist]);
+  writePlaylists([playlist, ...playlists]);
   return playlist;
 }
 
-/** Replaces the stored playlist with the same `id` (or adds it) */
+/** Saves `playlist` first in the list, replacing the one with the same `id` */
 export function savePlaylist(playlist: PlaylistDto): boolean {
-  return writePlaylists(replaceById(readPlaylists(), playlist));
+  return writePlaylists(putFirst(readPlaylists(), playlist));
 }

@@ -1,5 +1,5 @@
-import { Deck } from './deck.js';
-import { Playlist } from './playlist.js';
+import { Deck, DeckDto } from './deck.js';
+import { Playlist, PlaylistDto } from './playlist.js';
 
 /** Table `User` */
 export type User = {
@@ -21,6 +21,6 @@ export type CredentialsTypeDto = {
 };
 
 export type UserInfoDto = {
-  decks: Deck[];
-  playlists: Playlist[];
+  decks: DeckDto[];
+  playlists: PlaylistDto[];
 };
