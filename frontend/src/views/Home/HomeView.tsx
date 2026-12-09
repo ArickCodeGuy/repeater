@@ -52,8 +52,8 @@ export function HomeView() {
                 children="Local Decks"
                 actions={[
                   {
-                    // New deck
                     iconLeft: 'plus',
+                    title: 'New deck',
                     onClick: () =>
                       canAddLocalDeck()
                         ? navigate(replaceRouteParams('DECK', { id: NEW_ID }))
