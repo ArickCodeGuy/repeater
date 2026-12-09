@@ -6,8 +6,9 @@ import { BrowserRouter } from 'react-router-dom';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
+    {/* `BASE_URL`: `/` locally, `/repeater/` on GitHub Pages (`GH_PAGES_BASE`) */}
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <App />
     </BrowserRouter>
-  </StrictMode>
+  </StrictMode>,
 );

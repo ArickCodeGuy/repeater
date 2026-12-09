@@ -1,4 +1,5 @@
 import axios, { type AxiosRequestConfig } from 'axios';
+import { getApiBaseUrl } from '../utils/getApiBaseUrl';
 import { toApiError } from '../utils/toApiError';
 
 /**
@@ -16,8 +17,11 @@ export function setUnauthorizedHandler(handler: () => void): void {
   onUnauthorized = handler;
 }
 
-/** All API requests go through this instance */
-export const http = axios.create({ baseURL: '/api/v1' });
+/**
+ * All API requests go through this instance. `VITE_API_URL`: the backend's origin when the site is
+ * served elsewhere (GitHub Pages); unset, the same origin (the dev server proxies `/api`)
+ */
+export const http = axios.create({ baseURL: getApiBaseUrl() });
 
 // Signs every request while logged in
 http.interceptors.request.use((config) => {

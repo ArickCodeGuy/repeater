@@ -2,3 +2,8 @@
 .env
 
 node_modules
+# Local overrides of committed env files (`.env.gh-pages.local`...)
+.env.*.local
+
+# Build output
+dist
