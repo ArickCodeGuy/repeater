@@ -26,7 +26,9 @@ export function Header() {
         </div>
 
         <div className="right">
-          <KButton onClick={showLoginPopup}>Login</KButton>
+          <KButton onClick={showLoginPopup} presetStyle="SECONDARY">
+            Login
+          </KButton>
         </div>
       </div>
     </header>

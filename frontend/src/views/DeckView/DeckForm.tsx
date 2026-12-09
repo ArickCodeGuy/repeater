@@ -62,7 +62,7 @@ export function DeckForm({ deck, isCreate }: DeckFormProps) {
 
   return (
     <>
-      <KTitle>{isCreate ? 'New deck' : name || 'Untitled deck'}</KTitle>
+      <KTitle>{isCreate ? 'New deck' : 'Editing deck'}</KTitle>
       <NameDescriptionFields
         id={isCreate ? 'New' : String(deck.id)}
         name={name}

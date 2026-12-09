@@ -49,7 +49,7 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
 
   return (
     <>
-      <KTitle>{isCreate ? 'New playlist' : name || 'Untitled playlist'}</KTitle>
+      <KTitle>{isCreate ? 'New playlist' : 'Editing playlist'}</KTitle>
       <NameDescriptionFields
         id={isCreate ? 'New' : String(playlist.id)}
         name={name}

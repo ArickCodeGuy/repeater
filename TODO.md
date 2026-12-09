@@ -90,19 +90,34 @@
 - [x] Download deck as JSON
 - [x] Creating deck from JSON
 
+## Iteration 6
+
+### Backend
+
+- [ ] Add search for decks
+- [ ] GET `/api/v1/playlist/full/:id`
+
+### Frontend
+
+- [ ] Fix `KModal` flashing for 1 frame on page load
+- [ ] Fix `autofocus` on `KButton`
+- [ ] `presetStyle` for `KTitle` actions
+- [ ] Record `totalTime` in game stats
+- [ ] Limit offline decks count to `10`
+- [ ] Limit playlist count to `64` (front and back)
+- [ ] Limit deck item count for deck to `1024` (front and back)
+- [ ] Playlist edit add stats section
+- [ ] Shuffle and play on playlist page
+- [ ] Publish unpublish on deck page
+- [ ] Save to server on deck page
+
 ## Backlog
 
 ### Backend
 
-- [ ] Add search for tags, name, description
 - [ ] Add tags to decks
-- [ ] GET `/api/v1/playlist/full/:id`
 
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
 - [ ] Create webapp from frontend
-- [ ] Fix `KModal` flashing for 1 frame on page load
-- [ ] Fix `autofocus` on `KButton`
-- [ ] Limit offline decks count to 5
-- [ ] Limit deck item count for deck to `1000`
