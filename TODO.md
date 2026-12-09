@@ -66,22 +66,20 @@
 
 - [x] Add `is_public` boolean flag for decks
 - [x] Add publish and unpublish endpoint for publishing and hiding decks
-- [ ] Add search for tags, name, description
-- [ ] Add tags to decks
-- [ ] Create `UserPlaylist` table
-- [ ] Create `UserDeck` table
-- [ ] Create GET `/api/v1/user/info` returns `UserInfoDto`
-- [ ] Create POST `/api/v1/user-playlist`
-- [ ] Create DELETE `/api/v1/user-playlist`
-- [ ] Create POST `/api/v1/user-deck`
-- [ ] Create DELETE `/api/v1/user-deck`
+- [x] Create `UserPlaylist` table
+- [x] Create `UserDeck` table
+- [x] Create GET `/api/v1/user/info` returns `UserInfoDto`
+- [x] Create POST `/api/v1/user-playlist`
+- [x] Create DELETE `/api/v1/user-playlist`
+- [x] Create POST `/api/v1/user-deck`
+- [x] Create DELETE `/api/v1/user-deck`
 
 ### Frontend
 
 - [x] Game page swipes animation
 - [x] Save and update stats locally
 - [x] Add final card on game finish with stats
-- [ ] On main page fetch `user-info` and use it
+- [x] On main page fetch `user-info` and use it
 - [ ] Add header for play page
   - [ ] Exit session (without save)
   - [ ] Go to previous card (does not update stats)
@@ -96,6 +94,13 @@
 - [ ] Creating deck from JSON
 
 ## Backlog
+
+### Backend
+
+- [ ] Add search for tags, name, description
+- [ ] Add tags to decks
+
+### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
 - [ ] Create webapp from frontend
