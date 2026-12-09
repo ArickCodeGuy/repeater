@@ -84,8 +84,8 @@ importers:
         specifier: ^1.22.0
         version: 1.22.0
       figmaclone-uikit:
-        specifier: file:react-uikit-0.0.20.tgz
-        version: react-uikit@file:frontend/react-uikit-0.0.20.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2))
+        specifier: file:react-uikit-1.0.0.tgz
+        version: react-uikit@file:frontend/react-uikit-1.0.0.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2))
       openapi-typescript:
         specifier: ^7.13.0
         version: 7.13.0(typescript@5.8.3)
@@ -2671,9 +2671,9 @@ packages:
       react-dom:
         optional: true
 
-  react-uikit@file:frontend/react-uikit-0.0.20.tgz:
-    resolution: {integrity: sha512-TO6Ip7ODX153P6do8hP3kO2JYxx+40ivc5Z2Bc66h0jT+IsJoVUDVx5Ochyy4zfesQvpzWO1VFtX194nWvMmsg==, tarball: file:frontend/react-uikit-0.0.20.tgz}
-    version: 0.0.20
+  react-uikit@file:frontend/react-uikit-1.0.0.tgz:
+    resolution: {integrity: sha512-hx97rd1ssJ01Pc5R5ybtjezl6UUlrBlWunT4sLS4ZIBm4wKAj2gKiDKVdwojC8Xt/a+IN4Cr1zYoyF1WB1GUTg==, tarball: file:frontend/react-uikit-1.0.0.tgz}
+    version: 1.0.0
     peerDependencies:
       react: ^19.2.3
       react-dom: ^19.2.3
@@ -5732,7 +5732,7 @@ snapshots:
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
 
-  react-uikit@file:frontend/react-uikit-0.0.20.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)):
+  react-uikit@file:frontend/react-uikit-1.0.0.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)):
     dependencies:
       '@fortawesome/fontawesome-free': 7.3.1
       react: 19.3.1
