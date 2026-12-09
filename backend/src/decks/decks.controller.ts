@@ -19,13 +19,14 @@ import {
   ApiTags,
   ApiUnauthorizedResponse,
 } from '@nestjs/swagger';
-import type { DeckFullDto as DeckFullDtoType } from '@repeater/shared';
+import type { DeckDto as DeckDtoType, DeckFullDto as DeckFullDtoType } from '@repeater/shared';
 import { AuthGuard } from '../auth/auth.guard';
 import { CurrentUser } from '../auth/current-user.decorator';
 import type { JwtPayload } from '../types';
 import { DecksService } from './decks.service';
 import { DeckCreateDto } from './dto/deck-create.dto';
-import { DeckFullDto } from './dto/deck-full.dto';
+import { DeckDto, DeckFullDto } from './dto/deck-full.dto';
+import { DeckIdDto } from './dto/deck-id.dto';
 import { DeckUpdateDto } from './dto/deck-update.dto';
 
 @ApiTags('deck')
@@ -53,6 +54,26 @@ export class DecksController {
   @ApiNotFoundResponse({ description: 'Deck not found' })
   update(@CurrentUser() user: JwtPayload, @Body() body: DeckUpdateDto): Promise<DeckFullDtoType> {
     return this.decks.update(user.sub, body);
+  }
+
+  @Post('publish')
+  @HttpCode(200)
+  @ApiOkResponse({ type: DeckDto, description: 'Deck is public: other users can read it' })
+  @ApiBadRequestResponse({ description: 'Invalid body' })
+  @ApiForbiddenResponse({ description: 'Deck belongs to another user' })
+  @ApiNotFoundResponse({ description: 'Deck not found' })
+  publish(@CurrentUser() user: JwtPayload, @Body() body: DeckIdDto): Promise<DeckDtoType> {
+    return this.decks.setPublic(user.sub, body.id, true);
+  }
+
+  @Post('unpublish')
+  @HttpCode(200)
+  @ApiOkResponse({ type: DeckDto, description: 'Deck is private: only the owner can read it' })
+  @ApiBadRequestResponse({ description: 'Invalid body' })
+  @ApiForbiddenResponse({ description: 'Deck belongs to another user' })
+  @ApiNotFoundResponse({ description: 'Deck not found' })
+  unpublish(@CurrentUser() user: JwtPayload, @Body() body: DeckIdDto): Promise<DeckDtoType> {
+    return this.decks.setPublic(user.sub, body.id, false);
   }
 
   @Delete('delete/:id')

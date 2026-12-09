@@ -19,7 +19,7 @@ const createDeck = (
   id,
   name,
   description,
-  version: 1,
+  is_public: false,
   user_id: null,
   items: pairs.map(([question, answer], i) => ({
     id: firstItemId + i,

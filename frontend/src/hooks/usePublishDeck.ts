@@ -70,7 +70,7 @@ export function usePublishDeck() {
       // Item ids may have changed: new deck, or cards created on this device
       writePlaylists(remapPlaylistsToDeck(readPlaylists(), deck, published));
       showSuccessAlert({
-        title: `"${published.name}" published (version ${published.version})`,
+        title: `"${published.name}" published`,
       });
       if (published.id !== deck.id) {
         navigate(replaceRouteParams('DECK', { id: published.id }));

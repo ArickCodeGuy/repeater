@@ -1,7 +1,8 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { InjectDataSource } from '@nestjs/typeorm';
-import { NEW_DECK_ITEM_ID, type DeckFullDto } from '@repeater/shared';
+import { NEW_DECK_ITEM_ID, type DeckDto, type DeckFullDto } from '@repeater/shared';
 import { DataSource, type EntityManager } from 'typeorm';
+import { toDeckDto } from '../utils/to-deck-dto';
 import { toDeckFullDto } from '../utils/to-deck-full-dto';
 import { DeckEntity } from './deck.entity';
 import { DeckItemEntity } from './deck-item.entity';
@@ -15,6 +16,7 @@ import { saveDeckItems } from './save-deck-items';
 export class DecksService {
   constructor(@InjectDataSource() private readonly dataSource: DataSource) {}
 
+  /** New decks are private until published */
   create(userId: number, { name, description, items = [] }: DeckCreateDto): Promise<DeckFullDto> {
     const existing = items.find((item) => item.id !== NEW_DECK_ITEM_ID);
     if (existing) {
@@ -25,7 +27,7 @@ export class DecksService {
 
     return this.dataSource.transaction(async (manager) => {
       const deck = await manager.save(
-        manager.create(DeckEntity, { name, description, version: 1, user_id: userId }),
+        manager.create(DeckEntity, { name, description, user_id: userId }),
       );
       await saveDeckItems(manager, deck.id, items);
       return this.load(manager, deck);
@@ -41,14 +43,24 @@ export class DecksService {
     }
 
     return this.dataSource.transaction(async (manager) => {
-      // Locked, so concurrent updates can't skip a version
+      // Locked: concurrent changes of the same deck wait for this one
       const deck = await findOwnDeck(manager, userId, id);
 
-      Object.assign(deck, { name, description, version: deck.version + 1 });
+      Object.assign(deck, { name, description });
       await manager.save(deck);
       await deleteDeckItems(manager, deck.id, delete_items);
       await saveDeckItems(manager, deck.id, items);
       return this.load(manager, deck);
+    });
+  }
+
+  /** Sets `is_public` of an own deck: `true` publishes it, `false` makes it private */
+  setPublic(userId: number, id: number, isPublic: boolean): Promise<DeckDto> {
+    return this.dataSource.transaction(async (manager) => {
+      const deck = await findOwnDeck(manager, userId, id);
+      deck.is_public = isPublic;
+      await manager.save(deck);
+      return toDeckDto(deck);
     });
   }
 

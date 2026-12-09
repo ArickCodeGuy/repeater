@@ -64,10 +64,10 @@
 
 ### Backend
 
-- [ ] Add tags to decks
+- [x] Add `is_public` boolean flag for decks
+- [x] Add publish and unpublish endpoint for publishing and hiding decks
 - [ ] Add search for tags, name, description
-- [ ] Add `is_public` boolean flag for decks
-- [ ] Add publish and unpublish endpoint for publishing and hiding decks
+- [ ] Add tags to decks
 
 ### Frontend
 

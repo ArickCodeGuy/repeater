@@ -26,8 +26,8 @@ export class DeckDto implements DeckDtoType {
   @ApiProperty({ example: 'Capitals of the world' })
   description: string;
 
-  @ApiProperty({ example: 1, description: 'Incremented on each update' })
-  version: number;
+  @ApiProperty({ example: false, description: 'Readable by other users' })
+  is_public: boolean;
 }
 
 export class DeckFullDto extends DeckDto implements DeckFullDtoType {

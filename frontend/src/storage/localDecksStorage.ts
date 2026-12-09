@@ -34,7 +34,7 @@ export function addLocalDeck(
     id: getNextLocalDeckId(decks),
     name,
     description,
-    version: 1,
+    is_public: false,
     user_id: null,
     items,
   };

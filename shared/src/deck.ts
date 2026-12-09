@@ -4,8 +4,8 @@ export type Deck = {
   name: string;
   description: string;
 
-  /** Auto increment on each update or item update */
-  version: number;
+  /** Readable by other users. Set by `/deck/publish` and `/deck/unpublish` */
+  is_public: boolean;
 
   /** Foreign key */
   user_id: number;
@@ -23,7 +23,7 @@ export type DeckItem = {
   deck_id: Deck['id'];
 };
 
-export type DeckDto = Pick<Deck, 'id' | 'name' | 'description' | 'version'>;
+export type DeckDto = Pick<Deck, 'id' | 'name' | 'description' | 'is_public'>;
 
 export type DeckItemDto = Pick<DeckItem, 'id' | 'question' | 'answer'>;
 
@@ -47,3 +47,6 @@ export const NEW_DECK_ITEM_ID = -1;
 
 /** Body of `POST /api/v1/deck/create`. Every item must have `id === NEW_DECK_ITEM_ID` */
 export type DeckCreateDto = Omit<DeckUpdateDto, 'id' | 'delete_items'>;
+
+/** Body of `POST /api/v1/deck/publish` and `POST /api/v1/deck/unpublish` */
+export type DeckIdDto = Pick<Deck, 'id'>;

@@ -1,16 +1,11 @@
-import type { DeckFullDto } from '@repeater/shared';
 import { useState } from 'react';
-import { useServerDeckVersions } from '../../hooks/useServerDeckVersions';
-import { readLocalDecks, saveLocalDeck } from '../../storage/localDecksStorage';
+import { readLocalDecks } from '../../storage/localDecksStorage';
 import { DeckCard } from '../DeckCard/DeckCard';
 import '../ListCard/styles.scss';
 
-/** Decks saved in localStorage (downloaded + local). Offers updates for outdated ones */
+/** Decks saved in localStorage (downloaded + local) */
 export function DeckList() {
-  const [decks, setDecks] = useState(readLocalDecks);
-  const serverVersions = useServerDeckVersions(decks);
-
-  const onUpdated = (deck: DeckFullDto) => setDecks(saveLocalDeck(deck));
+  const [decks] = useState(readLocalDecks);
 
   if (!decks.length) {
     return <p className="ListCard-empty">No decks yet</p>;
@@ -19,12 +14,7 @@ export function DeckList() {
   return (
     <div className="DeckList ListCard-grid">
       {decks.map((deck) => (
-        <DeckCard
-          key={deck.id}
-          deck={deck}
-          serverVersion={serverVersions.get(deck.id)}
-          onUpdated={onUpdated}
-        />
+        <DeckCard key={deck.id} deck={deck} />
       ))}
     </div>
   );

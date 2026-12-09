@@ -12,7 +12,7 @@ const NEW_DECK: DeckFullDto = {
   id: NEW_ID,
   name: '',
   description: '',
-  version: 1,
+  is_public: false,
   user_id: null,
   items: [],
 };

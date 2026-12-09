@@ -14,9 +14,9 @@ export class DeckEntity implements Deck {
   @Column({ type: 'text', default: '' })
   description: string;
 
-  /** Incremented on each update (deck fields or items) */
-  @Column({ default: 1 })
-  version: number;
+  /** Readable by other users. Changed by `/deck/publish` and `/deck/unpublish` */
+  @Column({ default: false })
+  is_public: boolean;
 
   @Column()
   user_id: number;
