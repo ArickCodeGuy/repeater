@@ -19,6 +19,7 @@ export function dropMissingPlaylistItems(
           items: playlist.items.filter(keep),
           deleted_items: playlist.deleted_items.filter(keep),
           stats: {
+            ...playlist.stats,
             item_stats: playlist.stats.item_stats.filter((stat) =>
               keep(stat.id),
             ),

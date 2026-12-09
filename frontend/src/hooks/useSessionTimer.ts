@@ -1,7 +1,13 @@
 import { useEffect, useState } from 'react';
 
-/** Milliseconds since the component mounted, updated every second while `running` */
-export function useSessionTimer(running: boolean): number {
+/**
+ * Milliseconds since the component mounted: `elapsed` is updated every second while
+ * `running`; `getElapsed()` is exact at the moment it's called
+ */
+export function useSessionTimer(running: boolean): {
+  elapsed: number;
+  getElapsed: () => number;
+} {
   const [start] = useState(() => Date.now());
   const [now, setNow] = useState(start);
 
@@ -16,5 +22,5 @@ export function useSessionTimer(running: boolean): number {
     };
   }, [running]);
 
-  return now - start;
+  return { elapsed: now - start, getElapsed: () => Date.now() - start };
 }

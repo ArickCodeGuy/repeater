@@ -9,6 +9,7 @@ import {
   findPlaylist,
   savePlaylist,
 } from '../../storage/playlistsStorage';
+import { createEmptyStats } from '../../utils/createEmptyStats';
 import { usePlaylistItems } from './usePlaylistItems';
 
 /** State and actions of `PlaylistForm`. Changes are stored only on `save` */
@@ -22,9 +23,9 @@ export function usePlaylistForm(playlist: PlaylistFullDto, isCreate: boolean) {
   /** Practice stats. Not part of the form: changed in storage right away */
   const [stats, setStats] = useState(playlist.stats);
 
-  /** Deletes the practice stats of the stored playlist */
+  /** Deletes the practice stats of the stored playlist, play count and time included */
   const resetProgress = () => {
-    const empty: PlaylistFullDto['stats'] = { item_stats: [] };
+    const empty = createEmptyStats();
     const stored = findPlaylist(playlist.id);
     if (stored) savePlaylist({ ...stored, stats: empty });
     setStats(empty);

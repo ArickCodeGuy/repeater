@@ -27,7 +27,9 @@ export type PlaylistFullDto = Pick<
       /** Counted as correct */
       success_count: number;
     }[];
+    /** Time of all finished games, ms */
     total_time: number;
+    /** Finished games: the end card reached (answering the last card, or swiping up) */
     play_count: number;
   };
 };

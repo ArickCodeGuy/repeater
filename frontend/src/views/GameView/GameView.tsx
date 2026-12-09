@@ -1,7 +1,6 @@
 import { useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { useDirectionInput } from '../../hooks/useDirectionInput';
-import { useSessionTimer } from '../../hooks/useSessionTimer';
 import { ROUTER_ROUTES } from '../../router/constants';
 import { EndSessionPopup } from './EndSessionPopup';
 import { GameCardStack } from './GameCardStack';
@@ -20,12 +19,10 @@ export function DeckPlay() {
   const ref = useRef<HTMLDivElement>(null);
   const { id } = useParams<'id'>();
   const game = useGame(id);
-  const { isEnd } = game;
+  const { isEnd, elapsed } = game;
   const { drag, setDrag, leaving, leave } = useCardSwipe();
   const navigate = useNavigate();
   const [isEndShown, setEndShown] = useState(false);
-  /** Runs until the end card */
-  const elapsed = useSessionTimer(!isEnd);
   /** While the card flies off or the popup is open, input waits */
   const busy = leaving !== null || isEndShown;
 

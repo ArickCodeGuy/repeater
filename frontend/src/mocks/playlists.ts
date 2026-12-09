@@ -1,16 +1,32 @@
 import type { DeckItem, PlaylistFullDto } from '@repeater/shared';
+import { createEmptyStats } from '../utils/createEmptyStats';
 import { capitalsDeckMock, wordsDeckMock } from './localDecks';
 
 type ItemStat = PlaylistFullDto['stats']['item_stats'][number];
 
-const stat = (id: DeckItem['id'], success_count: number, total_count: number): ItemStat => ({
+const stat = (
+  id: DeckItem['id'],
+  success_count: number,
+  total_count: number,
+): ItemStat => ({
   id,
   success_count,
   total_count,
 });
 
-const [france, japan, italy, germany, spain, canada, australia, brazil, , turkey, kazakhstan] =
-  capitalsDeckMock.items.map((item) => item.id);
+const [
+  france,
+  japan,
+  italy,
+  germany,
+  spain,
+  canada,
+  australia,
+  brazil,
+  ,
+  turkey,
+  kazakhstan,
+] = capitalsDeckMock.items.map((item) => item.id);
 
 /**
  * Mock of `PlaylistFullDto`: 8 cards drawn from `capitalsDeckMock` (of 12).
@@ -34,10 +50,14 @@ export const playlistMock: PlaylistFullDto = {
       stat(australia, 1, 5), // 0.2
       stat(turkey, 3, 3), // not in `items`: ignored
     ],
+    total_time: 25 * 60 * 1000,
+    play_count: 3,
   },
 };
 
-const [apple, house, water, friend, book] = wordsDeckMock.items.map((item) => item.id);
+const [apple, house, water, friend, book] = wordsDeckMock.items.map(
+  (item) => item.id,
+);
 
 /** Second mock: words deck, no stats yet, 2 cards deleted */
 export const wordsPlaylistMock: PlaylistFullDto = {
@@ -47,8 +67,11 @@ export const wordsPlaylistMock: PlaylistFullDto = {
   deck_id: wordsDeckMock.id,
   items: [apple, house, water],
   deleted_items: [friend, book],
-  stats: { item_stats: [] },
+  stats: createEmptyStats(),
 };
 
 /** Mock of the user's saved `PlaylistFullDto`s */
-export const playlistsMock: PlaylistFullDto[] = [playlistMock, wordsPlaylistMock];
+export const playlistsMock: PlaylistFullDto[] = [
+  playlistMock,
+  wordsPlaylistMock,
+];

@@ -2,7 +2,11 @@ import type { Playlist } from '@repeater/shared';
 import { Column, Entity, Index, PrimaryGeneratedColumn } from 'typeorm';
 
 /** Empty `PlaylistFullDto['stats']`, serialized */
-export const EMPTY_PLAYLIST_STATS = JSON.stringify({ item_stats: [] });
+export const EMPTY_PLAYLIST_STATS = JSON.stringify({
+  item_stats: [],
+  total_time: 0,
+  play_count: 0,
+});
 
 @Entity('Playlist')
 export class PlaylistEntity implements Playlist {

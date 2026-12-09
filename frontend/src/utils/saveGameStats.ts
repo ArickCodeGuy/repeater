@@ -4,11 +4,14 @@ import {
 } from '../components/Alert/showAlert';
 import { findPlaylist, savePlaylist } from '../storage/playlistsStorage';
 import type { GameState } from '../views/GameView/types';
-import { addAnswersToStats } from './addAnswersToStats';
+import { addGameToStats } from './addGameToStats';
 import { getGameSummary } from './getGameSummary';
 
-/** Adds the game's answers to the stored playlist's stats and shows the result */
-export function saveGameStats(game: GameState): void {
+/**
+ * Adds the finished game to the stored playlist's stats: answers, time (`elapsed`, ms)
+ * and one more play. Shows the result
+ */
+export function saveGameStats(game: GameState, elapsed: number): void {
   // Read again: `game.playlist` has only the playable cards in `items`
   const stored = findPlaylist(game.playlist.id);
   if (!stored) {
@@ -20,7 +23,7 @@ export function saveGameStats(game: GameState): void {
   }
   savePlaylist({
     ...stored,
-    stats: addAnswersToStats(stored.stats, game.answers),
+    stats: addGameToStats(stored.stats, game.answers, elapsed),
   });
 
   const { success, shown } = getGameSummary(game.answers);

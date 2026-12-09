@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useSessionTimer } from '../../hooks/useSessionTimer';
 import { ROUTER_ROUTES } from '../../router/constants';
 import { readLocalDecks } from '../../storage/localDecksStorage';
 import { findPlaylist } from '../../storage/playlistsStorage';
@@ -24,6 +25,8 @@ export function useGame(playlistId: string | undefined) {
   const item = itemAt(index);
   /** After the last card: the end card with the game's result */
   const isEnd = item === undefined;
+  /** Session time, runs until the end card */
+  const { elapsed, getElapsed } = useSessionTimer(!isEnd);
 
   const show = (next: GameState) => {
     setGame(next);
@@ -36,7 +39,7 @@ export function useGame(playlistId: string | undefined) {
     const answers = new Map(game.answers).set(item.id, correct);
     const next = { ...game, current_idx: index + 1, answers };
     show(next);
-    if (next.current_idx >= ids.length) saveGameStats(next);
+    if (next.current_idx >= ids.length) saveGameStats(next, getElapsed());
   };
 
   /**
@@ -50,7 +53,7 @@ export function useGame(playlistId: string | undefined) {
     }
     const next = { ...game, current_idx: ids.length };
     show(next);
-    saveGameStats(next);
+    saveGameStats(next, getElapsed());
   };
 
   const flip = () => setShowAnswer((shown) => !shown);
@@ -67,6 +70,7 @@ export function useGame(playlistId: string | undefined) {
 
   return {
     game,
+    elapsed,
     index,
     item,
     itemAt,

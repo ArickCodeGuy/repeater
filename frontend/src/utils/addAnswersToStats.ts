@@ -1,6 +1,9 @@
 import type { DeckItem, PlaylistFullDto } from '@repeater/shared';
 
-/** `stats` after a game: each answered card is shown once more, and succeeded if `true` */
+/**
+ * `stats` after a game: each answered card is shown once more, and succeeded if `true`.
+ * Other fields are kept (see `addGameToStats`)
+ */
 export function addAnswersToStats(
   stats: PlaylistFullDto['stats'],
   answers: Map<DeckItem['id'], boolean>,
@@ -14,5 +17,5 @@ export function addAnswersToStats(
       success_count: stat.success_count + (correct ? 1 : 0),
     });
   });
-  return { item_stats: [...byId.values()] };
+  return { ...stats, item_stats: [...byId.values()] };
 }

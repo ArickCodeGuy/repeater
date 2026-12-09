@@ -23,6 +23,7 @@ export function remapPlaylistsToDeck(
           items: mapIds(playlist.items),
           deleted_items: mapIds(playlist.deleted_items),
           stats: {
+            ...playlist.stats,
             item_stats: playlist.stats.item_stats.flatMap((stat) => {
               const id = itemIds.get(stat.id);
               return id === undefined ? [] : [{ ...stat, id }];
