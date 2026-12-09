@@ -1,4 +1,5 @@
 import { Deck, DeckItem } from './deck.js';
+import { User } from './user.js';
 
 /**
  * Stored in localStorage as JSON string
@@ -45,6 +46,10 @@ export type Playlist = {
   /** User given description. By default Deck['description'] */
   description: string;
 
+  /** Foreign key */
+  user_id: User['id'];
+
+  /** Foreign key */
   deck_id: Deck['id'];
 
   items: DeckItem['id'][];
@@ -62,3 +67,9 @@ export type PlaylistCreateDto = Pick<
   PlaylistFullDto,
   'name' | 'description' | 'deck_id' | 'items' | 'deleted_items'
 >;
+
+/**
+ * Body of `POST /api/v1/playlist/update`: the whole playlist but its deck, stats included.
+ * The playlist must be saved to the user's playlists; cards follow `PlaylistCreateDto`'s rules
+ */
+export type PlaylistUpdateDto = Omit<PlaylistFullDto, 'deck_id'>;

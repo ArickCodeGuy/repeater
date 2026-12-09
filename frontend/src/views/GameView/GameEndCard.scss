@@ -39,4 +39,17 @@
     opacity: 0.6;
     font-size: 0.9rem;
   }
+
+  .status {
+    margin: 0;
+    font-size: 0.95rem;
+  }
+
+  .status-saving {
+    opacity: 0.7;
+  }
+
+  .status-failed {
+    color: var(--color-danger, #d9534f);
+  }
 }

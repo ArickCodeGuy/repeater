@@ -37,7 +37,11 @@ export function GameCardStack({
   return (
     <div className="stack">
       {isEnd ? (
-        <GameEndCard answers={game.game?.answers} elapsed={elapsed} />
+        <GameEndCard
+          answers={game.game.answers}
+          elapsed={elapsed}
+          statsStatus={game.statsStatus}
+        />
       ) : (
         // `key`: a new card starts unflipped, so its answer is never visible mid-flip
         <SwipeCard key={index} drag={drag} leaving={leaving}>

@@ -1,6 +1,8 @@
 import type { PlaylistDto } from '@repeater/shared';
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { userController } from '../../api/userController';
+import { getGameUrl } from '../../utils/getGameUrl';
 import {
   errorToMessage,
   showErrorAlert,
@@ -15,11 +17,15 @@ type OnlinePlaylistListProps = {
   onChanged: () => void;
 };
 
-/** Playlists saved to the account. They can't be played from here yet */
+/**
+ * Playlists saved to the account. Card click plays the playlist in its saved order;
+ * stats of the game are saved on the server
+ */
 export function OnlinePlaylistList({
   playlists,
   onChanged,
 }: OnlinePlaylistListProps) {
+  const navigate = useNavigate();
   const [busyId, setBusyId] = useState<number | null>(null);
 
   const remove = async (playlist: PlaylistDto) => {
@@ -51,7 +57,19 @@ export function OnlinePlaylistList({
           key={playlist.id}
           title={playlist.name}
           description={playlist.description}
+          to={getGameUrl(playlist.id, { online: true })}
           actions={[
+            {
+              label: 'Shuffle by hardness and play',
+              icon: 'shuffle',
+              onClick: () =>
+                navigate(
+                  getGameUrl(playlist.id, {
+                    online: true,
+                    shuffle: 'byHardness',
+                  }),
+                ),
+            },
             {
               label: 'Remove from online playlists',
               icon: 'trash',

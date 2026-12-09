@@ -1,13 +1,11 @@
-import { shuffle, shuffleBySuccess } from '@repeater/shared';
 import { useNavigate } from 'react-router-dom';
-import { replaceRouteParams } from '../../router/replaceRouteParams';
-import { findPlaylist, savePlaylist } from '../../storage/playlistsStorage';
+import { getGameUrl, type ShuffleMode } from '../../utils/getGameUrl';
 
-/** How "Shuffle … and play" orders the cards */
-export type ShuffleMode = 'random' | 'byHardness';
+export type { ShuffleMode };
 
 /**
- * Stores the form (`save`), shuffles the stored playlist and plays it:
+ * Stores the form (`save`), then plays the playlist with its cards shuffled for that game only
+ * (`?shuffle=` of the game page): the saved order doesn't change.
  * `random` — every order equally likely; `byHardness` — least successful cards first
  */
 export function useShuffleAndPlay(
@@ -18,12 +16,6 @@ export function useShuffleAndPlay(
 
   return (mode) => {
     if (!save({ quiet: true })) return;
-    const stored = findPlaylist(playlistId);
-    if (!stored) return;
-    const shuffled = structuredClone(stored);
-    if (mode === 'random') shuffle(shuffled.items);
-    else shuffleBySuccess(shuffled);
-    savePlaylist(shuffled);
-    navigate(replaceRouteParams('GAME', { id: playlistId }));
+    navigate(getGameUrl(playlistId, { shuffle: mode }));
   };
 }

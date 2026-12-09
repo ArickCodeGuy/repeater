@@ -1,4 +1,8 @@
-import type { PlaylistCreateDto, PlaylistFullDto } from '@repeater/shared';
+import type {
+  PlaylistCreateDto,
+  PlaylistFullDto,
+  PlaylistUpdateDto,
+} from '@repeater/shared';
 import { request } from './http';
 
 const PLAYLIST_ERRORS: Record<number, string> = {
@@ -14,4 +18,12 @@ function create(data: PlaylistCreateDto): Promise<PlaylistFullDto> {
   );
 }
 
-export const playlistController = { create };
+/** Replaces an online playlist (stats included) saved to the user's account. Needs sign in */
+function update(data: PlaylistUpdateDto): Promise<PlaylistFullDto> {
+  return request(
+    { method: 'POST', url: '/playlist/update', data },
+    { ...PLAYLIST_ERRORS, 404: 'Playlist not found in your online playlists' },
+  );
+}
+
+export const playlistController = { create, update };

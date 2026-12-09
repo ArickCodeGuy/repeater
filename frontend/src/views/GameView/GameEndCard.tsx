@@ -1,16 +1,29 @@
 import { formatDuration } from '../../utils/formatDuration';
 import { getGameSummary } from '../../utils/getGameSummary';
 import './GameEndCard.scss';
-import type { GameState } from './types';
+import type { GameState, StatsSaveStatus } from './types';
+
+/** Online playlists: where the stats are */
+const STATUS_TEXT: Record<StatsSaveStatus, string> = {
+  saving: 'Saving stats online…',
+  saved: 'Stats saved online',
+  failed: 'Stats were not saved online',
+};
 
 type GameEndCardProps = {
   answers: GameState['answers'] | undefined;
   /** Session time, ms */
   elapsed: number;
+  /** Saving the stats of an online playlist; `null` for local playlists */
+  statsStatus?: StatsSaveStatus | null;
 };
 
 /** Shown after the last card: the game's result. Swipe up goes to the main page */
-export function GameEndCard({ answers, elapsed }: GameEndCardProps) {
+export function GameEndCard({
+  answers,
+  elapsed,
+  statsStatus = null,
+}: GameEndCardProps) {
   const { success, shown, rate } = getGameSummary(answers ?? new Map());
 
   return (
@@ -26,6 +39,11 @@ export function GameEndCard({ answers, elapsed }: GameEndCardProps) {
         <dt>Session time</dt>
         <dd>{formatDuration(elapsed)}</dd>
       </dl>
+      {statsStatus && (
+        <p className={`status status-${statsStatus}`}>
+          {STATUS_TEXT[statsStatus]}
+        </p>
+      )}
       <p className="note">Swipe up to go to the main page</p>
     </div>
   );
