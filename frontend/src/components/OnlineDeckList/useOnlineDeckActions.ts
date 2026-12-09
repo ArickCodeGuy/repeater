@@ -4,9 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { deckController } from '../../api/deckController';
 import { userController } from '../../api/userController';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
-import { LimitError, PLAYLISTS_LIMIT_MESSAGE } from '../../storage/LimitError';
 import { findLocalDeck, saveLocalDeck } from '../../storage/localDecksStorage';
-import { canAddPlaylist } from '../../storage/playlistsStorage';
 import { deckToFile } from '../../utils/deckToFile';
 import { downloadJson as saveJson } from '../../utils/downloadJson';
 import { getCreatePlaylistUrl } from '../../utils/getCreatePlaylistUrl';
@@ -55,17 +53,9 @@ export function useOnlineDeckActions(onChanged: () => void) {
       'Could not download the deck',
     );
 
-  /** Like on local decks; the deck is downloaded first if it isn't in this browser */
+  /** Opens the create page of an online playlist: nothing is stored in this browser */
   const createPlaylist = (deck: DeckDto) =>
-    run(
-      deck.id,
-      async () => {
-        if (!canAddPlaylist()) throw new LimitError(PLAYLISTS_LIMIT_MESSAGE);
-        await store(deck);
-        navigate(getCreatePlaylistUrl(deck.id));
-      },
-      'Could not create a playlist',
-    );
+    navigate(getCreatePlaylistUrl(deck.id, { online: true }));
 
   /** The server's current version, in the format of "Create from file" */
   const downloadJson = (deck: DeckDto) =>

@@ -14,6 +14,8 @@ type DeckCardsSectionProps = {
   addCard: (question: string, answer: string) => void;
   updateItem: (id: Id, question: string, answer: string) => void;
   deleteItems: (ids: Id[]) => void;
+  /** Someone else's deck: cards can't be added, edited or deleted */
+  readOnly?: boolean;
 };
 
 /** "Cards": title with "Create new card", the cards table, new card and edit card popups */
@@ -22,6 +24,7 @@ export function DeckCardsSection({
   addCard,
   updateItem,
   deleteItems,
+  readOnly = false,
 }: DeckCardsSectionProps) {
   const [isCreateCardShown, setCreateCardShown] = useState(false);
   const edit = useEditCard(items);
@@ -39,13 +42,17 @@ export function DeckCardsSection({
   return (
     <>
       <KTitle
-        actions={[
-          {
-            iconLeft: 'plus',
-            title: 'Create new card',
-            onClick: openCreateCard,
-          },
-        ]}
+        actions={
+          readOnly
+            ? []
+            : [
+                {
+                  iconLeft: 'plus',
+                  title: 'Create new card',
+                  onClick: openCreateCard,
+                },
+              ]
+        }
       >
         Cards ({items.length})
       </KTitle>
@@ -53,6 +60,7 @@ export function DeckCardsSection({
         items={items}
         onEdit={edit.open}
         deleteItems={deleteItems}
+        readOnly={readOnly}
       />
       <CreateCardPopup
         isShown={isCreateCardShown}

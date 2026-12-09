@@ -1,24 +1,17 @@
 import type { DeckFullDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import {
-  errorToMessage,
-  showErrorAlert,
-  showSuccessAlert,
-} from '../../components/Alert/showAlert';
 import { usePublishDeck } from '../../hooks/usePublishDeck';
+import { useUploadDeck } from '../../hooks/useUploadDeck';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
-import {
-  addLocalDeck,
-  findLocalDeck,
-  saveLocalDeck,
-} from '../../storage/localDecksStorage';
-import { readPlaylists, writePlaylists } from '../../storage/playlistsStorage';
-import { dropMissingPlaylistItems } from '../../utils/dropMissingPlaylistItems';
+import { findLocalDeck } from '../../storage/localDecksStorage';
+import { isLocalDeck } from '../../utils/isLocalDeck';
+import { storeLocalDeck } from './storeLocalDeck';
 import { useDeckCards } from './useDeckCards';
 
 /**
- * State and actions of `DeckForm`. Changes are stored only on `save`.
+ * State and actions of `DeckForm`. Changes are stored only on `save`:
+ * in this browser for local decks, on the server for online ones.
  * `saveLabel`: text of the button that stores them, for hints
  */
 export function useDeckForm(
@@ -27,53 +20,43 @@ export function useDeckForm(
   saveLabel: string,
 ) {
   const navigate = useNavigate();
-  const { publish, publishing } = usePublishDeck();
+  const { setPublic, publishing } = usePublishDeck();
+  const { upload, saveOnline, sending } = useUploadDeck();
   const [name, setName] = useState(deck.name);
   const [description, setDescription] = useState(deck.description);
+  const [isPublic, setIsPublic] = useState(deck.is_public);
   /** Cards. Saved together with name and description */
   const { items, setItems, addCard, updateItem, deleteItems } = useDeckCards(
     deck,
     saveLabel,
   );
+  const isLocal = isCreate || isLocalDeck(deck);
 
-  /** Stored deck with the form's values. Read again: it may have changed since the page opened */
+  /** The deck with the form's values. A local deck is read again: it may have changed since the page opened */
   const edited = (): DeckFullDto => ({
-    ...(findLocalDeck(deck.id) ?? deck),
+    ...((isLocal && findLocalDeck(deck.id)) || deck),
     name,
     description,
     items,
   });
 
-  /**
-   * Publishes the edited deck. The user's own deck keeps its id but its new cards
-   * get server ids: take them, or publishing again would create the cards twice
-   */
-  const publishEdited = async () => {
-    const published = await publish(edited());
-    if (published?.id === deck.id) setItems(published.items);
-  };
-
-  const save = () => {
-    try {
-      if (isCreate) {
-        const created = addLocalDeck(name.trim(), description, items);
-        navigate(replaceRouteParams('DECK', { id: created.id }));
-      } else {
-        const saved = edited();
-        saveLocalDeck(saved);
-        // Playlists of this deck forget the deleted cards
-        writePlaylists(dropMissingPlaylistItems(readPlaylists(), saved));
+  /** Online deck: new cards get server ids, or saving again would create them twice */
+  const save = async () => {
+    if (isLocal) {
+      const stored = storeLocalDeck(edited(), isCreate);
+      if (stored && isCreate) {
+        navigate(replaceRouteParams('DECK', { id: stored.id }));
       }
-    } catch (err) {
-      showErrorAlert({
-        title: isCreate
-          ? 'Could not create the deck'
-          : 'Could not save the deck',
-        content: errorToMessage(err),
-      });
       return;
     }
-    showSuccessAlert({ title: isCreate ? 'Deck created' : 'Deck saved' });
+    const saved = await saveOnline(edited());
+    if (saved) setItems(saved.items);
+  };
+
+  /** "Publish" / "Unpublish" of the user's own online deck */
+  const togglePublic = async () => {
+    const changed = await setPublic(deck, !isPublic);
+    if (changed) setIsPublic(changed.is_public);
   };
 
   return {
@@ -85,8 +68,11 @@ export function useDeckForm(
     addCard,
     updateItem,
     deleteItems,
-    publishEdited,
+    isPublic,
+    save: () => void save(),
+    sending,
+    upload: () => void upload(edited()),
+    togglePublic: () => void togglePublic(),
     publishing,
-    save,
   };
 }

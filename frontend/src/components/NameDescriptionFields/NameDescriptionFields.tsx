@@ -10,10 +10,10 @@ export function NameDescriptionFields(props: NameDescriptionFieldsProps) {
         <KInput value={props.id} label="Id" disabled />
       </div>
       <div className="kcol-12 kcol-md-10">
-        <KInput value={props.name} label="Name" required onChange={props.onNameChange} />
+        <KInput value={props.name} label="Name" required disabled={props.disabled} onChange={props.onNameChange} />
       </div>
       <div className="kcol-12">
-        <KInput value={props.description} label="Description" onChange={props.onDescriptionChange} />
+        <KInput value={props.description} label="Description" disabled={props.disabled} onChange={props.onDescriptionChange} />
       </div>
     </div>
   );

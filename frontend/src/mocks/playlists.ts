@@ -34,7 +34,7 @@ const [
  * cards without stats count as success rate `0`.
  */
 export const playlistMock: PlaylistFullDto = {
-  id: 1,
+  id: -2,
   name: 'My capitals',
   description: 'Capitals I keep forgetting',
   deck_id: capitalsDeckMock.id,
@@ -61,7 +61,7 @@ const [apple, house, water, friend, book] = wordsDeckMock.items.map(
 
 /** Second mock: words deck, no stats yet, 2 cards deleted */
 export const wordsPlaylistMock: PlaylistFullDto = {
-  id: 2,
+  id: -3,
   name: 'English words',
   description: wordsDeckMock.description,
   deck_id: wordsDeckMock.id,

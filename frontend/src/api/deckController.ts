@@ -7,8 +7,8 @@ import type {
 import { request } from './http';
 
 const DECK_ERRORS: Record<number, string> = {
-  401: 'Sign in to publish decks',
-  403: 'You can only publish your own decks',
+  401: 'Sign in to change online decks',
+  403: 'You can only change your own decks',
   404: 'Deck not found',
 };
 
@@ -36,6 +36,22 @@ function update(data: DeckUpdateDto): Promise<DeckFullDto> {
   return request({ method: 'POST', url: '/deck/update', data }, DECK_ERRORS);
 }
 
+/** Makes the user's own deck public: other users can read it. Needs sign in */
+function publish(id: number): Promise<DeckDto> {
+  return request(
+    { method: 'POST', url: '/deck/publish', data: { id } },
+    DECK_ERRORS,
+  );
+}
+
+/** Makes the user's own deck private: only the owner can read it. Needs sign in */
+function unpublish(id: number): Promise<DeckDto> {
+  return request(
+    { method: 'POST', url: '/deck/unpublish', data: { id } },
+    { ...DECK_ERRORS, 403: 'You can only unpublish your own decks' },
+  );
+}
+
 /** Deletes the user's own deck from the server, for everyone. Needs sign in */
 function remove(id: number): Promise<void> {
   return request(
@@ -50,4 +66,6 @@ export const deckController = {
   create,
   update,
   remove,
+  publish,
+  unpublish,
 };

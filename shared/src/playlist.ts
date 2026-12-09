@@ -1,4 +1,4 @@
-import { Deck, DeckFullDto, DeckItem } from './deck.js';
+import { Deck, DeckItem } from './deck.js';
 
 /**
  * Stored in localStorage as JSON string
@@ -53,3 +53,12 @@ export type Playlist = {
   /** JSON string of `PlaylistFullDto['stats']` */
   stats: string;
 };
+
+/**
+ * Body of `POST /api/v1/playlist/create`. The deck must be public or the user's own;
+ * `items` and `deleted_items` must be cards of that deck, without repeats or overlap
+ */
+export type PlaylistCreateDto = Pick<
+  PlaylistFullDto,
+  'name' | 'description' | 'deck_id' | 'items' | 'deleted_items'
+>;

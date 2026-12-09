@@ -1,65 +1,80 @@
 import type { DeckFullDto } from '@repeater/shared';
 import { KTitle } from 'figmaclone-uikit';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
+import { useCurrentUserId } from '../../hooks/useCurrentUserId';
+import { isLocalDeck } from '../../utils/isLocalDeck';
+import { isOwnDeck } from '../../utils/isOwnDeck';
 import { DeckCardsSection } from './DeckCardsSection';
-import { DeckFormActions } from './DeckFormActions';
+import { DeckFormActions, type DeckFormMode } from './DeckFormActions';
 import { useCreateOnlineDeck } from './useCreateOnlineDeck';
 import { useDeckForm } from './useDeckForm';
 
 type DeckFormProps = {
+  /** Local deck from this browser, or online deck from the server */
   deck: DeckFullDto;
-  /** New deck: saving creates it, publishing is not available yet */
+  /** New deck: saving creates it */
   isCreate: boolean;
   /** New deck created on the server ("Create online"), not in this browser */
   isOnline?: boolean;
 };
 
+const TITLES: Record<DeckFormMode, string> = {
+  createOnline: 'New online deck',
+  create: 'New deck',
+  local: 'Editing deck',
+  own: 'Editing online deck',
+  readOnly: 'Viewing deck',
+};
+
+/** Online decks of other users are read only */
 export function DeckForm({ deck, isCreate, isOnline = false }: DeckFormProps) {
+  const userId = useCurrentUserId();
   const { createOnline, creating } = useCreateOnlineDeck();
-  const saveLabel = isOnline ? 'Create online' : isCreate ? 'Create' : 'Save';
-  const {
-    name,
-    setName,
-    description,
-    setDescription,
-    items,
-    addCard,
-    updateItem,
-    deleteItems,
-    publishEdited,
-    publishing,
-    save,
-  } = useDeckForm(deck, isCreate, saveLabel);
+  const mode: DeckFormMode = isOnline
+    ? 'createOnline'
+    : isCreate
+      ? 'create'
+      : isLocalDeck(deck)
+        ? 'local'
+        : isOwnDeck(deck, userId)
+          ? 'own'
+          : 'readOnly';
+  const readOnly = mode === 'readOnly';
+  const saveLabel =
+    mode === 'createOnline' ? 'Create online' : isCreate ? 'Create' : 'Save';
+  const form = useDeckForm(deck, isCreate, saveLabel);
 
   return (
     <>
-      <KTitle>
-        {isOnline ? 'New online deck' : isCreate ? 'New deck' : 'Editing deck'}
-      </KTitle>
+      <KTitle>{TITLES[mode]}</KTitle>
       <NameDescriptionFields
         id={isCreate ? 'New' : String(deck.id)}
-        name={name}
-        description={description}
-        onNameChange={setName}
-        onDescriptionChange={setDescription}
+        name={form.name}
+        description={form.description}
+        onNameChange={form.setName}
+        onDescriptionChange={form.setDescription}
+        disabled={readOnly}
       />
       <DeckCardsSection
-        items={items}
-        addCard={addCard}
-        updateItem={updateItem}
-        deleteItems={deleteItems}
+        items={form.items}
+        addCard={form.addCard}
+        updateItem={form.updateItem}
+        deleteItems={form.deleteItems}
+        readOnly={readOnly}
       />
       <DeckFormActions
-        deck={deck}
-        isCreate={isCreate}
-        isOnline={isOnline}
+        mode={mode}
         saveLabel={saveLabel}
-        canSave={name.trim() !== ''}
-        onSave={save}
-        creating={creating}
-        onCreateOnline={() => void createOnline(name, description, items)}
-        publishing={publishing}
-        onPublish={() => void publishEdited()}
+        canSave={form.name.trim() !== ''}
+        onSave={form.save}
+        sending={form.sending || creating}
+        onCreateOnline={() =>
+          void createOnline(form.name, form.description, form.items)
+        }
+        onUpload={form.upload}
+        isPublic={form.isPublic}
+        publishing={form.publishing}
+        onTogglePublic={form.togglePublic}
       />
     </>
   );

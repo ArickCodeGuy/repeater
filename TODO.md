@@ -95,7 +95,7 @@
 ### Backend
 
 - [ ] Add search for decks
-- [ ] GET `/api/v1/playlist/full/:id`
+- [x] GET `/api/v1/playlist/:id`
 
 ### Frontend
 

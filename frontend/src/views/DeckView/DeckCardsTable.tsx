@@ -9,6 +9,8 @@ type DeckCardsTableProps = {
   items: DeckItemDto[];
   onEdit: (id: Id) => void;
   deleteItems: (ids: Id[]) => void;
+  /** Only shows the cards: no actions, no selection */
+  readOnly?: boolean;
 };
 
 /** Deck cards: edit on double click or row action, delete one or the checked ones */
@@ -16,10 +18,13 @@ export function DeckCardsTable({
   items,
   onEdit,
   deleteItems,
+  readOnly = false,
 }: DeckCardsTableProps) {
   const selection = useTableSelection<DeckItemsTableColumn>(
     items.map((item) => String(item.id)),
   );
+
+  if (readOnly) return <DeckItemsTable items={items} />;
 
   return (
     <DeckItemsTable

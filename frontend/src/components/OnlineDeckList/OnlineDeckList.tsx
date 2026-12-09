@@ -2,7 +2,6 @@ import type { DeckDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useCurrentUserId } from '../../hooks/useCurrentUserId';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
-import { findLocalDeck } from '../../storage/localDecksStorage';
 import { ListCard } from '../ListCard/ListCard';
 import type { ListCardAction } from '../ListCard/types';
 import '../ListCard/styles.scss';
@@ -16,13 +15,12 @@ type OnlineDeckListProps = {
 };
 
 /**
- * Decks saved to the account. Downloaded ones open the deck page;
- * others have "Save locally", which stores the deck in this browser and opens it.
+ * Decks saved to the account. Each opens the deck page (read only for other users' decks).
  * Same actions as local decks; "Delete deck" (own decks only) deletes it from the server
  */
 export function OnlineDeckList({ decks, onChanged }: OnlineDeckListProps) {
   const userId = useCurrentUserId();
-  const { busyId, download, createPlaylist, downloadJson, remove } =
+  const { busyId, createPlaylist, downloadJson } =
     useOnlineDeckActions(onChanged);
   const [deleting, setDeleting] = useState<DeckDto | null>(null);
 
@@ -33,7 +31,6 @@ export function OnlineDeckList({ decks, onChanged }: OnlineDeckListProps) {
   return (
     <div className="OnlineDeckList ListCard-grid">
       {decks.map((deck) => {
-        const isDownloaded = findLocalDeck(deck.id) !== undefined;
         const busy = busyId === deck.id;
         const action = (
           label: string,
@@ -66,11 +63,7 @@ export function OnlineDeckList({ decks, onChanged }: OnlineDeckListProps) {
             ]
               .filter(Boolean)
               .join(' · ')}
-            to={
-              isDownloaded
-                ? replaceRouteParams('DECK', { id: deck.id })
-                : undefined
-            }
+            to={replaceRouteParams('DECK', { id: deck.id })}
             actions={actions}
           />
         );

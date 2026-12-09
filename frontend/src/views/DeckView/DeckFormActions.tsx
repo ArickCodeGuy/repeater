@@ -1,36 +1,43 @@
-import type { DeckFullDto } from '@repeater/shared';
 import { KButton } from 'figmaclone-uikit';
 import { useSelector } from 'react-redux';
-import { useCurrentUserId } from '../../hooks/useCurrentUserId';
 import { selectIsLoggedIn } from '../../store/auth';
-import { isOwnDeck } from '../../utils/isOwnDeck';
+
+/**
+ * - `createOnline`, `create`: new deck, on the server or in this browser
+ * - `local`: deck stored only in this browser
+ * - `own`: the user's online deck
+ * - `readOnly`: another user's public online deck
+ */
+export type DeckFormMode =
+  'createOnline' | 'create' | 'local' | 'own' | 'readOnly';
 
 type DeckFormActionsProps = {
-  deck: DeckFullDto;
-  isCreate: boolean;
-  /** New deck created on the server: only "Create online" */
-  isOnline: boolean;
+  mode: DeckFormMode;
   saveLabel: string;
   canSave: boolean;
   onSave: () => void;
-  creating: boolean;
+  /** A request that saves the deck is running */
+  sending: boolean;
   onCreateOnline: () => void;
+  /** Local deck: creates a private online deck from it */
+  onUpload: () => void;
+  isPublic: boolean;
   publishing: boolean;
-  onPublish: () => void;
+  /** Own online deck: "Publish" or "Unpublish" */
+  onTogglePublic: () => void;
 };
 
 /** Buttons at the bottom of the deck page */
 export function DeckFormActions(props: DeckFormActionsProps) {
-  const { deck, isCreate, isOnline, saveLabel, canSave } = props;
+  const { mode, saveLabel, canSave, sending } = props;
   const isLoggedIn = useSelector(selectIsLoggedIn);
-  const userId = useCurrentUserId();
 
-  return (
-    <div className="form-actions">
-      {isOnline ? (
+  if (mode === 'createOnline') {
+    return (
+      <div className="form-actions">
         <KButton
           iconLeft="cloud-arrow-up"
-          disabled={!isLoggedIn || props.creating || !canSave}
+          disabled={!isLoggedIn || sending || !canSave}
           title={
             isLoggedIn
               ? 'Create the deck on the server'
@@ -40,30 +47,50 @@ export function DeckFormActions(props: DeckFormActionsProps) {
         >
           {saveLabel}
         </KButton>
-      ) : (
-        <KButton
-          iconLeft={isCreate ? 'plus' : 'floppy-disk'}
-          disabled={!canSave}
-          onClick={props.onSave}
-        >
-          {saveLabel}
-        </KButton>
-      )}
-      {!isCreate && (
+      </div>
+    );
+  }
+
+  return (
+    <div className="form-actions">
+      <KButton
+        iconLeft={mode === 'create' ? 'plus' : 'floppy-disk'}
+        disabled={mode === 'readOnly' || sending || !canSave}
+        title={
+          mode === 'readOnly' ? 'Only the owner can edit this deck' : undefined
+        }
+        onClick={props.onSave}
+      >
+        {saveLabel}
+      </KButton>
+      {mode === 'local' && (
         <KButton
           iconLeft="cloud-arrow-up"
           presetStyle="SECONDARY"
-          disabled={!isLoggedIn || props.publishing || !canSave}
+          disabled={!isLoggedIn || sending || !canSave}
           title={
-            !isLoggedIn
-              ? 'Sign in to publish'
-              : isOwnDeck(deck, userId)
-                ? 'Update your published deck'
-                : 'Publish as your new deck'
+            isLoggedIn
+              ? 'Create a private online deck from this one'
+              : 'Sign in to upload'
           }
-          onClick={props.onPublish}
+          onClick={props.onUpload}
         >
-          Publish
+          Upload online
+        </KButton>
+      )}
+      {mode === 'own' && (
+        <KButton
+          iconLeft={props.isPublic ? 'eye-slash' : 'globe'}
+          presetStyle="SECONDARY"
+          disabled={props.publishing}
+          title={
+            props.isPublic
+              ? 'Make the deck private: only you can see it'
+              : 'Make the deck public: other users can find and use it'
+          }
+          onClick={props.onTogglePublic}
+        >
+          {props.isPublic ? 'Unpublish' : 'Publish'}
         </KButton>
       )}
     </div>

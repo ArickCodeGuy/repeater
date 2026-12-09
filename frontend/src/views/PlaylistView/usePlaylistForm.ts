@@ -1,4 +1,4 @@
-import type { PlaylistFullDto } from '@repeater/shared';
+import type { DeckFullDto, PlaylistFullDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
@@ -16,12 +16,19 @@ import {
 import { createEmptyStats } from '../../utils/createEmptyStats';
 import { usePlaylistItems } from './usePlaylistItems';
 
-/** State and actions of `PlaylistForm`. Changes are stored only on `save` */
-export function usePlaylistForm(playlist: PlaylistFullDto, isCreate: boolean) {
+/**
+ * State and actions of `PlaylistForm`. Changes are stored only on `save`.
+ * `onlineDeck`: deck of a new online playlist, fetched from the server
+ */
+export function usePlaylistForm(
+  playlist: PlaylistFullDto,
+  isCreate: boolean,
+  onlineDeck?: DeckFullDto,
+) {
   const navigate = useNavigate();
   const [name, setName] = useState(playlist.name);
   const [description, setDescription] = useState(playlist.description);
-  const deck = findLocalDeck(playlist.deck_id);
+  const deck = onlineDeck ?? findLocalDeck(playlist.deck_id);
   /** Added and deleted cards. Saved together with name and description */
   const cards = usePlaylistItems(playlist, deck);
   /** Practice stats. Not part of the form: changed in storage right away */

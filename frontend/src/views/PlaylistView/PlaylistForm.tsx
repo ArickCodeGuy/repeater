@@ -1,4 +1,4 @@
-import type { PlaylistFullDto } from '@repeater/shared';
+import type { DeckFullDto, PlaylistFullDto } from '@repeater/shared';
 import { KTitle } from 'figmaclone-uikit';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -9,6 +9,7 @@ import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { AddedCardsSection } from './AddedCardsSection';
 import { DeletedCardsSection } from './DeletedCardsSection';
 import { PlaylistFormActions } from './PlaylistFormActions';
+import { useCreateOnlinePlaylist } from './useCreateOnlinePlaylist';
 import { usePlaylistForm } from './usePlaylistForm';
 import { useShuffleAndPlay } from './useShuffleAndPlay';
 
@@ -16,10 +17,18 @@ type PlaylistFormProps = {
   playlist: PlaylistFullDto;
   /** New playlist: saving creates it */
   isCreate: boolean;
+  /** New online playlist: deck fetched from the server. Created there with "Create online" */
+  onlineDeck?: DeckFullDto;
 };
 
-export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
-  const form = usePlaylistForm(playlist, isCreate);
+export function PlaylistForm({
+  playlist,
+  isCreate,
+  onlineDeck,
+}: PlaylistFormProps) {
+  const isOnline = onlineDeck !== undefined;
+  const form = usePlaylistForm(playlist, isCreate, onlineDeck);
+  const { createOnline, creating } = useCreateOnlinePlaylist();
   const { deck, name, setName, description, setDescription, save } = form;
   const [isResetShown, setResetShown] = useState(false);
   const shuffleAndPlay = useShuffleAndPlay(playlist.id, save);
@@ -28,7 +37,13 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
 
   return (
     <>
-      <KTitle>{isCreate ? 'New playlist' : 'Editing playlist'}</KTitle>
+      <KTitle>
+        {isOnline
+          ? 'New online playlist'
+          : isCreate
+            ? 'New playlist'
+            : 'Editing playlist'}
+      </KTitle>
       <NameDescriptionFields
         id={isCreate ? 'New' : String(playlist.id)}
         name={name}
@@ -55,6 +70,17 @@ export function PlaylistForm({ playlist, isCreate }: PlaylistFormProps) {
       <DeletedCardsSection form={form} />
       <PlaylistFormActions
         isCreate={isCreate}
+        isOnline={isOnline}
+        creating={creating}
+        onCreateOnline={() =>
+          void createOnline({
+            name,
+            description,
+            deck_id: playlist.deck_id,
+            items: form.items,
+            deleted_items: form.deletedItems,
+          })
+        }
         canSave={name.trim() !== ''}
         canPlay={name.trim() !== '' && form.items.length > 0}
         hasProgress={hasProgress}
