@@ -84,8 +84,8 @@ importers:
         specifier: ^1.22.0
         version: 1.22.0
       figmaclone-uikit:
-        specifier: file:react-uikit-1.0.0.tgz
-        version: react-uikit@file:frontend/react-uikit-1.0.0.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
+        specifier: file:react-uikit-1.0.1.tgz
+        version: react-uikit@file:frontend/react-uikit-1.0.1.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
       openapi-typescript:
         specifier: ^7.13.0
         version: 7.13.0(typescript@5.8.3)
@@ -3689,9 +3689,9 @@ packages:
       react-dom:
         optional: true
 
-  react-uikit@file:frontend/react-uikit-1.0.0.tgz:
-    resolution: {integrity: sha512-hx97rd1ssJ01Pc5R5ybtjezl6UUlrBlWunT4sLS4ZIBm4wKAj2gKiDKVdwojC8Xt/a+IN4Cr1zYoyF1WB1GUTg==, tarball: file:frontend/react-uikit-1.0.0.tgz}
-    version: 1.0.0
+  react-uikit@file:frontend/react-uikit-1.0.1.tgz:
+    resolution: {integrity: sha512-ydjp9oVZ722OpBR/E/kWkqSlAf8Qph/rwcDWEr9fkg3J6qZBnvvKv6JUDlc5eewOlijA/YkKiNBRBev41J8iJg==, tarball: file:frontend/react-uikit-1.0.1.tgz}
+    version: 1.0.1
     peerDependencies:
       react: ^19.2.3
       react-dom: ^19.2.3
@@ -6520,7 +6520,7 @@ snapshots:
 
   '@vue/compiler-core@3.5.46':
     dependencies:
-      '@babel/parser': 7.29.15
+      '@babel/parser': 7.29.18
       '@vue/shared': 3.5.46
       entities: 7.0.1
       estree-walker: 2.0.2
@@ -8243,7 +8243,7 @@ snapshots:
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
 
-  react-uikit@file:frontend/react-uikit-1.0.0.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)):
+  react-uikit@file:frontend/react-uikit-1.0.1.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)):
     dependencies:
       '@fortawesome/fontawesome-free': 7.3.1
       react: 19.3.1
