@@ -11,6 +11,7 @@ Simple app for repeating stuff to remember it more efficiently.
 ## Frontend
 
 - React
+- Custom `uikit`
 
 ### Deploy to GitHub Pages
 

@@ -132,6 +132,22 @@
 - [x] `className` to `KTitle`. `margin-top: 1em;`
 - [x] Double click on game card to copy content
 
+## Iteration 8
+
+### Frontend
+
+- [ ] Make slmall buttons bigger. Make normal buttons smaller on mobile
+- [ ] Show progress on game page (`current_idx` / `added_items`)
+- [ ] Download as JSON `Playlist`
+- [ ] On `Playlist` create page allow to change `Deck`
+- [ ] Add actions to playlist section. `Create new` `Create from JSON`
+- [ ] About for game page
+- [ ] Fix `KTable` height. Prevents jumping if elements are added or removed.
+- [ ] Theme choose
+- [ ] On first join create demo deck and playlist
+- [ ] Replace `figmaclone` name to `react-uikit`
+- [ ] README.md update
+
 ## Backlog
 
 ### Backend
@@ -141,5 +157,3 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
-- [ ] Fix `KTable` height. Prevents jumping if elements are added or removed.
-- [ ] Theme choose
