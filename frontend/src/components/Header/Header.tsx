@@ -39,7 +39,8 @@ export function Header() {
             title="Home"
             aria-label="Home"
           >
-            <img src="/favicon.svg" />
+            {/* Public files sit under the base path: `/repeater/` on GitHub Pages */}
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" />
           </Link>
         </div>
 
