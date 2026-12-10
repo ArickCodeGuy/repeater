@@ -7,3 +7,6 @@ interface ImportMetaEnv {
   /** Backend origin when the site is served elsewhere (GitHub Pages). Unset: the same origin */
   readonly VITE_API_URL?: string;
 }
+
+/** `version` of frontend/package.json, set at build time (`define` in vite.config.ts) */
+declare const __APP_VERSION__: string;

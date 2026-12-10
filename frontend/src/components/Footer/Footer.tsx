@@ -36,6 +36,7 @@ export function Footer() {
             </a>
           ))}
         </div>
+        <div className="footer-version">v{__APP_VERSION__}</div>
       </div>
     </footer>
   );
