@@ -2,16 +2,21 @@ import './styles.scss';
 
 const FOOTER_LINKS = [
   {
-    img: 'https://github.com/ArickCodeGuy/ArickCodeGuy/blob/main/arick_code_guy_profile_picture.jpg?raw=true',
+    img: 'author.webp',
     alt: 'Author',
     link: 'https://github.com/ArickCodeGuy',
   },
   {
-    img: 'https://github.com/ArickCodeGuy/ArickCodeGuy/blob/main/github.jpg?raw=true',
+    img: 'github.webp',
     alt: 'Github',
     link: 'https://github.com/ArickCodeGuy/repeater',
   },
-] as { img: string; alt: string; link: string }[];
+] as {
+  /** File in `public/images/`: 100×100 WebP */
+  img: string;
+  alt: string;
+  link: string;
+}[];
 
 export function Footer() {
   return (
@@ -20,7 +25,13 @@ export function Footer() {
         <div className="footer-links">
           {FOOTER_LINKS.map((i, k) => (
             <a href={i.link} target="_blank" className="footer-link" key={k}>
-              <img className="footer-link__img" src={i.img} alt={i.alt} />
+              <img
+                className="footer-link__img"
+                src={`${import.meta.env.BASE_URL}images/${i.img}`}
+                alt={i.alt}
+                width={40}
+                height={40}
+              />
               <div>{i.alt}</div>
             </a>
           ))}

@@ -127,6 +127,7 @@
 - [x] On game end, session end navigate to `/offline` if playlist is offline and to `/online` if playlist is online
 - [x] Replace "Go Home" link in header to icon
 - [x] On deck page add form-action "Create offline copy". Button navigates to offline deck create page with fields filled
+- [x] Footer links change
 
 ## Backlog
 
