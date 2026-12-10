@@ -119,11 +119,12 @@
 ### Frontend
 
 - [ ] Remove id inputs, on tables
-- [ ] "Upload online" should save local deck, upload online, navigate created online deck
-- [ ] Add main page. Add 2 links to `/online` `/offline`
+- [ ] "Upload online" should save local deck, upload online, navigate to created online deck
 - [ ] Add about page and explain what site about and flow
-- [ ] Divide current main into `/offline` and `/online`
+- [ ] Divide current main into `/offline` and `/online` pages
+- [ ] Add main page. Add 2 links to `/online` `/offline`
 - [ ] Add breadcrumbs
+- [ ] On game end, session end navigate to `/offline` if playlist is offline and to `/online` if playlist is online
 - [ ] Replace "Go Home" link in header to icon
 - [ ] On deck page add form-action "Create offline copy". Button navigates to offline deck create page with fields filled
 
