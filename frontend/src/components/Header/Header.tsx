@@ -1,5 +1,5 @@
 import './styles.scss';
-import { KButton, KIcon } from 'figmaclone-uikit';
+import { KButton } from 'figmaclone-uikit';
 import { useDispatch } from 'react-redux';
 import { Link } from 'react-router-dom';
 import { useCurrentUserName } from '../../hooks/useCurrentUserName';
