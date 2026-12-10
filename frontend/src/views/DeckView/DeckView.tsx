@@ -82,7 +82,9 @@ export function DeckView() {
 
   return (
     <DefaultLayout>
-      <div className="DeckView container">{content()}</div>
+      <section className="section">
+        <div className="DeckView container">{content()}</div>
+      </section>
     </DefaultLayout>
   );
 }

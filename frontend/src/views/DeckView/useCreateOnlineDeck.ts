@@ -14,7 +14,7 @@ export function useCreateOnlineDeck() {
   const navigate = useNavigate();
   const [creating, setCreating] = useState(false);
 
-  /** Creates the deck on the server (private, saved to the user's online decks), then the main page */
+  /** Creates the deck on the server (private, saved to the user's online decks), then `/online` */
   const createOnline = async (
     name: string,
     description: string,
@@ -35,7 +35,7 @@ export function useCreateOnlineDeck() {
         title: 'Deck created online',
         content: 'It is private: only you can see it',
       });
-      navigate(ROUTER_ROUTES.HOME);
+      navigate(ROUTER_ROUTES.ONLINE);
     } catch (err) {
       showErrorAlert({
         title: 'Could not create the deck online',

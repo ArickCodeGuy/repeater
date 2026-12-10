@@ -18,7 +18,7 @@ type GameEndCardProps = {
   statsStatus?: StatsSaveStatus | null;
 };
 
-/** Shown after the last card: the game's result. Swipe up goes to the main page */
+/** Shown after the last card: the game's result. Swipe up goes back to the playlists */
 export function GameEndCard({
   answers,
   elapsed,
@@ -44,7 +44,7 @@ export function GameEndCard({
           {STATUS_TEXT[statsStatus]}
         </p>
       )}
-      <p className="note">Swipe up to go to the main page</p>
+      <p className="note">Swipe up to go back to your playlists</p>
     </div>
   );
 }

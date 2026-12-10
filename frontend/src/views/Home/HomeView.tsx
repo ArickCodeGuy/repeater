@@ -1,70 +1,54 @@
-import { KTitle } from 'figmaclone-uikit';
-import type { UserInfoDto } from '@repeater/shared';
-import type { ReactNode } from 'react';
-import { DeckList } from '../../components/DeckList/DeckList';
-import { OnlineDeckList } from '../../components/OnlineDeckList/OnlineDeckList';
-import { OnlinePlaylistList } from '../../components/OnlinePlaylistList/OnlinePlaylistList';
-import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
-import { useUserInfo } from '../../hooks/useUserInfo';
+import { KIcon } from 'figmaclone-uikit';
+import type { ComponentProps } from 'react';
+import { Link } from 'react-router-dom';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
-import { useDeckTitleActions } from './useDeckTitleActions';
+import { ROUTER_ROUTES } from '../../router/constants';
+import './styles.scss';
 
+type IconName = ComponentProps<typeof KIcon>['name'];
+
+const SECTIONS: { to: string; icon: IconName; title: string; text: string }[] =
+  [
+    {
+      to: ROUTER_ROUTES.OFFLINE,
+      icon: 'laptop',
+      title: 'Offline',
+      text: 'Decks and playlists kept in this browser. No account needed',
+    },
+    {
+      to: ROUTER_ROUTES.ONLINE,
+      icon: 'cloud',
+      title: 'Online',
+      text: 'Decks and playlists saved to your account, on any device',
+    },
+  ];
+
+/** `/`: what the site is, and links to the offline and online pages */
 export function HomeView() {
-  const userInfo = useUserInfo();
-  const deckActions = useDeckTitleActions(
-    userInfo.status === 'loaded' ? userInfo.info : null,
-  );
-
-  /** Online section content: the list once loaded, otherwise the request's state */
-  const online = (list: (info: UserInfoDto) => ReactNode) => {
-    switch (userInfo.status) {
-      case 'signedOut':
-        return (
-          <p className="ListCard-empty">
-            Sign in to see what's saved to your account
-          </p>
-        );
-      case 'loading':
-        return <p className="ListCard-empty">Loading…</p>;
-      case 'error':
-        return <p className="ListCard-empty">{userInfo.message}</p>;
-      case 'loaded':
-        return list(userInfo.info);
-    }
-  };
-
   return (
     <DefaultLayout>
-      <section className="section">
+      <section className="section HomeView">
         <div className="container">
-          <div className="krow">
-            <div className="kcol-12">
-              <KTitle children="Local Playlists" />
-              <PlaylistList />
-            </div>
-            <div className="kcol-12">
-              <KTitle children="Local Decks" actions={deckActions.local} />
-              <DeckList />
-            </div>
-            <div className="kcol-12">
-              <KTitle children="Online Playlists" />
-              {online((info) => (
-                <OnlinePlaylistList
-                  playlists={info.playlists}
-                  onChanged={userInfo.reload}
-                />
-              ))}
-            </div>
-            <div className="kcol-12">
-              <KTitle children="Online Decks" actions={deckActions.online} />
-              {online((info) => (
-                <OnlineDeckList
-                  decks={info.decks}
-                  onChanged={userInfo.reload}
-                />
-              ))}
-            </div>
+          <h1 className="title">Repeater</h1>
+          <p className="lead">
+            Flash cards to remember things: swipe through a deck. Knowledge at
+            the tip of your finger.
+          </p>
+          <div className="sections">
+            {SECTIONS.map((section) => (
+              <Link key={section.to} to={section.to} className="section-link">
+                <KIcon name={section.icon} size={32} />
+                <span className="section-title">{section.title}</span>
+                <span className="section-text">{section.text}</span>
+              </Link>
+            ))}
           </div>
+          <p className="about">
+            New here?{' '}
+            <Link to={ROUTER_ROUTES.ABOUT} className="link">
+              How it works
+            </Link>
+          </p>
         </div>
       </section>
     </DefaultLayout>

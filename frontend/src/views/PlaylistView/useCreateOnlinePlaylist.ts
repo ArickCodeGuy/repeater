@@ -14,7 +14,7 @@ export function useCreateOnlinePlaylist() {
   const navigate = useNavigate();
   const [creating, setCreating] = useState(false);
 
-  /** Creates the playlist (saved to the user's online playlists), then opens the main page */
+  /** Creates the playlist (saved to the user's online playlists), then opens `/online` */
   const createOnline = async (playlist: PlaylistCreateDto) => {
     setCreating(true);
     try {
@@ -23,7 +23,7 @@ export function useCreateOnlinePlaylist() {
         name: playlist.name.trim(),
       });
       showSuccessAlert({ title: 'Playlist created online' });
-      navigate(ROUTER_ROUTES.HOME);
+      navigate(ROUTER_ROUTES.ONLINE);
     } catch (err) {
       showErrorAlert({
         title: 'Could not create the playlist online',

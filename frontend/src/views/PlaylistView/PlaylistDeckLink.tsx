@@ -11,11 +11,11 @@ type PlaylistDeckLinkProps = {
 /** "Deck: name (#id)", opens the deck page */
 export function PlaylistDeckLink({ deckId, deck }: PlaylistDeckLinkProps) {
   return (
-    <div className="deck-link">
+    <p className="deck-link">
       Deck:{' '}
       <Link to={replaceRouteParams('DECK', { id: deckId })} className="link">
         {deck ? deck.name : 'Not downloaded'} (#{deckId})
       </Link>
-    </div>
+    </p>
   );
 }

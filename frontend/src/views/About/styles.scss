@@ -1,0 +1,20 @@
+.AboutView {
+  line-height: 1.55;
+
+  .container {
+    max-width: 760px;
+  }
+
+  h3 {
+    margin: 24px 0 8px;
+  }
+
+  ul,
+  ol {
+    padding-left: 22px;
+  }
+
+  li + li {
+    margin-top: 6px;
+  }
+}

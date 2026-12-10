@@ -1,5 +1,5 @@
 import './styles.scss';
-import { KButton } from 'figmaclone-uikit';
+import { KButton, KIcon } from 'figmaclone-uikit';
 import { useDispatch } from 'react-redux';
 import { Link } from 'react-router-dom';
 import { useCurrentUserName } from '../../hooks/useCurrentUserName';
@@ -18,7 +18,7 @@ export function Burger() {
   );
 }
 
-/** "Go Home" on the left; the signed in user's name and "Log out", or "Login", on the right */
+/** Home icon on the left; the signed in user's name and "Log out", or "Login", on the right */
 export function Header() {
   const dispatch = useDispatch();
   const userName = useCurrentUserName();
@@ -33,8 +33,13 @@ export function Header() {
       <div className="container">
         <div className="left">
           {/* <Burger /> */}
-          <Link to={ROUTER_ROUTES.HOME} className="link">
-            Go Home
+          <Link
+            to={ROUTER_ROUTES.HOME}
+            className="home-link"
+            title="Home"
+            aria-label="Home"
+          >
+            <img src="/favicon.svg" />
           </Link>
         </div>
 

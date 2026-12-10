@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useSessionTimer } from '../../hooks/useSessionTimer';
-import { ROUTER_ROUTES } from '../../router/constants';
+import { getSectionRoute } from '../../utils/getSectionRoute';
 import { createGameState } from '../../utils/createGameState';
 import type { ShuffleMode } from '../../utils/getGameUrl';
 import type { GameSource, GameState } from './types';
@@ -45,11 +45,11 @@ export function useGame(source: GameSource, shuffleMode: ShuffleMode | null) {
 
   /**
    * Ends the game early: the end card, with stats saved for the answered cards.
-   * The main page from the end card, or if no card was answered yet
+   * The playlists page (`/offline` or `/online`) from the end card, or if no card was answered yet
    */
   const up = () => {
     if (isEnd || game.answers.size === 0) {
-      navigate(ROUTER_ROUTES.HOME);
+      navigate(getSectionRoute(source.online));
       return;
     }
     const next = { ...game, current_idx: ids.length };

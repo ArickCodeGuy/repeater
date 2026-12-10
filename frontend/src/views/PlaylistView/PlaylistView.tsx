@@ -53,7 +53,9 @@ export function PlaylistView() {
 
   return (
     <DefaultLayout>
-      <div className="PlaylistView container">{content()}</div>
+      <section className="section">
+        <div className="PlaylistView container">{content()}</div>
+      </section>
     </DefaultLayout>
   );
 }

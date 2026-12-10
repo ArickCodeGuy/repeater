@@ -118,15 +118,15 @@
 
 ### Frontend
 
-- [ ] Remove id inputs, on tables
-- [ ] "Upload online" should save local deck, upload online, navigate to created online deck
-- [ ] Add about page and explain what site about and flow
-- [ ] Divide current main into `/offline` and `/online` pages
-- [ ] Add main page. Add 2 links to `/online` `/offline`
-- [ ] Add breadcrumbs
-- [ ] On game end, session end navigate to `/offline` if playlist is offline and to `/online` if playlist is online
-- [ ] Replace "Go Home" link in header to icon
-- [ ] On deck page add form-action "Create offline copy". Button navigates to offline deck create page with fields filled
+- [x] Remove id inputs, on tables
+- [x] "Upload online" should save local deck, upload online, navigate to created online deck
+- [x] Add about page and explain what site about and flow
+- [x] Divide current main into `/offline` and `/online` pages
+- [x] Add main page. Add 2 links to `/online` `/offline`
+- [x] Add breadcrumbs
+- [x] On game end, session end navigate to `/offline` if playlist is offline and to `/online` if playlist is online
+- [x] Replace "Go Home" link in header to icon
+- [x] On deck page add form-action "Create offline copy". Button navigates to offline deck create page with fields filled
 
 ## Backlog
 
@@ -137,4 +137,6 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
-- [ ] `uikit` fix `--column-gap` for mobile
+- [ ] `uikit` `--column-gap` for mobile is not set
+- [ ] `className` to `KTitle`. `margin-top: 1em;`
+- [ ] Theme choose

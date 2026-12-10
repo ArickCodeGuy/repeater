@@ -28,7 +28,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
 
   if (props.isOnline && isCreate) {
     return (
-      <div className="form-actions">
+      <p className="form-actions">
         <KButton
           iconLeft="cloud-arrow-up"
           disabled={!isLoggedIn || props.creating || !canSave}
@@ -41,12 +41,12 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
         >
           Create online
         </KButton>
-      </div>
+      </p>
     );
   }
 
   return (
-    <div className="form-actions">
+    <p className="form-actions">
       <KButton
         iconLeft={isCreate ? 'plus' : 'floppy-disk'}
         disabled={!canSave || props.saving}
@@ -89,6 +89,6 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
           </KButton>
         </>
       )}
-    </div>
+    </p>
   );
 }

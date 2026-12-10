@@ -1,19 +1,28 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ROUTER_ROUTES } from '../../router/constants';
+import { getSectionRoute } from '../../utils/getSectionRoute';
 import { parseShuffleParam } from '../../utils/getGameUrl';
 import { GamePlay } from './GamePlay';
 import { useGameSource } from './useGameSource';
 import './styles.scss';
 
 /** Shown instead of the game while the playlist loads, or if it can't be played */
-function GameMessage({ title, text }: { title: string; text?: string }) {
+function GameMessage({
+  title,
+  text,
+  online,
+}: {
+  title: string;
+  text?: string;
+  /** Link to the online playlists page instead of the offline one */
+  online: boolean;
+}) {
   return (
     <div className="GameView">
       <div className="GameView-message">
         <h2>{title}</h2>
         {text && <p>{text}</p>}
-        <Link to={ROUTER_ROUTES.HOME} className="link">
-          Go to the main page
+        <Link to={getSectionRoute(online)} className="link">
+          Back to {online ? 'online' : 'offline'} playlists
         </Link>
       </div>
     </div>
@@ -33,12 +42,16 @@ export function DeckPlay() {
 
   switch (state.status) {
     case 'loading':
-      return <GameMessage title="Loading…" />;
+      return <GameMessage title="Loading…" online={online} />;
     case 'notFound':
-      return <GameMessage title="Playlist not found" />;
+      return <GameMessage title="Playlist not found" online={online} />;
     case 'error':
       return (
-        <GameMessage title="Could not load the playlist" text={state.message} />
+        <GameMessage
+          title="Could not load the playlist"
+          text={state.message}
+          online={online}
+        />
       );
     case 'loaded':
       return <GamePlay source={state.source} shuffleMode={shuffleMode} />;

@@ -1,6 +1,7 @@
 import { KButton } from 'figmaclone-uikit';
 import { useSelector } from 'react-redux';
 import { selectIsLoggedIn } from '../../store/auth';
+import { OnlineDeckButtons } from './OnlineDeckButtons';
 
 /**
  * - `createOnline`, `create`: new deck, on the server or in this browser
@@ -9,7 +10,11 @@ import { selectIsLoggedIn } from '../../store/auth';
  * - `readOnly`: another user's public online deck
  */
 export type DeckFormMode =
-  'createOnline' | 'create' | 'local' | 'own' | 'readOnly';
+  | 'createOnline'
+  | 'create'
+  | 'local'
+  | 'own'
+  | 'readOnly';
 
 type DeckFormActionsProps = {
   mode: DeckFormMode;
@@ -25,6 +30,8 @@ type DeckFormActionsProps = {
   publishing: boolean;
   /** Own online deck: "Publish" or "Unpublish" */
   onTogglePublic: () => void;
+  /** Online deck: opens the local create page filled with it */
+  onCreateOfflineCopy: () => void;
 };
 
 /** Buttons at the bottom of the deck page */
@@ -34,7 +41,7 @@ export function DeckFormActions(props: DeckFormActionsProps) {
 
   if (mode === 'createOnline') {
     return (
-      <div className="form-actions">
+      <p className="form-actions">
         <KButton
           iconLeft="cloud-arrow-up"
           disabled={!isLoggedIn || sending || !canSave}
@@ -47,12 +54,12 @@ export function DeckFormActions(props: DeckFormActionsProps) {
         >
           {saveLabel}
         </KButton>
-      </div>
+      </p>
     );
   }
 
   return (
-    <div className="form-actions">
+    <p className="form-actions">
       <KButton
         iconLeft={mode === 'create' ? 'plus' : 'floppy-disk'}
         disabled={mode === 'readOnly' || sending || !canSave}
@@ -78,21 +85,23 @@ export function DeckFormActions(props: DeckFormActionsProps) {
           Upload online
         </KButton>
       )}
-      {mode === 'own' && (
-        <KButton
-          iconLeft={props.isPublic ? 'eye-slash' : 'globe'}
-          presetStyle="SECONDARY"
-          disabled={props.publishing}
-          title={
-            props.isPublic
-              ? 'Make the deck private: only you can see it'
-              : 'Make the deck public: other users can find and use it'
-          }
-          onClick={props.onTogglePublic}
-        >
-          {props.isPublic ? 'Unpublish' : 'Publish'}
-        </KButton>
+      {(mode === 'own' || mode === 'readOnly') && (
+        <OnlineDeckButtons
+          isOwn={mode === 'own'}
+          isPublic={props.isPublic}
+          publishing={props.publishing}
+          onTogglePublic={props.onTogglePublic}
+          onCreateOfflineCopy={props.onCreateOfflineCopy}
+        />
       )}
-    </div>
+      <KButton
+        iconLeft="download"
+        presetStyle="SECONDARY"
+        title="Open a new local deck with these fields, to keep in this browser"
+        onClick={props.onCreateOfflineCopy}
+      >
+        Create offline copy
+      </KButton>
+    </p>
   );
 }

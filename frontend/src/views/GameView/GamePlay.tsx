@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useDirectionInput } from '../../hooks/useDirectionInput';
-import { ROUTER_ROUTES } from '../../router/constants';
+import { getSectionRoute } from '../../utils/getSectionRoute';
 import type { ShuffleMode } from '../../utils/getGameUrl';
 import { EndSessionPopup } from './EndSessionPopup';
 import { GameCardStack } from './GameCardStack';
@@ -18,7 +18,7 @@ type GamePlayProps = {
 
 /**
  * Plays a playlist. Down flips the card, right = correct, left = incorrect,
- * up = end the game (the main page if nothing is answered, or from the end card).
+ * up = end the game (back to the playlists if nothing is answered, or from the end card).
  * The header ends the session without saving, or moves between cards without answering
  */
 export function GamePlay({ source, shuffleMode }: GamePlayProps) {
@@ -66,7 +66,7 @@ export function GamePlay({ source, shuffleMode }: GamePlayProps) {
       <EndSessionPopup
         isShown={isEndShown}
         close={() => setEndShown(false)}
-        onConfirm={() => navigate(ROUTER_ROUTES.HOME)}
+        onConfirm={() => navigate(getSectionRoute(source.online))}
       />
     </div>
   );

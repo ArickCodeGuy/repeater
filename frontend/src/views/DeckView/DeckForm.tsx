@@ -1,11 +1,14 @@
 import type { DeckFullDto } from '@repeater/shared';
 import { KTitle } from 'figmaclone-uikit';
+import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { useCurrentUserId } from '../../hooks/useCurrentUserId';
 import { isLocalDeck } from '../../utils/isLocalDeck';
 import { isOwnDeck } from '../../utils/isOwnDeck';
+import { sectionCrumb } from '../../utils/sectionCrumb';
 import { DeckCardsSection } from './DeckCardsSection';
 import { DeckFormActions, type DeckFormMode } from './DeckFormActions';
+import { useCreateOfflineCopy } from './useCreateOfflineCopy';
 import { useCreateOnlineDeck } from './useCreateOnlineDeck';
 import { useDeckForm } from './useDeckForm';
 
@@ -30,6 +33,7 @@ const TITLES: Record<DeckFormMode, string> = {
 export function DeckForm({ deck, isCreate, isOnline = false }: DeckFormProps) {
   const userId = useCurrentUserId();
   const { createOnline, creating } = useCreateOnlineDeck();
+  const createOfflineCopy = useCreateOfflineCopy();
   const mode: DeckFormMode = isOnline
     ? 'createOnline'
     : isCreate
@@ -46,9 +50,14 @@ export function DeckForm({ deck, isCreate, isOnline = false }: DeckFormProps) {
 
   return (
     <>
+      <Breadcrumbs
+        items={[
+          sectionCrumb(mode !== 'create' && mode !== 'local'),
+          { label: isCreate ? TITLES[mode] : deck.name },
+        ]}
+      />
       <KTitle>{TITLES[mode]}</KTitle>
       <NameDescriptionFields
-        id={isCreate ? 'New' : String(deck.id)}
         name={form.name}
         description={form.description}
         onNameChange={form.setName}
@@ -75,6 +84,13 @@ export function DeckForm({ deck, isCreate, isOnline = false }: DeckFormProps) {
         isPublic={form.isPublic}
         publishing={form.publishing}
         onTogglePublic={form.togglePublic}
+        onCreateOfflineCopy={() =>
+          createOfflineCopy({
+            name: form.name,
+            description: form.description,
+            items: form.items,
+          })
+        }
       />
     </>
   );

@@ -8,6 +8,7 @@ import { AddedCardsSection } from './AddedCardsSection';
 import { DeletedCardsSection } from './DeletedCardsSection';
 import { PlaylistDeckLink } from './PlaylistDeckLink';
 import { PlaylistFormActions } from './PlaylistFormActions';
+import { PlaylistHeading } from './PlaylistHeading';
 import { useCreateOnlinePlaylist } from './useCreateOnlinePlaylist';
 import { usePlaylistForm } from './usePlaylistForm';
 import { useShuffleAndPlay } from './useShuffleAndPlay';
@@ -39,17 +40,12 @@ export function PlaylistForm({
 
   return (
     <>
-      <KTitle>
-        {isCreate
-          ? isOnline
-            ? 'New online playlist'
-            : 'New playlist'
-          : isOnline
-            ? 'Editing online playlist'
-            : 'Editing playlist'}
-      </KTitle>
+      <PlaylistHeading
+        isCreate={isCreate}
+        isOnline={isOnline}
+        name={playlist.name}
+      />
       <NameDescriptionFields
-        id={isCreate ? 'New' : String(playlist.id)}
         name={name}
         description={description}
         onNameChange={setName}

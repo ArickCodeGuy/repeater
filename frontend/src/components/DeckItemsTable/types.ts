@@ -2,7 +2,7 @@ import type { DeckItemDto } from '@repeater/shared';
 import type { KTableProps } from 'figmaclone-uikit';
 
 export type DeckItemsTableColumn =
-  'id' | 'question' | 'answer' | 'success' | 'status';
+  'question' | 'answer' | 'success' | 'status';
 
 export type DeckItemsTableProps = {
   items: DeckItemDto[];

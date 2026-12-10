@@ -8,12 +8,9 @@ import {
   showSuccessAlert,
 } from '../components/Alert/showAlert';
 import { replaceRouteParams } from '../router/replaceRouteParams';
-import {
-  findLocalDeck,
-  replaceLocalDeck,
-  saveLocalDeck,
-} from '../storage/localDecksStorage';
+import { findLocalDeck, saveLocalDeck } from '../storage/localDecksStorage';
 import { readPlaylists, writePlaylists } from '../storage/playlistsStorage';
+import { dropMissingPlaylistItems } from '../utils/dropMissingPlaylistItems';
 import { getDeletedItemIds } from '../utils/getDeletedItemIds';
 import { remapPlaylistsToDeck } from '../utils/remapPlaylistsToDeck';
 
@@ -23,7 +20,7 @@ function movePlaylists(oldDeck: DeckFullDto, newDeck: DeckFullDto) {
 }
 
 /**
- * Sends decks to the server: `upload` creates a private online deck from a local one,
+ * Sends decks to the server: `upload` creates a private online copy of a local deck,
  * `saveOnline` updates the user's own online deck
  */
 export function useUploadDeck() {
@@ -46,12 +43,14 @@ export function useUploadDeck() {
   };
 
   /**
-   * Creates the deck on the server. The local deck is replaced by the online one under its
-   * server id, its playlists move along, and the page opens the online deck
+   * "Upload online": saves the local deck (it stays in this browser with its playlists),
+   * creates a private online copy of it, and opens that online deck
    */
   const upload = (deck: DeckFullDto) =>
     send('Could not upload the deck', async () => {
-      saveLocalDeck(deck); // Keep unsaved edits even if uploading fails
+      saveLocalDeck(deck);
+      // Playlists of the local deck forget its deleted cards, as on "Save"
+      writePlaylists(dropMissingPlaylistItems(readPlaylists(), deck));
       const created = await deckController.create({
         name: deck.name.trim(),
         description: deck.description,
@@ -61,11 +60,10 @@ export function useUploadDeck() {
           answer,
         })),
       });
-      replaceLocalDeck(deck.id, created);
-      movePlaylists(deck, created);
       showSuccessAlert({
         title: `"${created.name}" uploaded`,
-        content: 'It is private: press Publish to share it',
+        content:
+          'The online copy is private: press Publish to share it. The local deck stays in this browser',
       });
       navigate(replaceRouteParams('DECK', { id: created.id }));
       return created;
