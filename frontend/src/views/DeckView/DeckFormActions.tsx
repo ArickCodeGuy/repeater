@@ -10,11 +10,7 @@ import { OnlineDeckButtons } from './OnlineDeckButtons';
  * - `readOnly`: another user's public online deck
  */
 export type DeckFormMode =
-  | 'createOnline'
-  | 'create'
-  | 'local'
-  | 'own'
-  | 'readOnly';
+  'createOnline' | 'create' | 'local' | 'own' | 'readOnly';
 
 type DeckFormActionsProps = {
   mode: DeckFormMode;
@@ -94,14 +90,16 @@ export function DeckFormActions(props: DeckFormActionsProps) {
           onCreateOfflineCopy={props.onCreateOfflineCopy}
         />
       )}
-      <KButton
-        iconLeft="download"
-        presetStyle="SECONDARY"
-        title="Open a new local deck with these fields, to keep in this browser"
-        onClick={props.onCreateOfflineCopy}
-      >
-        Create offline copy
-      </KButton>
+      {mode !== 'create' && (
+        <KButton
+          iconLeft="download"
+          presetStyle="SECONDARY"
+          title="Open a new local deck with these fields, to keep in this browser"
+          onClick={props.onCreateOfflineCopy}
+        >
+          Create offline copy
+        </KButton>
+      )}
     </p>
   );
 }

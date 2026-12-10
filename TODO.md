@@ -128,6 +128,9 @@
 - [x] Replace "Go Home" link in header to icon
 - [x] On deck page add form-action "Create offline copy". Button navigates to offline deck create page with fields filled
 - [x] Footer links change
+- [x] `uikit` `--column-gap` for mobile is not set
+- [x] `className` to `KTitle`. `margin-top: 1em;`
+- [x] Double click on game card to copy content
 
 ## Backlog
 
@@ -138,6 +141,5 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
-- [ ] `uikit` `--column-gap` for mobile is not set
-- [ ] `className` to `KTitle`. `margin-top: 1em;`
+- [ ] Fix `KTable` height. Prevents jumping if elements are added or removed.
 - [ ] Theme choose

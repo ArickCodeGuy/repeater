@@ -6,6 +6,7 @@ import {
   type SwipeSide,
 } from '../../utils/getSwipeCardStyle';
 import { parseDeckItemContent } from '../../utils/parseDeckItemContent';
+import { copyCardText } from './copyCardText';
 import { GameEndCard } from './GameEndCard';
 import { SwipeCard } from './SwipeCard';
 import type { useGame } from './useGame';
@@ -44,7 +45,17 @@ export function GameCardStack({
         />
       ) : (
         // `key`: a new card starts unflipped, so its answer is never visible mid-flip
-        <SwipeCard key={index} drag={drag} leaving={leaving}>
+        <SwipeCard
+          key={index}
+          drag={drag}
+          leaving={leaving}
+          // Copies the side on screen
+          onDoubleTap={() =>
+            void copyCardText(
+              parse(item, game.showAnswer ? 'answer' : 'question'),
+            )
+          }
+        >
           <DeckPlayCard
             front={parse(item, 'question')}
             back={parse(item, 'answer')}
