@@ -15,7 +15,8 @@ type OnlinePlaylistListProps = {
 
 /**
  * The user's online playlists, with the same actions as local ones.
- * Card click plays the playlist in its saved order; stats of the game are saved on the server
+ * Card click plays the playlist shuffled randomly (the saved order stays); stats of the game are
+ * saved on the server
  */
 export function OnlinePlaylistList({
   playlists,
@@ -35,7 +36,7 @@ export function OnlinePlaylistList({
           key={playlist.id}
           title={playlist.name}
           description={playlist.description}
-          to={getGameUrl(playlist.id, { online: true })}
+          to={getGameUrl(playlist.id, { online: true, shuffle: 'random' })}
           actions={[
             {
               label: 'View playlist',

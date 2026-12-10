@@ -5,7 +5,7 @@ import { ListCard } from '../ListCard/ListCard';
 import { showDeletePlaylistPopup } from '../Popup/showPopup';
 import type { PlaylistCardProps } from './types';
 
-/** Card click plays the playlist in its saved order */
+/** Card click plays the playlist shuffled randomly (`?shuffle=1`); the saved order stays */
 export function PlaylistCard({ playlist }: PlaylistCardProps) {
   const navigate = useNavigate();
 
@@ -13,7 +13,7 @@ export function PlaylistCard({ playlist }: PlaylistCardProps) {
     <ListCard
       title={playlist.name}
       description={playlist.description}
-      to={getGameUrl(playlist.id)}
+      to={getGameUrl(playlist.id, { shuffle: 'random' })}
       actions={[
         {
           label: 'View playlist',
