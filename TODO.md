@@ -108,9 +108,24 @@
 - [x] Limit offline decks count to `10`
 - [x] Limit playlist count to `64` (front and back)
 - [x] Limit deck item count for deck to `1024` (front and back)
-- [ ] Shuffle and play on playlist page
-- [ ] Publish unpublish on deck page
-- [ ] Save to server on deck page
+- [x] Shuffle and play on playlist page
+- [x] Publish unpublish on deck page
+- [x] Save to server on deck page
+
+## Iteration 7
+
+### Backend
+
+### Frontend
+
+- [ ] Remove id inputs, on tables
+- [ ] "Upload online" should save local deck, upload online, navigate created online deck
+- [ ] Add main page. Add 2 links to `/online` `/offline`
+- [ ] Add about page and explain what site about and flow
+- [ ] Divide current main into `/offline` and `/online`
+- [ ] Add breadcrumbs
+- [ ] Replace "Go Home" link in header to icon
+- [ ] On deck page add form-action "Create offline copy". Button navigates to offline deck create page with fields filled
 
 ## Backlog
 
@@ -121,4 +136,4 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
-- [ ] Autofocus on `KInput`
+- [ ] `uikit` fix `--column-gap` for mobile
