@@ -145,8 +145,8 @@
 - [x] Download as JSON `Playlist`
 - [x] Add actions to playlist section. `Create new` `Create from JSON`
 - [x] About for game page
-- [ ] On `Playlist` create page allow to change `Deck`. Disallow to add items
-- [ ] README.md update
+- [x] On `Playlist` create page allow to change `Deck`. Disallow to add items
+- [x] README.md update
 
 ## Backlog
 

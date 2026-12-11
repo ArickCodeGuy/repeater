@@ -11,6 +11,8 @@ type PlaylistDeckLinkProps = {
   isCreate: boolean;
   /** Online playlist: the select lists the account's decks */
   online: boolean;
+  /** Another deck was picked (only possible for a new playlist) */
+  onDeckChange: (deckId: number) => void;
 };
 
 /** "Deck" select (only enabled for a new playlist) and "Deck: name", opening the deck page */
@@ -19,6 +21,7 @@ export function PlaylistDeckLink({
   deck,
   isCreate,
   online,
+  onDeckChange,
 }: PlaylistDeckLinkProps) {
   const DeckSelect = online ? OnlineDeckSelect : LocalDeckSelect;
   return (
@@ -27,6 +30,7 @@ export function PlaylistDeckLink({
         <DeckSelect
           deck={{ id: deckId, name: deck?.name ?? `Deck #${deckId}` }}
           disabled={!isCreate}
+          onChange={onDeckChange}
         />
       </div>
       <div className="kcol-12">

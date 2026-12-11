@@ -9,6 +9,8 @@ type PlaylistDeckSelectProps = {
   deck?: { id: number; name: string };
   /** Only a new playlist can change its deck */
   disabled?: boolean;
+  /** Another deck was picked. By default its empty create page opens */
+  onChange?: (deckId: number) => void;
 };
 
 type FieldProps = PlaylistDeckSelectProps & {
@@ -24,6 +26,7 @@ function DeckSelectField({
   decks,
   online,
   placeholder,
+  onChange,
 }: FieldProps) {
   const navigate = useNavigate();
   const listed = deck && !decks.some((d) => d.id === deck.id);
@@ -40,9 +43,9 @@ function DeckSelectField({
       value={deck?.id}
       disabled={disabled || options.length === 0}
       onChange={(id) => {
-        if (id !== deck?.id) {
-          navigate(getCreatePlaylistUrl(id, { online }), { replace: true });
-        }
+        if (id === deck?.id) return;
+        if (onChange) onChange(id);
+        else navigate(getCreatePlaylistUrl(id, { online }), { replace: true });
       }}
     />
   );

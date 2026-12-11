@@ -21,7 +21,9 @@ export function NewPlaylistForm({
   const state = useLocation().state as PlaylistCreateRouteState;
   return (
     <PlaylistForm
-      playlist={createPlaylistDraft(deck, state?.draft)}
+      playlist={createPlaylistDraft(deck, state?.draft, {
+        keepCards: state?.keepCards,
+      })}
       isCreate
       onlineDeck={online ? deck : undefined}
     />

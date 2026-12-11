@@ -1,14 +1,14 @@
 import type { DeckFullDto, PlaylistFullDto } from '@repeater/shared';
 import { KTitle } from 'react-uikit';
 import { useState } from 'react';
-import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { PlaylistStats } from '../../components/PlaylistStats/PlaylistStats';
 import { ResetProgressPopup } from '../../components/ResetProgressPopup/ResetProgressPopup';
 import { AddedCardsSection } from './AddedCardsSection';
 import { DeletedCardsSection } from './DeletedCardsSection';
-import { PlaylistDeckLink } from './PlaylistDeckLink';
+import { PlaylistEditFields } from './PlaylistEditFields';
 import { PlaylistFormActions } from './PlaylistFormActions';
 import { PlaylistHeading } from './PlaylistHeading';
+import { useChangeDraftDeck } from './useChangeDraftDeck';
 import { useCreateOnlinePlaylist } from './useCreateOnlinePlaylist';
 import { usePlaylistForm } from './usePlaylistForm';
 import { useShuffleAndPlay } from './useShuffleAndPlay';
@@ -37,6 +37,7 @@ export function PlaylistForm({
   const shuffleAndPlay = useShuffleAndPlay(playlist.id, save, isOnline);
   const { item_stats, play_count, total_time } = form.stats;
   const hasProgress = item_stats.length > 0 || play_count > 0 || total_time > 0;
+  const changeDeck = useChangeDraftDeck(isOnline, playlist, form);
 
   return (
     <>
@@ -45,17 +46,16 @@ export function PlaylistForm({
         isOnline={isOnline}
         name={playlist.name}
       />
-      <NameDescriptionFields
+      <PlaylistEditFields
         name={name}
         description={description}
         onNameChange={setName}
         onDescriptionChange={setDescription}
-      />
-      <PlaylistDeckLink
         deckId={playlist.deck_id}
         deck={deck}
         isCreate={isCreate}
         online={isOnline}
+        onDeckChange={changeDeck}
       />
       {!isCreate && (
         <>
