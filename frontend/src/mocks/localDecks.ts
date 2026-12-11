@@ -1,8 +1,4 @@
-import {
-  DeckItemContentString,
-  type DeckFullDto,
-  type LocalDecks,
-} from '@repeater/shared';
+import { DeckItemContentString, type DeckFullDto } from '@repeater/shared';
 
 /** Serialized `DeckItemContentString`, as stored in `DeckItem['question' | 'answer']` */
 const str = (text: string): string =>
@@ -31,7 +27,7 @@ const createDeck = (
 export const capitalsDeckMock = createDeck(
   -2,
   'Capitals',
-  'Capitals of the world',
+  "Guess capital by it's country",
   101,
   [
     ['France', 'Paris'],
@@ -48,22 +44,3 @@ export const capitalsDeckMock = createDeck(
     ['New Zealand', 'Wellington'],
   ],
 );
-
-export const wordsDeckMock = createDeck(
-  -3,
-  'English words',
-  'English → Russian',
-  201,
-  [
-    ['apple', 'яблоко'],
-    ['house', 'дом'],
-    ['water', 'вода'],
-    ['friend', 'друг'],
-    ['book', 'книга'],
-    ['to remember', 'помнить'],
-    ['Line breaks\nare kept', 'Переносы строк\nсохраняются'],
-  ],
-);
-
-/** Mock of `LocalDecks` (downloaded + local decks) */
-export const localDecksMock: LocalDecks = [capitalsDeckMock, wordsDeckMock];

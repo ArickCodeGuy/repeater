@@ -9,16 +9,6 @@ import { showSuccessAlert } from '../Alert/showAlert';
 import { showLoginPopup } from '../Popup/showPopup';
 import { ThemeSelect } from '../ThemeSelect/ThemeSelect';
 
-export function Burger() {
-  return (
-    <div className="Burger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-  );
-}
-
 /** Home icon on the left; theme, the signed in user's name and "Log out" (or "Login") on the right */
 export function Header() {
   const dispatch = useDispatch();
@@ -33,7 +23,6 @@ export function Header() {
     <header className="Header">
       <div className="container">
         <div className="left">
-          {/* <Burger /> */}
           <Link
             to={ROUTER_ROUTES.HOME}
             className="home-link"

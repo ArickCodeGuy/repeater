@@ -15,7 +15,7 @@ export type Alert = {
 export type AlertsStore = Alert[];
 
 /** Default `Alert['timeout']` */
-export const ALERT_TIMEOUT = 5000;
+const ALERT_TIMEOUT = 5000;
 
 /** Oldest alerts are dropped beyond this, so a burst of errors can't fill the screen */
 const MAX_ALERTS = 5;

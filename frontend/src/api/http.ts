@@ -21,7 +21,7 @@ export function setUnauthorizedHandler(handler: () => void): void {
  * All API requests go through this instance. `VITE_API_URL`: the backend's origin when the site is
  * served elsewhere (GitHub Pages); unset, the same origin (the dev server proxies `/api`)
  */
-export const http = axios.create({ baseURL: getApiBaseUrl() });
+const http = axios.create({ baseURL: getApiBaseUrl() });
 
 // Signs every request while logged in
 http.interceptors.request.use((config) => {

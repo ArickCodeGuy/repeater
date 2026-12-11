@@ -4,7 +4,7 @@ import { replaceRouteParams } from '../router/replaceRouteParams';
 export type ShuffleMode = 'random' | 'byHardness';
 
 /** Value of the game page's `shuffle` query param for each mode. No param: the saved order */
-export const SHUFFLE_PARAM: Record<ShuffleMode, string> = {
+const SHUFFLE_PARAM: Record<ShuffleMode, string> = {
   random: '1',
   byHardness: '2',
 };

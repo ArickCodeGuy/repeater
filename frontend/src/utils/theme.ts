@@ -24,7 +24,7 @@ function resolveTheme(choice: ThemeChoice): 'light' | 'dark' {
 }
 
 /** Shows the page in `choice`: the uikit is dark by default, `body.light` switches it */
-export function applyTheme(choice: ThemeChoice = readThemeChoice()): void {
+function applyTheme(choice: ThemeChoice = readThemeChoice()): void {
   const theme = resolveTheme(choice);
   document.body.classList.toggle('light', theme === 'light');
   // Native controls and scrollbars follow too

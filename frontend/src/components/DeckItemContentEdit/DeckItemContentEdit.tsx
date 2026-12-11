@@ -5,7 +5,7 @@ import { CONTENT_TYPES, getContentTypeOptions } from './contentTypes';
 import './styles.scss';
 
 /** Plain text content */
-export function DeckItemContentStringEdit({
+function DeckItemContentStringEdit({
   value,
   onUpdate,
   label,
@@ -21,7 +21,7 @@ export function DeckItemContentStringEdit({
 }
 
 /** Content types without an editor yet */
-export function DeckItemContentDefaultEdit({
+function DeckItemContentDefaultEdit({
   value,
 }: DeckItemContentEditProps) {
   return <div className="unsupported">Unsupported type {value.type}</div>;

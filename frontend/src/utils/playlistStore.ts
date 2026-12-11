@@ -19,7 +19,7 @@ const fetchStored = async (id: number) =>
   (await gameController.get(id)).playlist;
 
 /** Saves the form to online playlist `id`, keeping the stats stored on the server */
-export async function saveOnlinePlaylist(
+async function saveOnlinePlaylist(
   id: number,
   changes: PlaylistChanges,
 ): Promise<PlaylistFullDto> {
@@ -28,7 +28,7 @@ export async function saveOnlinePlaylist(
 }
 
 /** Deletes the practice stats of online playlist `id`, play count and time included */
-export async function resetOnlinePlaylistStats(
+async function resetOnlinePlaylistStats(
   id: number,
 ): Promise<PlaylistFullDto> {
   const { name, description, items, deleted_items } = await fetchStored(id);

@@ -33,7 +33,5 @@ export const store = configureStore({
 // Keeps the explicit `StoreState` shape in sync with the reducers above
 store.getState() satisfies StoreState;
 
-export type AppDispatch = typeof store.dispatch;
-
 setTokenSource(() => store.getState().auth.token);
 setUnauthorizedHandler(() => store.dispatch(loggedOut()));

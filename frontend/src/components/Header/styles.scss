@@ -39,21 +39,3 @@
     white-space: nowrap;
   }
 }
-
-.Burger {
-  width: 20px;
-  height: 20px;
-  position: relative;
-  > * {
-    position: absolute;
-    width: 100%;
-    background-color: var(--contrast);
-    height: 3px;
-    &:nth-child(2) {
-      top: calc(50% - 1.5px);
-    }
-    &:nth-child(3) {
-      bottom: 0;
-    }
-  }
-}

@@ -12,7 +12,6 @@ const DEMO_SEEDED_KEY = 'repeater:demoSeeded';
 const DEMO_DECK: DeckFullDto = {
   ...capitalsDeckMock,
   id: -2,
-  description: 'Demo deck: edit it, play it, or delete it',
 };
 
 const DEMO_PLAYLIST: PlaylistFullDto = {
