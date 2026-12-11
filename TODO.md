@@ -140,12 +140,12 @@
 - [x] Fix `KTable` height. Prevents jumping if elements are added or removed.
 - [ ] Show progress on game page (`current_idx` / `added_items`)
 - [ ] Download as JSON `Playlist`
-- [ ] On `Playlist` create page allow to change `Deck`
-- [ ] Add actions to playlist section. `Create new` `Create from JSON`
-- [ ] About for game page
-- [ ] Theme choose
 - [ ] On first join create demo deck and playlist
 - [ ] Replace `figmaclone` name to `react-uikit`
+- [ ] Theme choose
+- [ ] On `Playlist` create page allow to change `Deck`. Disallow to add items
+- [ ] Add actions to playlist section. `Create new` `Create from JSON`
+- [ ] About for game page
 - [ ] README.md update
 
 ## Backlog
