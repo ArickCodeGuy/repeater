@@ -152,6 +152,7 @@
 
 ### Backend
 
+- [ ] Tests for endpoints
 - [ ] Add tags to decks
 
 ### Frontend
