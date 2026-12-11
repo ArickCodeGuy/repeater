@@ -3,3 +3,5 @@
 - Try to keep file size small (less then 100 lines). Decompose into smaller files or components if possible.
 - Always use `pnpm` for package manager.
 - 2 spaces instead of tabs
+- Use snake_case for Object variables, primitives, object properties
+- Camel case for Classes and functions
