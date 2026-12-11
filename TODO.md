@@ -157,3 +157,9 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
+- [ ] Tooltip component
+- [ ] Tooltip on deck list section
+- [ ] Tooltip on playlist list section
+- [ ] Tooltip on deck edit page
+- [ ] Tooltip on playlist edit page
+- [ ] Popup on game to explain layout and actions
