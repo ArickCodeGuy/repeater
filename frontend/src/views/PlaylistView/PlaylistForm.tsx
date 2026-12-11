@@ -51,7 +51,12 @@ export function PlaylistForm({
         onNameChange={setName}
         onDescriptionChange={setDescription}
       />
-      <PlaylistDeckLink deckId={playlist.deck_id} deck={deck} />
+      <PlaylistDeckLink
+        deckId={playlist.deck_id}
+        deck={deck}
+        isCreate={isCreate}
+        online={isOnline}
+      />
       {!isCreate && (
         <>
           <KTitle>Stats</KTitle>
@@ -71,13 +76,16 @@ export function PlaylistForm({
         creating={creating}
         saving={form.saving}
         onCreateOnline={() =>
-          void createOnline({
-            name,
-            description,
-            deck_id: playlist.deck_id,
-            items: form.items,
-            deleted_items: form.deletedItems,
-          })
+          void createOnline(
+            {
+              name,
+              description,
+              deck_id: playlist.deck_id,
+              items: form.items,
+              deleted_items: form.deletedItems,
+            },
+            form.stats,
+          )
         }
         canSave={name.trim() !== ''}
         canPlay={name.trim() !== '' && form.items.length > 0}

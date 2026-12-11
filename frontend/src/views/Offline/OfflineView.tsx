@@ -4,10 +4,12 @@ import { DeckList } from '../../components/DeckList/DeckList';
 import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { useDeckTitleActions } from '../Home/useDeckTitleActions';
+import { usePlaylistTitleActions } from '../Home/usePlaylistTitleActions';
 
 /** `/offline`: playlists and decks stored in this browser. No account needed */
 export function OfflineView() {
   const deckActions = useDeckTitleActions(null);
+  const playlistActions = usePlaylistTitleActions(null);
 
   return (
     <DefaultLayout>
@@ -16,8 +18,11 @@ export function OfflineView() {
           <Breadcrumbs items={[{ label: 'Offline' }]} />
           <div className="krow">
             <div className="kcol-12">
-              {/* TODO: add actions: "Create new", "Create from JSON" */}
-              <KTitle children="Local Playlists" />
+              <KTitle
+                children="Local Playlists"
+                actionsPresetStyle="SECONDARY"
+                actions={playlistActions.local}
+              />
               <PlaylistList />
             </div>
             <div className="kcol-12">

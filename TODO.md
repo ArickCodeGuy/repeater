@@ -142,10 +142,10 @@
 - [x] On first join create demo deck and playlist
 - [x] Replace `figmaclone` name to `react-uikit`
 - [x] Theme choose
-- [ ] Download as JSON `Playlist`
+- [x] Download as JSON `Playlist`
+- [x] Add actions to playlist section. `Create new` `Create from JSON`
+- [x] About for game page
 - [ ] On `Playlist` create page allow to change `Deck`. Disallow to add items
-- [ ] Add actions to playlist section. `Create new` `Create from JSON`
-- [ ] About for game page
 - [ ] README.md update
 
 ## Backlog

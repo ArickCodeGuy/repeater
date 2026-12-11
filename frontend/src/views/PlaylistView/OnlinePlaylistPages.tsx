@@ -1,11 +1,16 @@
 import type { DeckFullDto } from '@repeater/shared';
 import { KTitle } from 'react-uikit';
+import { useLocation } from 'react-router-dom';
 import { useServerDeck } from '../../hooks/useServerDeck';
 import { createPlaylistDraft } from '../../utils/createPlaylistDraft';
 import { useGameSource } from '../GameView/useGameSource';
 import { PlaylistForm } from './PlaylistForm';
+import type { PlaylistCreateRouteState } from './types';
 
-/** New playlist of `deck`. `online`: created on the server, with the deck fetched from it */
+/**
+ * New playlist of `deck`. `online`: created on the server, with the deck fetched from it.
+ * Filled from the route state's `draft` if there is one ("Create from JSON")
+ */
 export function NewPlaylistForm({
   deck,
   online = false,
@@ -13,9 +18,10 @@ export function NewPlaylistForm({
   deck: DeckFullDto;
   online?: boolean;
 }) {
+  const state = useLocation().state as PlaylistCreateRouteState;
   return (
     <PlaylistForm
-      playlist={createPlaylistDraft(deck)}
+      playlist={createPlaylistDraft(deck, state?.draft)}
       isCreate
       onlineDeck={online ? deck : undefined}
     />

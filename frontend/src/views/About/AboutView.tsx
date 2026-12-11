@@ -9,6 +9,7 @@ import {
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { ROUTER_ROUTES } from '../../router/constants';
+import { AboutPlaying } from './AboutPlaying';
 import './styles.scss';
 
 /** `/about`: what the site is for and how to use it */
@@ -49,23 +50,16 @@ export function AboutView() {
               with "Download as JSON").
             </li>
             <li>
-              Create a playlist from the deck. It starts with all the deck's
-              cards; open it to remove the ones you don't want to practice.
+              Create a playlist from the deck: "Create playlist" on the deck's
+              card, or "New playlist" above the playlists. It starts with all
+              the deck's cards; open it to remove the ones you don't want to
+              practice. A playlist file (its "Download as JSON") can be brought
+              back with "Create from JSON", results included.
             </li>
-            <li>
-              Play it. Swipe down (or press S / ↓) to see the answer, right (D /
-              →) if you knew it, left (A / ←) if you didn't. Swipe up (W / ↑) to
-              finish early.
-            </li>
-            <li>
-              At the end you see how many cards you got right; the results are
-              saved to the playlist.
-            </li>
-            <li>
-              Play again with "Shuffle and play" for a random order, or "Shuffle
-              by hardness and play" to see the cards you miss most first.
-            </li>
+            <li>Play it (see below). The results are saved to the playlist.</li>
           </ol>
+
+          <AboutPlaying />
 
           <h3>Offline and online</h3>
           <p>

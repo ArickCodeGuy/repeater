@@ -1,4 +1,4 @@
-import type { PlaylistCreateDto } from '@repeater/shared';
+import type { PlaylistCreateDto, PlaylistFullDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { playlistController } from '../../api/playlistController';
@@ -14,14 +14,31 @@ export function useCreateOnlinePlaylist() {
   const navigate = useNavigate();
   const [creating, setCreating] = useState(false);
 
-  /** Creates the playlist (saved to the user's online playlists), then opens `/online` */
-  const createOnline = async (playlist: PlaylistCreateDto) => {
+  /**
+   * Creates the playlist (saved to the user's online playlists), then opens `/online`.
+   * `stats` (a playlist file's) are stored right after: a new playlist starts without any
+   */
+  const createOnline = async (
+    playlist: PlaylistCreateDto,
+    stats?: PlaylistFullDto['stats'],
+  ) => {
     setCreating(true);
     try {
-      await playlistController.create({
+      const created = await playlistController.create({
         ...playlist,
         name: playlist.name.trim(),
       });
+      if (stats && (stats.play_count > 0 || stats.item_stats.length > 0)) {
+        const { id, name, description, items, deleted_items } = created;
+        await playlistController.update({
+          id,
+          name,
+          description,
+          items,
+          deleted_items,
+          stats,
+        });
+      }
       showSuccessAlert({ title: 'Playlist created online' });
       navigate(ROUTER_ROUTES.ONLINE);
     } catch (err) {

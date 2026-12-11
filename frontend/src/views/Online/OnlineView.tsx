@@ -7,13 +7,14 @@ import { OnlinePlaylistList } from '../../components/OnlinePlaylistList/OnlinePl
 import { useUserInfo } from '../../hooks/useUserInfo';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { useDeckTitleActions } from '../Home/useDeckTitleActions';
+import { usePlaylistTitleActions } from '../Home/usePlaylistTitleActions';
 
 /** `/online`: the signed in user's playlists and the decks saved to the account */
 export function OnlineView() {
   const userInfo = useUserInfo();
-  const deckActions = useDeckTitleActions(
-    userInfo.status === 'loaded' ? userInfo.info : null,
-  );
+  const info = userInfo.status === 'loaded' ? userInfo.info : null;
+  const deckActions = useDeckTitleActions(info);
+  const playlistActions = usePlaylistTitleActions(info);
 
   /** Section content: the list once loaded, otherwise the request's state */
   const content = (list: (info: UserInfoDto) => ReactNode) => {
@@ -40,8 +41,11 @@ export function OnlineView() {
           <Breadcrumbs items={[{ label: 'Online' }]} />
           <div className="krow">
             <div className="kcol-12">
-              {/* TODO: add actions: "Create new", "Create from JSON" */}
-              <KTitle children="Online Playlists" />
+              <KTitle
+                children="Online Playlists"
+                actionsPresetStyle="SECONDARY"
+                actions={playlistActions.online}
+              />
               {content((info) => (
                 <OnlinePlaylistList
                   playlists={info.playlists}
