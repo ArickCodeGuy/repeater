@@ -164,3 +164,6 @@
 - [ ] Tooltip on deck edit page
 - [ ] Tooltip on playlist edit page
 - [ ] Popup on game to explain layout and actions
+- [ ] `KTextarea` component
+- [ ] Use textarea instead of input for line breaks
+- [ ] Change theme select in header to button
