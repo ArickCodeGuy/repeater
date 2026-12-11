@@ -136,13 +136,13 @@
 
 ### Frontend
 
-- [ ] Make slmall buttons bigger. Make normal buttons smaller on mobile
+- [x] Make small buttons bigger. Make normal buttons smaller on mobile
+- [x] Fix `KTable` height. Prevents jumping if elements are added or removed.
 - [ ] Show progress on game page (`current_idx` / `added_items`)
 - [ ] Download as JSON `Playlist`
 - [ ] On `Playlist` create page allow to change `Deck`
 - [ ] Add actions to playlist section. `Create new` `Create from JSON`
 - [ ] About for game page
-- [ ] Fix `KTable` height. Prevents jumping if elements are added or removed.
 - [ ] Theme choose
 - [ ] On first join create demo deck and playlist
 - [ ] Replace `figmaclone` name to `react-uikit`
