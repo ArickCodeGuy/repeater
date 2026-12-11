@@ -1,4 +1,4 @@
-import { KInput } from 'figmaclone-uikit';
+import { KInput } from 'react-uikit';
 import type { CSSProperties } from 'react';
 import type { NameDescriptionFieldsProps } from './types';
 

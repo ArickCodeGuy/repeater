@@ -1,4 +1,4 @@
-import type { KTableBodyItem } from 'figmaclone-uikit';
+import type { KTableBodyItem } from 'react-uikit';
 import { useState } from 'react';
 
 /**

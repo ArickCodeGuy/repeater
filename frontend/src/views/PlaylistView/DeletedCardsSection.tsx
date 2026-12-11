@@ -1,4 +1,4 @@
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
 import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
 import type { usePlaylistForm } from './usePlaylistForm';
@@ -14,6 +14,7 @@ export function DeletedCardsSection({ form }: DeletedCardsSectionProps) {
   return (
     <>
       <KTitle
+        actionsPresetStyle="SECONDARY"
         actions={[
           {
             iconLeft: 'trash',

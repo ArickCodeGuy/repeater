@@ -1,5 +1,5 @@
 import './styles.scss';
-import { KButton } from 'figmaclone-uikit';
+import { KButton } from 'react-uikit';
 import { useDispatch } from 'react-redux';
 import { Link } from 'react-router-dom';
 import { useCurrentUserName } from '../../hooks/useCurrentUserName';
@@ -7,6 +7,7 @@ import { ROUTER_ROUTES } from '../../router/constants';
 import { loggedOut } from '../../store/auth';
 import { showSuccessAlert } from '../Alert/showAlert';
 import { showLoginPopup } from '../Popup/showPopup';
+import { ThemeSelect } from '../ThemeSelect/ThemeSelect';
 
 export function Burger() {
   return (
@@ -18,7 +19,7 @@ export function Burger() {
   );
 }
 
-/** Home icon on the left; the signed in user's name and "Log out", or "Login", on the right */
+/** Home icon on the left; theme, the signed in user's name and "Log out" (or "Login") on the right */
 export function Header() {
   const dispatch = useDispatch();
   const userName = useCurrentUserName();
@@ -45,6 +46,7 @@ export function Header() {
         </div>
 
         <div className="right">
+          <ThemeSelect />
           {userName !== null ? (
             <>
               <div className="name" title={userName}>

@@ -1,4 +1,4 @@
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { Link } from 'react-router-dom';
 import {
   MAX_DECK_ITEMS,
@@ -49,7 +49,8 @@ export function AboutView() {
               with "Download as JSON").
             </li>
             <li>
-              Create a playlist from the deck and pick which cards to practice.
+              Create a playlist from the deck. It starts with all the deck's
+              cards; open it to remove the ones you don't want to practice.
             </li>
             <li>
               Play it. Swipe down (or press S / ↓) to see the answer, right (D /

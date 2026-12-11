@@ -1,4 +1,4 @@
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { sectionCrumb } from '../../utils/sectionCrumb';
 

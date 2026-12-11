@@ -1,4 +1,4 @@
-import { KAlert } from 'figmaclone-uikit';
+import { KAlert } from 'react-uikit';
 import { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { alertClosed, selectAlerts, type Alert } from '../../store/alerts';

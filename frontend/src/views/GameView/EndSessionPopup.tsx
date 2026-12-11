@@ -1,4 +1,4 @@
-import { KButton, KModal, KTitle } from 'figmaclone-uikit';
+import { KButton, KModal, KTitle } from 'react-uikit';
 
 type EndSessionPopupProps = {
   isShown: boolean;

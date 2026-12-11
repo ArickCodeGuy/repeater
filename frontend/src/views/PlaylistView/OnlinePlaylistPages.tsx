@@ -1,5 +1,5 @@
 import type { DeckFullDto } from '@repeater/shared';
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { useServerDeck } from '../../hooks/useServerDeck';
 import { createPlaylistDraft } from '../../utils/createPlaylistDraft';
 import { useGameSource } from '../GameView/useGameSource';

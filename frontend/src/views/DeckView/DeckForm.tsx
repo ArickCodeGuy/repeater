@@ -1,5 +1,5 @@
 import type { DeckFullDto } from '@repeater/shared';
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { useCurrentUserId } from '../../hooks/useCurrentUserId';

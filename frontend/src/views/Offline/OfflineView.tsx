@@ -1,4 +1,4 @@
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { DeckList } from '../../components/DeckList/DeckList';
 import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
@@ -16,11 +16,16 @@ export function OfflineView() {
           <Breadcrumbs items={[{ label: 'Offline' }]} />
           <div className="krow">
             <div className="kcol-12">
+              {/* TODO: add actions: "Create new", "Create from JSON" */}
               <KTitle children="Local Playlists" />
               <PlaylistList />
             </div>
             <div className="kcol-12">
-              <KTitle children="Local Decks" actions={deckActions.local} />
+              <KTitle
+                children="Local Decks"
+                actionsPresetStyle="SECONDARY"
+                actions={deckActions.local}
+              />
               <DeckList />
             </div>
           </div>

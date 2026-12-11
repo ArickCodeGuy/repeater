@@ -1,8 +1,13 @@
-import 'figmaclone-uikit/styles';
+import 'react-uikit/styles';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import { BrowserRouter } from 'react-router-dom';
+import { seedDemoData } from './storage/seedDemoData';
+import { initTheme } from './utils/theme';
+
+initTheme();
+seedDemoData();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

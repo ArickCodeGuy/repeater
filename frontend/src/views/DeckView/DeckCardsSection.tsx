@@ -1,5 +1,5 @@
 import { MAX_DECK_ITEMS, type DeckItemDto } from '@repeater/shared';
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { showErrorAlert } from '../../components/Alert/showAlert';
 import { CreateCardPopup } from '../../components/CreateCardPopup/CreateCardPopup';
@@ -42,6 +42,7 @@ export function DeckCardsSection({
   return (
     <>
       <KTitle
+        actionsPresetStyle="SECONDARY"
         actions={
           readOnly
             ? []

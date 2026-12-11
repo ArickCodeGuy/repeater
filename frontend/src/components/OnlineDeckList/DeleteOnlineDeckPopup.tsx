@@ -1,5 +1,5 @@
 import type { DeckDto } from '@repeater/shared';
-import { KButton, KModal, KTitle } from 'figmaclone-uikit';
+import { KButton, KModal, KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { deckController } from '../../api/deckController';
 import { findLocalDeck } from '../../storage/localDecksStorage';

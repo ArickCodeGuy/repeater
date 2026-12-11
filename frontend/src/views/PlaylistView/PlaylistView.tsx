@@ -1,4 +1,4 @@
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { findLocalDeck } from '../../storage/localDecksStorage';

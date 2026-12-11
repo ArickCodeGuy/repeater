@@ -1,4 +1,4 @@
-import { KTable, type KTableBody, type KTableHead } from 'figmaclone-uikit';
+import { KTable, type KTableBody, type KTableHead } from 'react-uikit';
 import { deckItemContentToText } from '../../utils/deckItemContentToText';
 import { parseDeckItemContent } from '../../utils/parseDeckItemContent';
 import type { DeckItemsTableColumn, DeckItemsTableProps } from './types';

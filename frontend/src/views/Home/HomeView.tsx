@@ -1,4 +1,4 @@
-import { KIcon } from 'figmaclone-uikit';
+import { KIcon } from 'react-uikit';
 import type { ComponentProps } from 'react';
 import { Link } from 'react-router-dom';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';

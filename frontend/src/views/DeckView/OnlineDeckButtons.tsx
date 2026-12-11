@@ -1,4 +1,4 @@
-import { KButton } from 'figmaclone-uikit';
+import { KButton } from 'react-uikit';
 
 type OnlineDeckButtonsProps = {
   /** The user's own deck: "Publish" or "Unpublish" too */

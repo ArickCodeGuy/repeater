@@ -1,0 +1,14 @@
+.ThemeSelect {
+  flex-shrink: 0;
+  width: 130px;
+
+  // The uikit select is at least 200px wide: too much for the header
+  .KSelect {
+    min-width: 0;
+  }
+
+  .KSelect-dropdown {
+    right: 0;
+    left: auto;
+  }
+}

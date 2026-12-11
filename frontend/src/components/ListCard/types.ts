@@ -1,4 +1,4 @@
-import type { KButtonProps } from 'figmaclone-uikit';
+import type { KButtonProps } from 'react-uikit';
 
 export type ListCardAction = {
   /** Shown as tooltip and read by screen readers */

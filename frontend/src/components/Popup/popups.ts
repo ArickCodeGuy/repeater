@@ -3,7 +3,7 @@ import type { PopupContentProps, PopupName } from '../../store/popup';
 import { DeleteDeckPopup } from './DeleteDeckPopup';
 import { DeletePlaylistPopup } from './DeletePlaylistPopup';
 import { LoginPopup } from './LoginPopup';
-import { KModalProps } from 'figmaclone-uikit';
+import { KModalProps } from 'react-uikit';
 
 /** Content component of every popup. Opened by the functions in `showPopup.ts` */
 export const POPUPS: { [N in PopupName]: ComponentType<PopupContentProps[N]> } =

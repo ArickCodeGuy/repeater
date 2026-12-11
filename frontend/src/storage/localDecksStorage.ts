@@ -3,7 +3,6 @@ import {
   type DeckFullDto,
   type LocalDecks,
 } from '@repeater/shared';
-import { localDecksMock } from '../mocks/localDecks';
 import { getNextLocalDeckId } from '../utils/getNextLocalDeckId';
 import { readStorage } from '../utils/readStorage';
 import { putFirst } from '../utils/putFirst';
@@ -15,10 +14,9 @@ const LOCAL_DECKS_KEY = 'repeater:localDecks';
 /** Fired on `window` after local decks are written. See `useStoredDecks` */
 export const LOCAL_DECKS_CHANGED_EVENT = 'repeater:local-decks-changed';
 
-/** Downloaded + local decks. In dev, mocks are shown until something is saved */
+/** Decks stored in this browser. A demo deck is stored on the first visit (`seedDemoData`) */
 export function readLocalDecks(): LocalDecks {
-  const fallback = import.meta.env.DEV ? localDecksMock : [];
-  return readStorage<LocalDecks>(LOCAL_DECKS_KEY, fallback, Array.isArray);
+  return readStorage<LocalDecks>(LOCAL_DECKS_KEY, [], Array.isArray);
 }
 
 /** Whether one more local deck fits (`MAX_LOCAL_DECKS`) */

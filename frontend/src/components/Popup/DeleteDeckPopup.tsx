@@ -1,4 +1,4 @@
-import { KButton, KTitle } from 'figmaclone-uikit';
+import { KButton, KTitle } from 'react-uikit';
 import type { PopupContentProps } from '../../store/popup';
 import { removeLocalDeck } from '../../storage/localDecksStorage';
 import { readPlaylists } from '../../storage/playlistsStorage';

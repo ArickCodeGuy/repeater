@@ -1,5 +1,5 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
-import type { KAlertType } from 'figmaclone-uikit';
+import type { KAlertType } from 'react-uikit';
 
 export type AlertType = KAlertType;
 

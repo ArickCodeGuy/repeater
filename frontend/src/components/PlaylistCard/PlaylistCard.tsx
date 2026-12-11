@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
+import { downloadPlaylistJson } from '../../utils/downloadPlaylistJson';
 import { getGameUrl } from '../../utils/getGameUrl';
 import { ListCard } from '../ListCard/ListCard';
 import { showDeletePlaylistPopup } from '../Popup/showPopup';
@@ -27,6 +28,11 @@ export function PlaylistCard({ playlist }: PlaylistCardProps) {
           icon: 'shuffle',
           onClick: () =>
             navigate(getGameUrl(playlist.id, { shuffle: 'byHardness' })),
+        },
+        {
+          label: 'Download as JSON',
+          icon: 'file-arrow-down',
+          onClick: () => void downloadPlaylistJson(playlist.id, false),
         },
         {
           label: 'Delete playlist',

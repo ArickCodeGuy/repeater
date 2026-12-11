@@ -1,6 +1,7 @@
 import type { PlaylistDto } from '@repeater/shared';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { downloadPlaylistJson } from '../../utils/downloadPlaylistJson';
 import { getGameUrl } from '../../utils/getGameUrl';
 import { getPlaylistUrl } from '../../utils/getPlaylistUrl';
 import { ListCard } from '../ListCard/ListCard';
@@ -55,6 +56,11 @@ export function OnlinePlaylistList({
                     shuffle: 'byHardness',
                   }),
                 ),
+            },
+            {
+              label: 'Download as JSON',
+              icon: 'file-arrow-down',
+              onClick: () => void downloadPlaylistJson(playlist.id, true),
             },
             {
               label: 'Delete playlist',

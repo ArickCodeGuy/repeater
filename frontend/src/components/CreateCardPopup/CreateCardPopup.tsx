@@ -1,5 +1,5 @@
 import { DeckItemContentString, type DeckItemContent } from '@repeater/shared';
-import { KButton, KModal, KTitle } from 'figmaclone-uikit';
+import { KButton, KModal, KTitle } from 'react-uikit';
 import { useState, type FormEvent } from 'react';
 import { isDeckItemContentEmpty } from '../../utils/isDeckItemContentEmpty';
 import { parseDeckItemContent } from '../../utils/parseDeckItemContent';

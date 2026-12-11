@@ -138,11 +138,11 @@
 
 - [x] Make small buttons bigger. Make normal buttons smaller on mobile
 - [x] Fix `KTable` height. Prevents jumping if elements are added or removed.
-- [ ] Show progress on game page (`current_idx` / `added_items`)
+- [x] Show progress on game page (`current_idx` / `added_items`)
+- [x] On first join create demo deck and playlist
+- [x] Replace `figmaclone` name to `react-uikit`
+- [x] Theme choose
 - [ ] Download as JSON `Playlist`
-- [ ] On first join create demo deck and playlist
-- [ ] Replace `figmaclone` name to `react-uikit`
-- [ ] Theme choose
 - [ ] On `Playlist` create page allow to change `Deck`. Disallow to add items
 - [ ] Add actions to playlist section. `Create new` `Create from JSON`
 - [ ] About for game page

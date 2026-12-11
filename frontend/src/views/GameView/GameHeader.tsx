@@ -1,9 +1,12 @@
-import { KButton } from 'figmaclone-uikit';
+import { KButton } from 'react-uikit';
 import { formatDuration } from '../../utils/formatDuration';
 
 type GameHeaderProps = {
   /** Session time, ms */
   elapsed: number;
+  /** 1-based number of the card on screen; `total` on the end card */
+  current: number;
+  total: number;
   onEndSession: () => void;
   onPrevious: () => void;
   onNext: () => void;
@@ -12,7 +15,7 @@ type GameHeaderProps = {
   canNext: boolean;
 };
 
-/** Session actions on the left, session time on the right */
+/** Session actions on the left; card counter and session time on the right */
 export function GameHeader(props: GameHeaderProps) {
   return (
     <header className="GameHeader">
@@ -39,9 +42,14 @@ export function GameHeader(props: GameHeaderProps) {
           onClick={props.onNext}
         />
       </div>
-      <time className="session-time" aria-label="Session time">
-        {formatDuration(props.elapsed)}
-      </time>
+      <div className="status">
+        <span className="card-counter" aria-label="Card number">
+          {props.current} / {props.total}
+        </span>
+        <time className="session-time" aria-label="Session time">
+          {formatDuration(props.elapsed)}
+        </time>
+      </div>
     </header>
   );
 }

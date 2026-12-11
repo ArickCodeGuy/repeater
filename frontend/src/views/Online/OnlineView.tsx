@@ -1,5 +1,5 @@
 import type { UserInfoDto } from '@repeater/shared';
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import type { ReactNode } from 'react';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { OnlineDeckList } from '../../components/OnlineDeckList/OnlineDeckList';
@@ -40,6 +40,7 @@ export function OnlineView() {
           <Breadcrumbs items={[{ label: 'Online' }]} />
           <div className="krow">
             <div className="kcol-12">
+              {/* TODO: add actions: "Create new", "Create from JSON" */}
               <KTitle children="Online Playlists" />
               {content((info) => (
                 <OnlinePlaylistList
@@ -49,7 +50,11 @@ export function OnlineView() {
               ))}
             </div>
             <div className="kcol-12">
-              <KTitle children="Online Decks" actions={deckActions.online} />
+              <KTitle
+                children="Online Decks"
+                actionsPresetStyle="SECONDARY"
+                actions={deckActions.online}
+              />
               {content((info) => (
                 <OnlineDeckList
                   decks={info.decks}

@@ -1,4 +1,4 @@
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
 import { getAddableItemIds } from '../../utils/getAddableItemIds';
@@ -29,6 +29,7 @@ export function AddedCardsSection({ form }: AddedCardsSectionProps) {
   return (
     <>
       <KTitle
+        actionsPresetStyle="SECONDARY"
         actions={[
           { iconLeft: 'trash', title: 'Remove All', onClick: form.removeAll },
           {

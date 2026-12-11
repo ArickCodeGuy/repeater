@@ -1,5 +1,5 @@
 import type { DeckFullDto } from '@repeater/shared';
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { useLocation, useParams } from 'react-router-dom';
 import { useServerDeck } from '../../hooks/useServerDeck';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';

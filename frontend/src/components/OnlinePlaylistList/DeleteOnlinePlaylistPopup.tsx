@@ -1,5 +1,5 @@
 import type { PlaylistDto } from '@repeater/shared';
-import { KButton, KModal, KTitle } from 'figmaclone-uikit';
+import { KButton, KModal, KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { playlistController } from '../../api/playlistController';
 import {

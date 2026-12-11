@@ -1,4 +1,4 @@
-import type { KSelectOption } from 'figmaclone-uikit';
+import type { KSelectOption } from 'react-uikit';
 import { DeckItemContentString, type DeckItemContent } from '@repeater/shared';
 
 type ContentTypeEntry = {

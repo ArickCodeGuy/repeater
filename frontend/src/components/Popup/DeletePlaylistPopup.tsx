@@ -1,4 +1,4 @@
-import { KButton, KTitle } from 'figmaclone-uikit';
+import { KButton, KTitle } from 'react-uikit';
 import type { PopupContentProps } from '../../store/popup';
 import { removePlaylist } from '../../storage/playlistsStorage';
 import { showSuccessAlert } from '../Alert/showAlert';

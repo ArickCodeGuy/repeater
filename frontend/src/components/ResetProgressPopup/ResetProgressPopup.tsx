@@ -1,4 +1,4 @@
-import { KButton, KModal, KTitle } from 'figmaclone-uikit';
+import { KButton, KModal, KTitle } from 'react-uikit';
 import './styles.scss';
 import type { ResetProgressPopupProps } from './types';
 

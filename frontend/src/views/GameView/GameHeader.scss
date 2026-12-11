@@ -15,6 +15,13 @@
     gap: 6px;
   }
 
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .card-counter,
   .session-time {
     font-variant-numeric: tabular-nums; /* digits don't jump every second */
     font-size: 1.1rem;

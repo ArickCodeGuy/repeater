@@ -1,4 +1,4 @@
-import { KInput, KSelect, KTitle } from 'figmaclone-uikit';
+import { KInput, KSelect, KTitle } from 'react-uikit';
 import type { DeckItemContentEditProps } from './types';
 import { DeckItemContentString } from '@repeater/shared';
 import { CONTENT_TYPES, getContentTypeOptions } from './contentTypes';

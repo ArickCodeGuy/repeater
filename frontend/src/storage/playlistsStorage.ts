@@ -1,5 +1,4 @@
 import { MAX_USER_PLAYLISTS, type PlaylistFullDto } from '@repeater/shared';
-import { playlistsMock } from '../mocks/playlists';
 import { getNextPlaylistId } from '../utils/getNextPlaylistId';
 import { readStorage } from '../utils/readStorage';
 import { withStatsDefaults } from '../utils/withStatsDefaults';
@@ -12,12 +11,11 @@ const PLAYLISTS_KEY = 'repeater:playlists';
 /** Fired on `window` after playlists are written. See `useStoredPlaylists` */
 export const PLAYLISTS_CHANGED_EVENT = 'repeater:playlists-changed';
 
-/** Saved playlists. In dev, mocks are shown until something is saved */
+/** Playlists stored in this browser. A demo one is stored on the first visit (`seedDemoData`) */
 export function readPlaylists(): PlaylistFullDto[] {
-  const fallback = import.meta.env.DEV ? playlistsMock : [];
   const playlists = readStorage<PlaylistFullDto[]>(
     PLAYLISTS_KEY,
-    fallback,
+    [],
     Array.isArray,
   );
   return playlists.map(withStatsDefaults);

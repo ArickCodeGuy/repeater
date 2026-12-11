@@ -4,7 +4,7 @@ import {
   KSelect,
   type KSelectOption,
   KTitle,
-} from 'figmaclone-uikit';
+} from 'react-uikit';
 import { CSSProperties, useState, type FormEvent } from 'react';
 import { useDispatch } from 'react-redux';
 import { authController, createAuthData } from '../../api/authController';

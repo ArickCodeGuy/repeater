@@ -1,5 +1,5 @@
 import type { DeckFullDto, PlaylistFullDto } from '@repeater/shared';
-import { KTitle } from 'figmaclone-uikit';
+import { KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { PlaylistStats } from '../../components/PlaylistStats/PlaylistStats';
@@ -58,8 +58,13 @@ export function PlaylistForm({
           <PlaylistStats stats={form.stats} items={form.items} />
         </>
       )}
-      <AddedCardsSection form={form} />
-      <DeletedCardsSection form={form} />
+      {/* A new playlist takes all cards of the deck: pick them once it exists */}
+      {!isCreate && (
+        <>
+          <AddedCardsSection form={form} />
+          <DeletedCardsSection form={form} />
+        </>
+      )}
       <PlaylistFormActions
         isCreate={isCreate}
         isOnline={isOnline}

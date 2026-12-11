@@ -75,6 +75,8 @@ export function useGame(source: GameSource, shuffleMode: ShuffleMode | null) {
     statsStatus: stats.status,
     elapsed,
     index,
+    /** Playable cards of the playlist */
+    total: ids.length,
     item,
     itemAt,
     isEnd,

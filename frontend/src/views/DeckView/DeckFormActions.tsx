@@ -1,4 +1,4 @@
-import { KButton } from 'figmaclone-uikit';
+import { KButton } from 'react-uikit';
 import { useSelector } from 'react-redux';
 import { selectIsLoggedIn } from '../../store/auth';
 import { OnlineDeckButtons } from './OnlineDeckButtons';

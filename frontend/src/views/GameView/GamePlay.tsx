@@ -48,6 +48,8 @@ export function GamePlay({ source, shuffleMode }: GamePlayProps) {
     <div className="GameView">
       <GameHeader
         elapsed={elapsed}
+        current={Math.min(game.index + 1, game.total)}
+        total={game.total}
         onEndSession={() => setEndShown(true)}
         onPrevious={game.previous}
         onNext={game.next}

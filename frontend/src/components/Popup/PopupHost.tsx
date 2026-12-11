@@ -1,4 +1,4 @@
-import { KModal } from 'figmaclone-uikit';
+import { KModal } from 'react-uikit';
 import { useDispatch, useSelector } from 'react-redux';
 import type { StoreState } from '../../store/store';
 import { popupClosed } from '../../store/popup';

@@ -1,5 +1,5 @@
 import { MAX_USER_DECKS, type UserInfoDto } from '@repeater/shared';
-import type { KTitleProps } from 'figmaclone-uikit';
+import type { KTitleProps } from 'react-uikit';
 import { useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import { showErrorAlert } from '../../components/Alert/showAlert';

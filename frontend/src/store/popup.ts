@@ -1,5 +1,5 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
-import type { KModalProps } from 'figmaclone-uikit';
+import type { KModalProps } from 'react-uikit';
 
 /** Popups that can be shown. Each name maps to a component in `components/Popup/popups.ts` */
 export type PopupName = 'login' | 'deletePlaylist' | 'deleteDeck';

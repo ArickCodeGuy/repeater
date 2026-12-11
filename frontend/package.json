@@ -16,7 +16,7 @@
     "@repeater/shared": "workspace:*",
     "@reduxjs/toolkit": "^2.11.2",
     "axios": "^1.22.0",
-    "figmaclone-uikit": "file:react-uikit-1.0.2.tgz",
+    "react-uikit": "file:react-uikit-1.0.2.tgz",
     "openapi-typescript": "^7.13.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",

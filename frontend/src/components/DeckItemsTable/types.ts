@@ -1,5 +1,5 @@
 import type { DeckItemDto } from '@repeater/shared';
-import type { KTableProps } from 'figmaclone-uikit';
+import type { KTableProps } from 'react-uikit';
 
 export type DeckItemsTableColumn =
   'question' | 'answer' | 'success' | 'status';

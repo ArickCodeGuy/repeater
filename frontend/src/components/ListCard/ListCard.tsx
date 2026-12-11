@@ -1,4 +1,4 @@
-import { KButton } from 'figmaclone-uikit';
+import { KButton } from 'react-uikit';
 import { Link } from 'react-router-dom';
 import { truncate } from '../../utils/truncate';
 import './styles.scss';

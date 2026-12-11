@@ -1,4 +1,4 @@
-import { KModal, KTitle } from 'figmaclone-uikit';
+import { KModal, KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { DeckItemsTable } from '../DeckItemsTable/DeckItemsTable';
 import './styles.scss';
