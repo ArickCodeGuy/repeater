@@ -167,3 +167,5 @@
 - [ ] `KTextarea` component
 - [ ] Use textarea instead of input for line breaks
 - [ ] Change theme select in header to button
+- [ ] Delete item in deck from playlist page (if local or personal)
+- [ ] Update item in deck from playlist page (if local or personal)
