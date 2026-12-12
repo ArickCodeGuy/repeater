@@ -1,3 +1,4 @@
+import type { MouseEvent } from 'react';
 import { KButton } from 'react-uikit';
 import { formatDuration } from '../../utils/formatDuration';
 
@@ -8,12 +9,23 @@ type GameHeaderProps = {
   current: number;
   total: number;
   onEndSession: () => void;
+  onHelp: () => void;
   onPrevious: () => void;
   onNext: () => void;
   canEndSession: boolean;
   canPrevious: boolean;
   canNext: boolean;
 };
+
+/**
+ * After a mouse click the button would keep focus, and Space (flip the card)
+ * would press it again instead
+ */
+const blurAfter =
+  (action: () => void) => (e: MouseEvent<HTMLButtonElement>) => {
+    e.currentTarget.blur();
+    action();
+  };
 
 /** Session actions on the left; card counter and session time on the right */
 export function GameHeader(props: GameHeaderProps) {
@@ -25,21 +37,27 @@ export function GameHeader(props: GameHeaderProps) {
           iconLeft="xmark"
           title="End session without saving"
           disabled={!props.canEndSession}
-          onClick={props.onEndSession}
+          onClick={blurAfter(props.onEndSession)}
         />
         <KButton
           presetStyle="SECONDARY-TRANSPARENT"
           iconLeft="chevron-left"
           title="Previous card (no answer recorded)"
           disabled={!props.canPrevious}
-          onClick={props.onPrevious}
+          onClick={blurAfter(props.onPrevious)}
         />
         <KButton
           presetStyle="SECONDARY-TRANSPARENT"
           iconLeft="chevron-right"
           title="Next card (no answer recorded)"
           disabled={!props.canNext}
-          onClick={props.onNext}
+          onClick={blurAfter(props.onNext)}
+        />
+        <KButton
+          presetStyle="SECONDARY-TRANSPARENT"
+          iconLeft="circle-info"
+          title="How to play"
+          onClick={blurAfter(props.onHelp)}
         />
       </div>
       <div className="status">

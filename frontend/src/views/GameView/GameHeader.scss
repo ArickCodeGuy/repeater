@@ -50,3 +50,27 @@
     gap: 10px;
   }
 }
+
+.KModal.GameHelpPopup {
+  width: min(560px, 95vw);
+  height: auto;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.GameHelpPopup {
+  line-height: 1.5;
+
+  .PlayingTips {
+    padding-left: 22px;
+  }
+
+  li + li {
+    margin-top: 6px;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+}

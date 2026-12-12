@@ -2,12 +2,17 @@ import type { UserInfoDto } from '@repeater/shared';
 import { KTitle } from 'react-uikit';
 import type { ReactNode } from 'react';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
+import { InfoTooltip } from '../../components/InfoTooltip/InfoTooltip';
 import { OnlineDeckList } from '../../components/OnlineDeckList/OnlineDeckList';
 import { OnlinePlaylistList } from '../../components/OnlinePlaylistList/OnlinePlaylistList';
 import { useUserInfo } from '../../hooks/useUserInfo';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { useDeckTitleActions } from '../Home/useDeckTitleActions';
 import { usePlaylistTitleActions } from '../Home/usePlaylistTitleActions';
+import {
+  OnlineDecksTooltip,
+  OnlinePlaylistsTooltip,
+} from '../Home/SectionTooltips';
 
 /** `/online`: the signed in user's playlists and the decks saved to the account */
 export function OnlineView() {
@@ -42,10 +47,14 @@ export function OnlineView() {
           <div className="krow">
             <div className="kcol-12">
               <KTitle
-                children="Online Playlists"
                 actionsPresetStyle="SECONDARY"
                 actions={playlistActions.online}
-              />
+              >
+                Online Playlists
+                <InfoTooltip>
+                  <OnlinePlaylistsTooltip />
+                </InfoTooltip>
+              </KTitle>
               {content((info) => (
                 <OnlinePlaylistList
                   playlists={info.playlists}
@@ -55,10 +64,14 @@ export function OnlineView() {
             </div>
             <div className="kcol-12">
               <KTitle
-                children="Online Decks"
                 actionsPresetStyle="SECONDARY"
                 actions={deckActions.online}
-              />
+              >
+                Online Decks
+                <InfoTooltip>
+                  <OnlineDecksTooltip />
+                </InfoTooltip>
+              </KTitle>
               {content((info) => (
                 <OnlineDeckList
                   decks={info.decks}

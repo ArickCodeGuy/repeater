@@ -1,20 +1,15 @@
-import { KIcon, KTitle, KTooltip } from 'react-uikit';
+import { KTitle } from 'react-uikit';
 import { Breadcrumbs } from '../../components/Breadcrumbs/Breadcrumbs';
 import { DeckList } from '../../components/DeckList/DeckList';
+import { InfoTooltip } from '../../components/InfoTooltip/InfoTooltip';
 import { PlaylistList } from '../../components/PlaylistList/PlaylistList';
 import { DefaultLayout } from '../../layouts/DefaultLayout/DefaultLayout';
 import { useDeckTitleActions } from '../Home/useDeckTitleActions';
 import { usePlaylistTitleActions } from '../Home/usePlaylistTitleActions';
-
-function PlaylistViewTooltipContent() {
-  return (
-    <>
-      <div>
-        <KIcon name="eye" /> View playlist
-      </div>
-    </>
-  );
-}
+import {
+  LocalDecksTooltip,
+  LocalPlaylistsTooltip,
+} from '../Home/SectionTooltips';
 
 /** `/offline`: playlists and decks stored in this browser. No account needed */
 export function OfflineView() {
@@ -32,24 +27,23 @@ export function OfflineView() {
                 actionsPresetStyle="SECONDARY"
                 actions={playlistActions.local}
               >
-                Local Playlists{' '}
-                {/* TODO: Describe in content what actions and clicking on card does */}
-                {/* Put content in separate component */}
-                <KTooltip
-                  content={<PlaylistViewTooltipContent />}
-                  className="tooltip-text-style"
-                >
-                  <KIcon name="circle-info" />{' '}
-                </KTooltip>
+                Local Playlists
+                <InfoTooltip>
+                  <LocalPlaylistsTooltip />
+                </InfoTooltip>
               </KTitle>
               <PlaylistList />
             </div>
             <div className="kcol-12">
               <KTitle
-                children="Local Decks"
                 actionsPresetStyle="SECONDARY"
                 actions={deckActions.local}
-              />
+              >
+                Local Decks
+                <InfoTooltip>
+                  <LocalDecksTooltip />
+                </InfoTooltip>
+              </KTitle>
               <DeckList />
             </div>
           </div>

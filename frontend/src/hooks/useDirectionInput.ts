@@ -7,8 +7,11 @@ const isTyping = (target: EventTarget | null): boolean =>
   target instanceof HTMLElement &&
   (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName));
 
+const isPressable = (target: EventTarget | null): boolean =>
+  target instanceof HTMLElement && target.closest('button, a, [role="button"]') !== null;
+
 /**
- * Calls `onDirection` on wasd / arrow keys (anywhere on the page)
+ * Calls `onDirection` on wasd / arrow keys / Space (anywhere on the page)
  * and on swipes in 4 directions (touch, pen or mouse drag) inside `ref`.
  * Give the swipe area `touch-action: none`, otherwise the browser scrolls instead.
  *
@@ -31,6 +34,8 @@ export function useDirectionInput(
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || isTyping(e.target)) return;
+      // Space on a focused button or link presses it, as usual
+      if (e.code === 'Space' && isPressable(e.target)) return;
       const direction = keyToDirection(e.code);
       if (!direction) return;
       e.preventDefault(); // arrows would scroll the page

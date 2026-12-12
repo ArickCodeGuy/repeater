@@ -1,0 +1,30 @@
+.InfoTooltip {
+  margin-left: 6px;
+  vertical-align: middle;
+
+  .KIcon {
+    --size: 14px;
+  }
+}
+
+.InfoTooltip-icon {
+  cursor: help;
+  opacity: 0.7;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+  }
+}
+
+.TooltipActions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  white-space: normal;
+  text-align: left;
+
+  .KIcon {
+    margin-right: 4px;
+  }
+}
