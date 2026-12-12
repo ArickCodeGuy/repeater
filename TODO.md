@@ -94,8 +94,8 @@
 
 ### Frontend
 
-- [ ] `KTooltip` component
-- [ ] `KTextarea` component
+- [x] `KTooltip` component
+- [x] `KTextarea` component
 - [ ] Tooltip on deck list section
 - [ ] Tooltip on playlist list section
 - [ ] Tooltip on deck edit page

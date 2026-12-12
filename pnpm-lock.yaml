@@ -96,8 +96,8 @@ importers:
         specifier: ^7.13.0
         version: 7.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-uikit:
-        specifier: file:react-uikit-1.0.2.tgz
-        version: file:frontend/react-uikit-1.0.2.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
+        specifier: file:react-uikit-1.0.3.tgz
+        version: file:frontend/react-uikit-1.0.3.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
     devDependencies:
       '@eslint/js':
         specifier: ^9.39.2
@@ -3634,9 +3634,9 @@ packages:
       react-dom:
         optional: true
 
-  react-uikit@file:frontend/react-uikit-1.0.2.tgz:
-    resolution: {integrity: sha512-VDLGDpBApGvFaLYi/ULhDeQtfeeplpYZy5Wj5Oqo6hm8QVBO1YIU004zFiuaan95yWsKFpm1S+/gcjMTk1aclA==, tarball: file:frontend/react-uikit-1.0.2.tgz}
-    version: 1.0.2
+  react-uikit@file:frontend/react-uikit-1.0.3.tgz:
+    resolution: {integrity: sha512-pUQX1qvs+qqQh/BnqLcUoVq1cGkp9bBlhp5fmjMbMWgxxdpqhKyTN/fOoBsmgWVwbbU8R1Sgc/btlRwk++5YnQ==, tarball: file:frontend/react-uikit-1.0.3.tgz}
+    version: 1.0.3
     peerDependencies:
       react: ^19.2.3
       react-dom: ^19.2.3
@@ -8087,7 +8087,7 @@ snapshots:
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
 
-  react-uikit@file:frontend/react-uikit-1.0.2.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)):
+  react-uikit@file:frontend/react-uikit-1.0.3.tgz(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.1)(typescript@5.8.3)(vite@7.3.8(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)):
     dependencies:
       '@fortawesome/fontawesome-free': 7.3.1
       react: 19.3.1
