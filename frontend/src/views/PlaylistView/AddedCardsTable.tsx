@@ -39,12 +39,12 @@ export function AddedCardsTable({
         selectActions: [
           {
             iconLeft: 'circle-minus',
-            children: 'Remove selected',
+            children: 'Remove',
             action: groupAction(form.removeItems),
           },
           {
             iconLeft: 'ban',
-            children: 'Move selected to "Deleted cards"',
+            children: 'Move to "Deleted cards"',
             action: groupAction(form.moveToDeleted),
           },
         ],

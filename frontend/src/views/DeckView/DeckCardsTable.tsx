@@ -49,7 +49,7 @@ export function DeckCardsTable({
         selectActions: [
           {
             iconLeft: 'trash',
-            children: 'Delete selected',
+            children: 'Delete',
             action: (rows) => {
               deleteItems(rows.map((row) => Number(row.key)));
               selection.clear();

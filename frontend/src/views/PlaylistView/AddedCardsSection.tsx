@@ -1,4 +1,4 @@
-import { KTitle } from 'react-uikit';
+import { KTitle, KTooltip } from 'react-uikit';
 import { useState } from 'react';
 import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
 import { getAddableItemIds } from '../../utils/getAddableItemIds';
@@ -6,6 +6,7 @@ import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
 import { getSuccessRate } from '../../utils/getSuccessRate';
 import { AddedCardsTable } from './AddedCardsTable';
 import type { usePlaylistForm } from './usePlaylistForm';
+import { InfoTooltip } from '../../components/InfoTooltip/InfoTooltip';
 
 type AddedCardsSectionProps = {
   form: ReturnType<typeof usePlaylistForm>;
@@ -41,6 +42,9 @@ export function AddedCardsSection({ form }: AddedCardsSectionProps) {
         ]}
       >
         Added cards ({addedItems.length})
+        <InfoTooltip>
+          {/* TODO: add description to KTitle actions */}
+        </InfoTooltip>
       </KTitle>
       <AddedCardsTable
         items={addedItems}
