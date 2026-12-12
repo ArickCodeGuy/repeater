@@ -1,12 +1,13 @@
-import { KTitle, KTooltip } from 'react-uikit';
+import { KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
+import { InfoTooltip } from '../../components/InfoTooltip/InfoTooltip';
+import { TooltipActions } from '../../components/InfoTooltip/TooltipActions';
 import { getAddableItemIds } from '../../utils/getAddableItemIds';
 import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
 import { getSuccessRate } from '../../utils/getSuccessRate';
 import { AddedCardsTable } from './AddedCardsTable';
 import type { usePlaylistForm } from './usePlaylistForm';
-import { InfoTooltip } from '../../components/InfoTooltip/InfoTooltip';
 
 type AddedCardsSectionProps = {
   form: ReturnType<typeof usePlaylistForm>;
@@ -43,7 +44,28 @@ export function AddedCardsSection({ form }: AddedCardsSectionProps) {
       >
         Added cards ({addedItems.length})
         <InfoTooltip>
-          {/* TODO: add description to KTitle actions */}
+          <TooltipActions
+            actions={[
+              {
+                icon: 'trash',
+                text: 'Remove all: empty the list (stats are kept)',
+              },
+              {
+                icon: 'table-list',
+                text: 'Add from deck: pick cards from a table of the deck',
+              },
+              {
+                icon: 'plus',
+                text: 'Add all: every deck card not added or deleted yet',
+              },
+              { icon: 'circle-minus', text: 'Remove a card (row or selected)' },
+              {
+                icon: 'ban',
+                text: 'Move to "Deleted cards": never added back by "Add all"',
+              },
+            ]}
+          />
+          Changes apply when you save the playlist
         </InfoTooltip>
       </KTitle>
       <AddedCardsTable
