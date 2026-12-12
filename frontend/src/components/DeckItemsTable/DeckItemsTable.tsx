@@ -6,7 +6,7 @@ import type { DeckItemsTableColumn, DeckItemsTableProps } from './types';
 
 const HEAD: KTableHead<DeckItemsTableColumn> = [
   { key: 'question', content: 'Question' },
-  { key: 'answer', content: 'Answer', style: { width: '400px' } },
+  { key: 'answer', content: 'Answer', style: { minWidth: '400px' } },
 ];
 
 const toText = (json: string) =>
