@@ -117,3 +117,4 @@
 ### Frontend
 
 - [ ] Add prop. Pass component in body cell `KTable`
+- [ ] Escape to close KModal
