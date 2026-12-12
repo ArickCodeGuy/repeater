@@ -24,7 +24,6 @@
 - [x] Create DELETE `/api/v1/user-playlist`
 - [x] Create POST `/api/v1/user-deck`
 - [x] Create DELETE `/api/v1/user-deck`
-- [ ] Add search for decks
 - [x] GET `/api/v1/playlist/:id`
 
 ### Frontend
@@ -112,6 +111,7 @@
 ### Backend
 
 - [ ] Tests for endpoints
+- [ ] Add search for decks
 - [ ] Add tags to decks
 
 ### Frontend
