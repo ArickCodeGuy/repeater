@@ -1,6 +1,7 @@
 import type { DeckFullDto } from '@repeater/shared';
 import { NameDescriptionFields } from '../../components/NameDescriptionFields/NameDescriptionFields';
 import { PlaylistDeckLink } from './PlaylistDeckLink';
+import { CSSProperties } from 'react';
 
 type PlaylistEditFieldsProps = {
   name: string;
@@ -22,7 +23,7 @@ type PlaylistEditFieldsProps = {
 export function PlaylistEditFields(props: PlaylistEditFieldsProps) {
   return (
     <>
-      <div className="krow">
+      <div className="krow" style={{ '--column-gap': '10px' } as CSSProperties}>
         <div className="kcol-12">
           <NameDescriptionFields
             name={props.name}

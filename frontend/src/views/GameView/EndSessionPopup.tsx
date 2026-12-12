@@ -20,7 +20,7 @@ export function EndSessionPopup({
         as they were.
       </p>
       <div className="actions">
-        <KButton presetStyle="SECONDARY" onClick={close}>
+        <KButton presetStyle="SECONDARY" autoFocus onClick={close}>
           Keep playing
         </KButton>
         <KButton iconLeft="xmark" onClick={onConfirm}>

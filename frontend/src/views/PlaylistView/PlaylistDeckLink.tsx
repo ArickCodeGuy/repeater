@@ -2,6 +2,7 @@ import type { DeckFullDto } from '@repeater/shared';
 import { Link } from 'react-router-dom';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { LocalDeckSelect, OnlineDeckSelect } from './PlaylistDeckSelect';
+import { CSSProperties } from 'react';
 
 type PlaylistDeckLinkProps = {
   deckId: number;
@@ -25,7 +26,7 @@ export function PlaylistDeckLink({
 }: PlaylistDeckLinkProps) {
   const DeckSelect = online ? OnlineDeckSelect : LocalDeckSelect;
   return (
-    <div className="krow">
+    <div className="krow" style={{ '--column-gap': '10px' } as CSSProperties}>
       <div className="kcol-12">
         <DeckSelect
           deck={{ id: deckId, name: deck?.name ?? `Deck #${deckId}` }}

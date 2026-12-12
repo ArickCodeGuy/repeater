@@ -96,13 +96,13 @@
 
 - [x] `KTooltip` component
 - [x] `KTextarea` component
+- [x] Use textarea instead of input for line breaks
+- [ ] Change theme select in header to button
 - [ ] Tooltip on deck list section
 - [ ] Tooltip on playlist list section
 - [ ] Tooltip on deck edit page
 - [ ] Tooltip on playlist edit page
 - [ ] Popup on game to explain layout and actions
-- [ ] Use textarea instead of input for line breaks
-- [ ] Change theme select in header to button
 - [ ] Delete item in deck from playlist page (if local or personal)
 - [ ] Update item in deck from playlist page (if local or personal)
 

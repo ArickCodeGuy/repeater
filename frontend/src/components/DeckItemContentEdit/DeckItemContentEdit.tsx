@@ -1,4 +1,4 @@
-import { KInput, KSelect, KTitle } from 'react-uikit';
+import { KSelect, KTextarea, KTitle } from 'react-uikit';
 import type { DeckItemContentEditProps } from './types';
 import { DeckItemContentString } from '@repeater/shared';
 import { CONTENT_TYPES, getContentTypeOptions } from './contentTypes';
@@ -11,7 +11,7 @@ function DeckItemContentStringEdit({
   label,
 }: DeckItemContentEditProps & { value: DeckItemContentString }) {
   return (
-    <KInput
+    <KTextarea
       value={value.str}
       label={label ?? 'Text'}
       required
@@ -21,9 +21,7 @@ function DeckItemContentStringEdit({
 }
 
 /** Content types without an editor yet */
-function DeckItemContentDefaultEdit({
-  value,
-}: DeckItemContentEditProps) {
+function DeckItemContentDefaultEdit({ value }: DeckItemContentEditProps) {
   return <div className="unsupported">Unsupported type {value.type}</div>;
 }
 
