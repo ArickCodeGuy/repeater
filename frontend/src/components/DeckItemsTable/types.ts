@@ -1,8 +1,7 @@
 import type { DeckItemDto } from '@repeater/shared';
 import type { KTableProps } from 'react-uikit';
 
-export type DeckItemsTableColumn =
-  'question' | 'answer' | 'success' | 'status';
+export type DeckItemsTableColumn = 'question' | 'answer' | 'success' | 'status';
 
 export type DeckItemsTableProps = {
   items: DeckItemDto[];
@@ -21,3 +20,8 @@ export type DeckItemsTableProps = {
     | 'actions'
   >;
 };
+
+/** Row actions of `DeckItemsTable`. `action` gets the row: its `key` is the item id */
+export type DeckItemsTableActions = NonNullable<
+  KTableProps<DeckItemsTableColumn>['actions']
+>;

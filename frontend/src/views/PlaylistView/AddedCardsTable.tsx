@@ -1,6 +1,9 @@
 import type { DeckItemDto } from '@repeater/shared';
 import { DeckItemsTable } from '../../components/DeckItemsTable/DeckItemsTable';
-import type { DeckItemsTableColumn } from '../../components/DeckItemsTable/types';
+import type {
+  DeckItemsTableActions,
+  DeckItemsTableColumn,
+} from '../../components/DeckItemsTable/types';
 import { useTableSelection } from '../../hooks/useTableSelection';
 import type { usePlaylistForm } from './usePlaylistForm';
 
@@ -11,6 +14,8 @@ type AddedCardsTableProps = {
   items: DeckItemDto[];
   successRates: Map<DeckItemDto['id'], string | null>;
   form: ReturnType<typeof usePlaylistForm>;
+  /** Row actions on the card in the deck, after the playlist ones */
+  itemActions: DeckItemsTableActions;
 };
 
 /** Added cards with row actions and the same actions for the checked rows */
@@ -18,6 +23,7 @@ export function AddedCardsTable({
   items,
   successRates,
   form,
+  itemActions,
 }: AddedCardsTableProps) {
   const selection = useTableSelection<DeckItemsTableColumn>(
     items.map((item) => String(item.id)),
@@ -59,6 +65,7 @@ export function AddedCardsTable({
             title: 'Move to "Deleted cards"',
             action: (row) => form.moveToDeleted([toId(row)]),
           },
+          ...itemActions,
         ],
       }}
     />

@@ -3,8 +3,7 @@ import { KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { PlaylistStats } from '../../components/PlaylistStats/PlaylistStats';
 import { ResetProgressPopup } from '../../components/ResetProgressPopup/ResetProgressPopup';
-import { AddedCardsSection } from './AddedCardsSection';
-import { DeletedCardsSection } from './DeletedCardsSection';
+import { PlaylistCardsSections } from './PlaylistCardsSections';
 import { PlaylistEditFields } from './PlaylistEditFields';
 import { PlaylistFormActions } from './PlaylistFormActions';
 import { PlaylistHeading } from './PlaylistHeading';
@@ -64,12 +63,7 @@ export function PlaylistForm({
         </>
       )}
       {/* A new playlist takes all cards of the deck: pick them once it exists */}
-      {!isCreate && (
-        <>
-          <AddedCardsSection form={form} />
-          <DeletedCardsSection form={form} />
-        </>
-      )}
+      {!isCreate && <PlaylistCardsSections form={form} isOnline={isOnline} />}
       <PlaylistFormActions
         isCreate={isCreate}
         isOnline={isOnline}

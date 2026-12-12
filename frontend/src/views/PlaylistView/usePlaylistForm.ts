@@ -25,7 +25,10 @@ export function usePlaylistForm(
   const isOnline = onlineDeck !== undefined;
   const [name, setName] = useState(playlist.name);
   const [description, setDescription] = useState(playlist.description);
-  const deck = onlineDeck ?? findLocalDeck(playlist.deck_id);
+  /** Changed when a card is updated or deleted in the deck from this page */
+  const [deck, setDeck] = useState(
+    () => onlineDeck ?? findLocalDeck(playlist.deck_id),
+  );
   /** Added and deleted cards. Saved together with name and description */
   const cards = usePlaylistItems(playlist, deck);
   /** Practice stats: changed in storage right away, not on `save` */
@@ -85,6 +88,7 @@ export function usePlaylistForm(
 
   return {
     deck,
+    setDeck,
     name,
     setName,
     description,

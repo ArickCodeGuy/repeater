@@ -102,8 +102,8 @@
 - [x] Tooltip on playlist list section
 - [x] Popup on game to explain layout and actions
 - [x] Tooltip on playlist edit page
-- [ ] Delete item in deck from playlist page (if local or personal)
-- [ ] Update item in deck from playlist page (if local or personal)
+- [x] Delete item in deck from playlist page (if local or personal)
+- [x] Update item in deck from playlist page (if local or personal)
 
 ## Backlog
 

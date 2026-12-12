@@ -2,19 +2,25 @@ import { KTitle } from 'react-uikit';
 import { useState } from 'react';
 import { AddFromDeckPopup } from '../../components/AddFromDeckPopup/AddFromDeckPopup';
 import { InfoTooltip } from '../../components/InfoTooltip/InfoTooltip';
-import { TooltipActions } from '../../components/InfoTooltip/TooltipActions';
+import type { DeckItemsTableActions } from '../../components/DeckItemsTable/types';
 import { getAddableItemIds } from '../../utils/getAddableItemIds';
 import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
 import { getSuccessRate } from '../../utils/getSuccessRate';
 import { AddedCardsTable } from './AddedCardsTable';
+import { AddedCardsTooltip } from './AddedCardsTooltip';
 import type { usePlaylistForm } from './usePlaylistForm';
 
 type AddedCardsSectionProps = {
   form: ReturnType<typeof usePlaylistForm>;
+  /** Row actions on the card in the deck (update, delete); empty when it can't be edited */
+  itemActions: DeckItemsTableActions;
 };
 
 /** "Added cards": title actions, table with success rates, "Add from deck" popup */
-export function AddedCardsSection({ form }: AddedCardsSectionProps) {
+export function AddedCardsSection({
+  form,
+  itemActions,
+}: AddedCardsSectionProps) {
   const [isAddShown, setAddShown] = useState(false);
 
   const addedItems = getDeckItemsByIds(form.deck, form.items);
@@ -44,34 +50,14 @@ export function AddedCardsSection({ form }: AddedCardsSectionProps) {
       >
         Added cards ({addedItems.length})
         <InfoTooltip>
-          <TooltipActions
-            actions={[
-              {
-                icon: 'trash',
-                text: 'Remove all: empty the list (stats are kept)',
-              },
-              {
-                icon: 'table-list',
-                text: 'Add from deck: pick cards from a table of the deck',
-              },
-              {
-                icon: 'plus',
-                text: 'Add all: every deck card not added or deleted yet',
-              },
-              { icon: 'circle-minus', text: 'Remove a card (row or selected)' },
-              {
-                icon: 'ban',
-                text: 'Move to "Deleted cards": never added back by "Add all"',
-              },
-            ]}
-          />
-          Changes apply when you save the playlist
+          <AddedCardsTooltip canEditDeck={itemActions.length > 0} />
         </InfoTooltip>
       </KTitle>
       <AddedCardsTable
         items={addedItems}
         successRates={successRates}
         form={form}
+        itemActions={itemActions}
       />
       <AddFromDeckPopup
         isShown={isAddShown}

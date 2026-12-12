@@ -70,6 +70,12 @@ export function usePlaylistItems(
 
   const removeAllDeleted = () => setDeletedItems([]);
 
+  /** Out of both lists: the cards were deleted from the deck */
+  const forgetItems = (ids: Id[]) => {
+    setItems((prev) => without(prev, ids));
+    setDeletedItems((prev) => without(prev, ids));
+  };
+
   return {
     items,
     deletedItems,
@@ -80,5 +86,6 @@ export function usePlaylistItems(
     moveToDeleted,
     removeDeleted,
     removeAllDeleted,
+    forgetItems,
   };
 }

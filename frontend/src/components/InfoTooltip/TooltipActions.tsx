@@ -19,7 +19,7 @@ export function TooltipActions({ click, actions }: TooltipActionsProps) {
         </div>
       )}
       {actions.map((action) => (
-        <div key={action.icon}>
+        <div key={action.text}>
           <KIcon name={action.icon} /> {action.text}
         </div>
       ))}
