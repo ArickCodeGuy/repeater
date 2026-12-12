@@ -1,31 +1,26 @@
 import { readStorage } from './readStorage';
 import { writeStorage } from './writeStorage';
 
-/** `system` follows the OS setting (`prefers-color-scheme`) */
-export type ThemeChoice = 'system' | 'light' | 'dark';
+export type Theme = 'light' | 'dark';
 
 const THEME_KEY = 'repeater:theme';
-const CHOICES: ThemeChoice[] = ['system', 'light', 'dark'];
+const THEMES: Theme[] = ['light', 'dark'];
 /** Browser UI color per theme, same as the page background (uikit `--bgc-*`) */
 const THEME_COLORS = { light: '#dddddd', dark: '#282828' } as const;
 
-const darkQuery = () => window.matchMedia('(prefers-color-scheme: dark)');
+/** The OS setting (`prefers-color-scheme`): used until a theme is chosen */
+const osTheme = (): Theme =>
+  window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 
-export function readThemeChoice(): ThemeChoice {
-  return readStorage<ThemeChoice>(THEME_KEY, 'system', (v) =>
-    CHOICES.includes(v as ThemeChoice),
+/** The chosen theme. Before the first choice (or the old `system` value): the OS one */
+export function readTheme(): Theme {
+  return readStorage<Theme>(THEME_KEY, osTheme(), (v) =>
+    THEMES.includes(v as Theme),
   );
 }
 
-/** Light or dark for `choice`, resolving `system` with the OS setting */
-function resolveTheme(choice: ThemeChoice): 'light' | 'dark' {
-  if (choice !== 'system') return choice;
-  return darkQuery().matches ? 'dark' : 'light';
-}
-
-/** Shows the page in `choice`: the uikit is dark by default, `body.light` switches it */
-function applyTheme(choice: ThemeChoice = readThemeChoice()): void {
-  const theme = resolveTheme(choice);
+/** Shows the page in `theme`: the uikit is dark by default, `body.light` switches it */
+function applyTheme(theme: Theme): void {
   document.body.classList.toggle('light', theme === 'light');
   // Native controls and scrollbars follow too
   document.documentElement.style.colorScheme = theme;
@@ -34,19 +29,13 @@ function applyTheme(choice: ThemeChoice = readThemeChoice()): void {
     ?.setAttribute('content', THEME_COLORS[theme]);
 }
 
-/** Stores and shows `choice` */
-export function setThemeChoice(choice: ThemeChoice): void {
-  writeStorage(THEME_KEY, choice);
-  applyTheme(choice);
+/** Stores and shows `theme` */
+export function setTheme(theme: Theme): void {
+  writeStorage(THEME_KEY, theme);
+  applyTheme(theme);
 }
 
-/**
- * Applies the stored theme now (before the first render: no flash of the wrong theme)
- * and again when the OS setting changes while it is `system`
- */
+/** Applies the stored theme before the first render: no flash of the wrong theme */
 export function initTheme(): void {
-  applyTheme();
-  darkQuery().addEventListener('change', () => {
-    if (readThemeChoice() === 'system') applyTheme('system');
-  });
+  applyTheme(readTheme());
 }

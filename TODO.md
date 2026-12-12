@@ -105,6 +105,16 @@
 - [x] Delete item in deck from playlist page (if local or personal)
 - [x] Update item in deck from playlist page (if local or personal)
 
+## v1.0.5
+
+### Frontend
+
+- [x] Pass component in body cell `KTable`
+- [x] Mobile table header a little bigger
+- [x] Escape to close KModal
+- [x] Add action hide-show answers
+- [x] Fix theme button
+
 ## Backlog
 
 ### Backend
@@ -114,7 +124,3 @@
 - [ ] Add tags to decks
 
 ### Frontend
-
-- [ ] Add prop. Pass component in body cell `KTable`
-- [ ] Escape to close KModal
-- [ ] Fix theme button

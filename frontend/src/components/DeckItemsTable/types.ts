@@ -9,6 +9,8 @@ export type DeckItemsTableProps = {
   successRates?: Map<DeckItemDto['id'], string | null>;
   /** Adds a "Status" column. Value by item id, e.g. `"Added"`, or `null` for none */
   statuses?: Map<DeckItemDto['id'], string | null>;
+  /** Answers are only shown in a tooltip of their cell, e.g. to test yourself */
+  hideAnswers?: boolean;
   /** Passed to `KTable`. Row `key` is the item id as a string */
   tableProps?: Pick<
     KTableProps<DeckItemsTableColumn>,

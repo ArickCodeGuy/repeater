@@ -1,6 +1,5 @@
 import type { DeckItemDto } from '@repeater/shared';
 import { KButton, KModal, KTitle } from 'react-uikit';
-import { useFocusWhenShown } from '../../hooks/useFocusWhenShown';
 import { deckItemContentToText } from '../../utils/deckItemContentToText';
 import { parseDeckItemContent } from '../../utils/parseDeckItemContent';
 import './DeleteDeckItemPopup.scss';
@@ -25,8 +24,6 @@ export function DeleteDeckItemPopup({
   busy,
   onConfirm,
 }: DeleteDeckItemPopupProps) {
-  // "Cancel" gets focus: Enter on open does not delete
-  const actions = useFocusWhenShown<HTMLDivElement>(isShown);
   const question = item
     ? deckItemContentToText(parseDeckItemContent(item.question))
     : '';
@@ -40,8 +37,8 @@ export function DeleteDeckItemPopup({
         {isOnline ? ', on the server, for everyone who uses the deck' : ''}.
         This can't be undone.
       </p>
-      <div className="actions" ref={actions}>
-        <KButton presetStyle="SECONDARY" onClick={close}>
+      <div className="actions">
+        <KButton autoFocus presetStyle="SECONDARY" onClick={close}>
           Cancel
         </KButton>
         <KButton iconLeft="trash" disabled={busy} onClick={onConfirm}>

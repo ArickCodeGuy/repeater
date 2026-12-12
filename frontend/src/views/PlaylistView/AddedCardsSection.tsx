@@ -22,6 +22,7 @@ export function AddedCardsSection({
   itemActions,
 }: AddedCardsSectionProps) {
   const [isAddShown, setAddShown] = useState(false);
+  const [answersHidden, setAnswersHidden] = useState(false);
 
   const addedItems = getDeckItemsByIds(form.deck, form.items);
   const stats = new Map(form.stats.item_stats.map((stat) => [stat.id, stat]));
@@ -46,6 +47,11 @@ export function AddedCardsSection({
             onClick: () => setAddShown(true),
           },
           { iconLeft: 'plus', title: 'Add all', onClick: form.addAll },
+          {
+            iconLeft: answersHidden ? 'eye' : 'eye-slash',
+            title: answersHidden ? 'Show answers' : 'Hide answers',
+            onClick: () => setAnswersHidden((hidden) => !hidden),
+          },
         ]}
       >
         Added cards ({addedItems.length})
@@ -58,6 +64,7 @@ export function AddedCardsSection({
         successRates={successRates}
         form={form}
         itemActions={itemActions}
+        hideAnswers={answersHidden}
       />
       <AddFromDeckPopup
         isShown={isAddShown}

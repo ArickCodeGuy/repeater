@@ -8,6 +8,10 @@ const PLAYLIST_ACTIONS: TooltipAction[] = [
     text: 'Add from deck: pick cards from a table of the deck',
   },
   { icon: 'plus', text: 'Add all: every deck card not added or deleted yet' },
+  {
+    icon: 'eye-slash',
+    text: 'Hide / show answers: hidden ones show on hover, to test yourself',
+  },
   { icon: 'circle-minus', text: 'Remove a card (row or selected)' },
   {
     icon: 'ban',

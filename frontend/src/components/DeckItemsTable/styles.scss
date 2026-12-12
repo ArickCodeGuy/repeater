@@ -1,0 +1,12 @@
+.HiddenAnswer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: help;
+  opacity: 0.6;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+  }
+}

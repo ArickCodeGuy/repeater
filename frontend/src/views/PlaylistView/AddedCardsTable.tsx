@@ -16,6 +16,8 @@ type AddedCardsTableProps = {
   form: ReturnType<typeof usePlaylistForm>;
   /** Row actions on the card in the deck, after the playlist ones */
   itemActions: DeckItemsTableActions;
+  /** Answers only in a tooltip of their cell */
+  hideAnswers: boolean;
 };
 
 /** Added cards with row actions and the same actions for the checked rows */
@@ -24,6 +26,7 @@ export function AddedCardsTable({
   successRates,
   form,
   itemActions,
+  hideAnswers,
 }: AddedCardsTableProps) {
   const selection = useTableSelection<DeckItemsTableColumn>(
     items.map((item) => String(item.id)),
@@ -38,6 +41,7 @@ export function AddedCardsTable({
     <DeckItemsTable
       items={items}
       successRates={successRates}
+      hideAnswers={hideAnswers}
       tableProps={{
         selectable: true,
         selectedRows: selection.selectedRows,
