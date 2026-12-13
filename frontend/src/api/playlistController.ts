@@ -3,6 +3,7 @@ import type {
   PlaylistFullDto,
   PlaylistUpdateDto,
 } from '@repeater/shared';
+import { withStatsDefaults } from '../utils/withStatsDefaults';
 import { request } from './http';
 
 const PLAYLIST_ERRORS: Record<number, string> = {
@@ -11,19 +12,21 @@ const PLAYLIST_ERRORS: Record<number, string> = {
 };
 
 /** Creates an online playlist of the user. Needs sign in */
-function create(data: PlaylistCreateDto): Promise<PlaylistFullDto> {
-  return request(
+async function create(data: PlaylistCreateDto): Promise<PlaylistFullDto> {
+  const created = await request<PlaylistFullDto>(
     { method: 'POST', url: '/playlist/create', data },
     PLAYLIST_ERRORS,
   );
+  return withStatsDefaults(created);
 }
 
 /** Replaces the user's online playlist, stats included. Needs sign in */
-function update(data: PlaylistUpdateDto): Promise<PlaylistFullDto> {
-  return request(
+async function update(data: PlaylistUpdateDto): Promise<PlaylistFullDto> {
+  const updated = await request<PlaylistFullDto>(
     { method: 'POST', url: '/playlist/update', data },
     { ...PLAYLIST_ERRORS, 404: 'Playlist not found' },
   );
+  return withStatsDefaults(updated);
 }
 
 /** Deletes the user's online playlist with its stats. Needs sign in */

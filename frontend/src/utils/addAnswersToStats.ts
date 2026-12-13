@@ -1,7 +1,8 @@
 import type { DeckItem, PlaylistFullDto } from '@repeater/shared';
 
 /**
- * `stats` after a game: each answered card is shown once more, and succeeded if `true`.
+ * `stats` after a game: each answered card is shown once more, and succeeded if `true`;
+ * its last play is this answer.
  * Other fields are kept (see `addGameToStats`)
  */
 export function addAnswersToStats(
@@ -15,6 +16,7 @@ export function addAnswersToStats(
       id,
       total_count: stat.total_count + 1,
       success_count: stat.success_count + (correct ? 1 : 0),
+      last_play_is_success: correct,
     });
   });
   return { ...stats, item_stats: [...byId.values()] };

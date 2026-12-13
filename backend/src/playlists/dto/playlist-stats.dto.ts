@@ -1,7 +1,7 @@
 import { ApiProperty } from '@nestjs/swagger';
 import { MAX_DECK_ITEMS, type PlaylistFullDto } from '@repeater/shared';
 import { Type } from 'class-transformer';
-import { ArrayMaxSize, IsArray, IsInt, Min, ValidateNested } from 'class-validator';
+import { ArrayMaxSize, IsArray, IsBoolean, IsInt, Min, ValidateNested } from 'class-validator';
 
 type Stats = PlaylistFullDto['stats'];
 type ItemStat = Stats['item_stats'][number];
@@ -20,6 +20,10 @@ export class PlaylistItemStatDto implements ItemStat {
   @IsInt()
   @Min(0)
   success_count: number;
+
+  @ApiProperty({ example: true, description: 'Whether the last answer was correct' })
+  @IsBoolean()
+  last_play_is_success: boolean;
 }
 
 export class PlaylistStatsDto implements Stats {

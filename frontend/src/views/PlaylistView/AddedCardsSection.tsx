@@ -5,6 +5,7 @@ import { InfoTooltip } from '../../components/InfoTooltip/InfoTooltip';
 import type { DeckItemsTableActions } from '../../components/DeckItemsTable/types';
 import { getAddableItemIds } from '../../utils/getAddableItemIds';
 import { getDeckItemsByIds } from '../../utils/getDeckItemsByIds';
+import { getLastPlaySuccess } from '../../utils/getLastPlaySuccess';
 import { getSuccessRate } from '../../utils/getSuccessRate';
 import { AddedCardsTable } from './AddedCardsTable';
 import { AddedCardsTooltip } from './AddedCardsTooltip';
@@ -28,6 +29,9 @@ export function AddedCardsSection({
   const stats = new Map(form.stats.item_stats.map((stat) => [stat.id, stat]));
   const successRates = new Map(
     addedItems.map((item) => [item.id, getSuccessRate(stats.get(item.id))]),
+  );
+  const lastPlays = new Map(
+    addedItems.map((item) => [item.id, getLastPlaySuccess(stats.get(item.id))]),
   );
   // Only cards that are neither added nor deleted can be picked
   const availableItems = getDeckItemsByIds(
@@ -62,6 +66,7 @@ export function AddedCardsSection({
       <AddedCardsTable
         items={addedItems}
         successRates={successRates}
+        lastPlays={lastPlays}
         form={form}
         itemActions={itemActions}
         hideAnswers={answersHidden}

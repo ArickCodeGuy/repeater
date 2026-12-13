@@ -4,7 +4,7 @@ import { createDeck, createPlaylist, signUp, type TestUser } from './helpers/api
 import { useTestApp } from './helpers/setup';
 
 const STATS = {
-  item_stats: [{ id: 1, total_count: 3, success_count: 2 }],
+  item_stats: [{ id: 1, total_count: 3, success_count: 2, last_play_is_success: true }],
   total_time: 60_000,
   play_count: 1,
 };
@@ -92,16 +92,32 @@ describe('POST /playlist/update', () => {
     [
       'an item stat without success_count',
       () => ({
-        stats: { ...STATS, item_stats: [{ id: 1, total_count: 1 }] },
+        stats: { ...STATS, item_stats: [{ id: 1, total_count: 1, last_play_is_success: true }] },
       }),
     ],
     [
       'a negative total_count',
       () => ({
-        stats: { ...STATS, item_stats: [{ id: 1, total_count: -1, success_count: 0 }] },
+        stats: {
+          ...STATS,
+          item_stats: [{ id: 1, total_count: -1, success_count: 0, last_play_is_success: false }],
+        },
       }),
     ],
     ['item_stats that are not an array', () => ({ stats: { ...STATS, item_stats: {} } })],
+    [
+      'an item stat without last_play_is_success',
+      () => ({ stats: { ...STATS, item_stats: [{ id: 1, total_count: 1, success_count: 1 }] } }),
+    ],
+    [
+      'a last_play_is_success that is not a boolean',
+      () => ({
+        stats: {
+          ...STATS,
+          item_stats: [{ id: 1, total_count: 1, success_count: 1, last_play_is_success: 'yes' }],
+        },
+      }),
+    ],
     ['an empty name', () => ({ name: '' })],
   ])('rejects %s with 400 and keeps the playlist', async (_, change) => {
     const { alice, deck, playlist } = await setup();

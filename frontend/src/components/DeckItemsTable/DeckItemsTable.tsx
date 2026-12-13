@@ -14,12 +14,13 @@ const toText = (json: string) =>
 
 /**
  * `DeckItem`s as a table: question and answer as text,
- * optionally success rate and status. Empty cells are sorted last.
+ * optionally success rate, last play success and status. Empty cells are sorted last.
  * `hideAnswers`: each answer is only shown in a tooltip.
  */
 export function DeckItemsTable({
   items,
   successRates,
+  lastPlays,
   statuses,
   hideAnswers = false,
   tableProps,
@@ -28,6 +29,9 @@ export function DeckItemsTable({
     ...HEAD,
     ...(successRates
       ? [{ key: 'success' as const, content: 'Success rate' }]
+      : []),
+    ...(lastPlays
+      ? [{ key: 'lastPlay' as const, content: 'Last play success' }]
       : []),
     ...(statuses ? [{ key: 'status' as const, content: 'Status' }] : []),
   ];
@@ -42,6 +46,7 @@ export function DeckItemsTable({
         toText(item.answer)
       ),
       success: successRates?.get(item.id) ?? null,
+      lastPlay: lastPlays?.get(item.id) ?? null,
       status: statuses?.get(item.id) ?? null,
     },
   }));

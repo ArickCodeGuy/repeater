@@ -1,5 +1,6 @@
 import type { PlaylistFullDto } from '@repeater/shared';
 import { createEmptyStats } from './createEmptyStats';
+import { withItemStatDefaults } from './withItemStatDefaults';
 import { NEW_ID } from './newId';
 
 const isObject = (v: unknown): v is Record<string, unknown> =>
@@ -17,11 +18,15 @@ function parseStats(v: unknown): PlaylistFullDto['stats'] {
     item_stats: v.item_stats.filter(isObject).flatMap((s) =>
       Number.isInteger(s.id)
         ? [
-            {
+            withItemStatDefaults({
               id: s.id as number,
               total_count: count(s.total_count),
               success_count: count(s.success_count),
-            },
+              last_play_is_success:
+                typeof s.last_play_is_success === 'boolean'
+                  ? s.last_play_is_success
+                  : undefined,
+            }),
           ]
         : [],
     ),

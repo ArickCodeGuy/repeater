@@ -121,8 +121,13 @@
 
 ## v1.0.6
 
-- [ ] Mobile tooltip fix
-- [ ] Playlist creates with empty added_items
+- [x] Mobile tooltip fix
+- [x] Playlist creates with empty added_items
+
+## v1.0.7
+
+- [x] Mobile tooltip fix
+- [x] Playlist edit new column `Last play success`
 
 ## Backlog
 

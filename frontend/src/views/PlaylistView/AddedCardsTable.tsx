@@ -13,6 +13,8 @@ const toId = (row: KeyRow) => Number(row.key);
 type AddedCardsTableProps = {
   items: DeckItemDto[];
   successRates: Map<DeckItemDto['id'], string | null>;
+  /** `"Yes"` / `"No"` for the last answer, `null` if never practiced */
+  lastPlays: Map<DeckItemDto['id'], string | null>;
   form: ReturnType<typeof usePlaylistForm>;
   /** Row actions on the card in the deck, after the playlist ones */
   itemActions: DeckItemsTableActions;
@@ -24,6 +26,7 @@ type AddedCardsTableProps = {
 export function AddedCardsTable({
   items,
   successRates,
+  lastPlays,
   form,
   itemActions,
   hideAnswers,
@@ -41,6 +44,7 @@ export function AddedCardsTable({
     <DeckItemsTable
       items={items}
       successRates={successRates}
+      lastPlays={lastPlays}
       hideAnswers={hideAnswers}
       tableProps={{
         selectable: true,

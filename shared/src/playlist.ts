@@ -1,6 +1,16 @@
 import { Deck, DeckItem } from './deck.js';
 import { User } from './user.js';
 
+export type PlaylistItemStats = {
+  id: DeckItem['id'];
+  /** Times visited */
+  total_count: number;
+  /** Counted as correct */
+  success_count: number;
+  /** Is last play correct */
+  last_play_is_success: boolean;
+};
+
 /**
  * Stored in localStorage as JSON string
  *
@@ -21,13 +31,7 @@ export type PlaylistFullDto = Pick<
   /** `deleted_items` can not be added to `items` */
   deleted_items: DeckItem['id'][];
   stats: {
-    item_stats: {
-      id: DeckItem['id'];
-      /** Times visited */
-      total_count: number;
-      /** Counted as correct */
-      success_count: number;
-    }[];
+    item_stats: PlaylistItemStats[];
     /** Time of all finished games, ms */
     total_time: number;
     /** Finished games: the end card reached (answering the last card, or swiping up) */
