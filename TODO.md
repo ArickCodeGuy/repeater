@@ -107,6 +107,10 @@
 
 ## v1.0.5
 
+## Backend
+
+- [x] Tests for endpoints
+
 ### Frontend
 
 - [x] Pass component in body cell `KTable`
@@ -119,7 +123,6 @@
 
 ### Backend
 
-- [ ] Tests for endpoints
 - [ ] Add search for decks
 - [ ] Add tags to decks
 

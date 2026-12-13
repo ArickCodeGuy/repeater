@@ -33,6 +33,20 @@ come as SQL scripts in `sql/`. Run them once, in date order, **before** starting
 psql -d repeater -f backend/sql/2026-12-09-playlist-owner.sql
 ```
 
+## Tests
+
+End-to-end tests in `test/` send real requests to the whole app (Vitest + supertest), one file per endpoint:
+
+```bash
+# in backend/
+pnpm test:e2e                          # all
+pnpm test:e2e test/deck-update         # files matching a name
+```
+
+They need the PostgreSQL server from `.env` (or `localhost:5432`, user and password `postgres`) and run on
+their own database `<DB_NAME>_test`, created on the first run. Every table there is emptied before each
+test; the app refuses to start a test on a database whose name doesn't end with `_test`.
+
 ## Env params
 
 | Name             | Default | Description                         |

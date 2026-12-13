@@ -4,12 +4,12 @@ import { Type } from 'class-transformer';
 import {
   ArrayMaxSize,
   IsArray,
-  IsOptional,
   IsString,
   Length,
   MaxLength,
   ValidateNested,
 } from 'class-validator';
+import { IsOptionalNotNull } from '../../utils/is-optional-not-null';
 import { DeckItemUpdateDto } from './deck-item-update.dto';
 
 export class DeckCreateDto implements DeckCreateDtoType {
@@ -24,7 +24,7 @@ export class DeckCreateDto implements DeckCreateDtoType {
   description: string;
 
   @ApiProperty({ type: [DeckItemUpdateDto], required: false, maxItems: MAX_DECK_ITEMS })
-  @IsOptional()
+  @IsOptionalNotNull()
   @IsArray()
   @ArrayMaxSize(MAX_DECK_ITEMS)
   @ValidateNested({ each: true })
