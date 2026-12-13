@@ -51,9 +51,9 @@ export function AboutView() {
             </li>
             <li>
               Create a playlist from the deck: "Create playlist" on the deck's
-              card, or "New playlist" above the playlists. It starts with all
-              the deck's cards; open it to remove the ones you don't want to
-              practice. A playlist file (its "Download as JSON") can be brought
+              card, or "New playlist" above the playlists. It starts empty: open
+              it and add the cards you want to practice ("Add all" or "Add from
+              deck"). A playlist file (its "Download as JSON") can be brought
               back with "Create from JSON", results included.
             </li>
             <li>Play it (see below). The results are saved to the playlist.</li>

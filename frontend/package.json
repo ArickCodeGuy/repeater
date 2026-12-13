@@ -1,7 +1,7 @@
 {
   "name": "repeater-frontend",
   "private": true,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "type": "module",
   "scripts": {
     "test": "vitest",
@@ -16,7 +16,7 @@
     "@repeater/shared": "workspace:*",
     "@reduxjs/toolkit": "^2.11.2",
     "axios": "^1.22.0",
-    "react-uikit": "file:react-uikit-1.0.4.tgz",
+    "react-uikit": "file:react-uikit-1.0.5.tgz",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-redux": "^9.2.0",

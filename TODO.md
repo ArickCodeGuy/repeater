@@ -119,6 +119,11 @@
 - [x] Add action hide-show answers
 - [x] Fix theme button
 
+## v1.0.6
+
+- [ ] Mobile tooltip fix
+- [ ] Playlist creates with empty added_items
+
 ## Backlog
 
 ### Backend
