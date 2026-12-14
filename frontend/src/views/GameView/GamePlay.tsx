@@ -1,7 +1,6 @@
 import { useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useBackButtonGuard } from '../../hooks/useBackButtonGuard';
 import { useDirectionInput } from '../../hooks/useDirectionInput';
-import { getSectionRoute } from '../../utils/getSectionRoute';
 import type { ShuffleMode } from '../../utils/getGameUrl';
 import { EndSessionPopup } from './EndSessionPopup';
 import { GameCardStack } from './GameCardStack';
@@ -17,19 +16,33 @@ type GamePlayProps = {
   shuffleMode: ShuffleMode | null;
 };
 
+/** What asked to end the session: the browser's Back, or ✕ / swipe up */
+type EndRequest = 'back' | 'button';
+
 /**
- * Plays a playlist. Down (or Space) flips the card, right = correct, left = incorrect,
- * up = end the game (back to the playlists if nothing is answered, or from the end card).
- * The header ends the session without saving, or moves between cards without answering
+ * Plays a playlist. Down (or Space) flips the card, right = correct, left = incorrect.
+ * Up, the header's ✕ and the browser's Back ask to end the session without saving;
+ * up on the end card goes back to the playlists. The header also moves between cards
  */
 export function GamePlay({ source, shuffleMode }: GamePlayProps) {
   const ref = useRef<HTMLDivElement>(null);
   const game = useGame(source, shuffleMode);
   const { isEnd, elapsed } = game;
   const { drag, setDrag, leaving, leave } = useCardSwipe();
-  const navigate = useNavigate();
-  const [isEndShown, setEndShown] = useState(false);
+  const [endRequest, setEndRequest] = useState<EndRequest | null>(null);
+  const isEndShown = endRequest !== null;
   const [isHelpShown, setHelpShown] = useState(false);
+  // Until the end card, Back asks first instead of leaving the game
+  const backGuard = useBackButtonGuard(!isEnd, () => {
+    setHelpShown(false);
+    setEndRequest('back');
+  });
+  /** Ends without saving: back where Back would go, or to the playlists */
+  const endSession = () => {
+    if (endRequest === 'back') backGuard.leave();
+    // Replaces the entry that catches Back, so Back from the playlists isn't caught there
+    else game.leave({ replace: true });
+  };
   /** While the card flies off or a popup is open, input waits */
   const busy = leaving !== null || isEndShown || isHelpShown;
 
@@ -37,7 +50,10 @@ export function GamePlay({ source, shuffleMode }: GamePlayProps) {
     ref,
     (direction) => {
       if (busy) return;
-      if (direction === 'up') game.up();
+      if (direction === 'up') {
+        if (isEnd) game.leave();
+        else setEndRequest('button');
+      }
       if (direction === 'down' && !isEnd) game.flip();
       if ((direction === 'left' || direction === 'right') && !isEnd) {
         leave(direction, () => game.answer(direction === 'right'));
@@ -52,7 +68,7 @@ export function GamePlay({ source, shuffleMode }: GamePlayProps) {
         elapsed={elapsed}
         current={Math.min(game.index + 1, game.total)}
         total={game.total}
-        onEndSession={() => setEndShown(true)}
+        onEndSession={() => setEndRequest('button')}
         onHelp={() => setHelpShown(true)}
         onPrevious={game.previous}
         onNext={game.next}
@@ -71,8 +87,8 @@ export function GamePlay({ source, shuffleMode }: GamePlayProps) {
       <GameHelpPopup isShown={isHelpShown} close={() => setHelpShown(false)} />
       <EndSessionPopup
         isShown={isEndShown}
-        close={() => setEndShown(false)}
-        onConfirm={() => navigate(getSectionRoute(source.online))}
+        close={() => setEndRequest(null)}
+        onConfirm={endSession}
       />
     </div>
   );

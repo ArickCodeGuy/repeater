@@ -129,6 +129,11 @@
 - [x] Mobile tooltip fix
 - [x] Playlist edit new column `Last play success`
 
+## v1.0.8
+
+- [ ] Mobile go back confirmation popup
+- [ ] Swipe confirmation popup
+
 ## Backlog
 
 ### Backend

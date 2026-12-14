@@ -9,8 +9,8 @@ export function PlayingTips() {
       </li>
       <li>
         Swipe down (or press S / ↓ / Space) to see the answer, right (D / →) if
-        you knew it, left (A / ←) if you didn't. Swipe up (W / ↑) to finish
-        early.
+        you knew it, left (A / ←) if you didn't. Swipe up (W / ↑), ✕ or your
+        browser's Back end the session without saving, after asking.
       </li>
       <li>Double click or double tap a card to copy the text on screen.</li>
       <li>

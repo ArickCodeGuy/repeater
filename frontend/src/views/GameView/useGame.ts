@@ -43,19 +43,9 @@ export function useGame(source: GameSource, shuffleMode: ShuffleMode | null) {
     if (next.current_idx >= ids.length) stats.save(next, getElapsed());
   };
 
-  /**
-   * Ends the game early: the end card, with stats saved for the answered cards.
-   * The playlists page (`/offline` or `/online`) from the end card, or if no card was answered yet
-   */
-  const up = () => {
-    if (isEnd || game.answers.size === 0) {
-      navigate(getSectionRoute(source.online));
-      return;
-    }
-    const next = { ...game, current_idx: ids.length };
-    show(next);
-    stats.save(next, getElapsed());
-  };
+  /** To the playlists page (`/offline` or `/online`), e.g. from the end card */
+  const leave = (options?: { replace?: boolean }) =>
+    navigate(getSectionRoute(source.online), options);
 
   const flip = () => setShowAnswer((shown) => !shown);
 
@@ -82,7 +72,7 @@ export function useGame(source: GameSource, shuffleMode: ShuffleMode | null) {
     isEnd,
     showAnswer,
     answer,
-    up,
+    leave,
     flip,
     canPrevious,
     canNext,
