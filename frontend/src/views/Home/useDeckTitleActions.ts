@@ -1,6 +1,5 @@
 import { MAX_USER_DECKS, type UserInfoDto } from '@repeater/shared';
 import type { KTitleProps } from 'react-uikit';
-import { useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import { showErrorAlert } from '../../components/Alert/showAlert';
 import { showLoginPopup } from '../../components/Popup/showPopup';
@@ -8,7 +7,7 @@ import { useCreateDeckFromFile } from '../../hooks/useCreateDeckFromFile';
 import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { canAddLocalDeck } from '../../storage/localDecksStorage';
 import { LOCAL_DECKS_LIMIT_MESSAGE } from '../../storage/LimitError';
-import { selectIsLoggedIn } from '../../store/auth';
+import { useIsLoggedIn } from '../../store/auth';
 import { NEW_ID } from '../../utils/newId';
 import type { DeckCreateRouteState } from '../DeckView/types';
 
@@ -25,7 +24,7 @@ export function useDeckTitleActions(info: UserInfoDto | null): {
   online: TitleAction[];
 } {
   const navigate = useNavigate();
-  const isLoggedIn = useSelector(selectIsLoggedIn);
+  const isLoggedIn = useIsLoggedIn();
   const createLocalFromFile = useCreateDeckFromFile();
   const createOnlineFromFile = useCreateDeckFromFile({ online: true });
   const createPage = replaceRouteParams('DECK', { id: NEW_ID });

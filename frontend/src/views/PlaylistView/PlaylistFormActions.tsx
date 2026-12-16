@@ -1,6 +1,5 @@
 import { KButton } from 'react-uikit';
-import { useSelector } from 'react-redux';
-import { selectIsLoggedIn } from '../../store/auth';
+import { useIsLoggedIn } from '../../store/auth';
 import type { ShuffleMode } from './useShuffleAndPlay';
 
 type PlaylistFormActionsProps = {
@@ -24,7 +23,7 @@ type PlaylistFormActionsProps = {
 /** Buttons at the bottom of the playlist page */
 export function PlaylistFormActions(props: PlaylistFormActionsProps) {
   const { isCreate, canSave, canPlay, hasProgress } = props;
-  const isLoggedIn = useSelector(selectIsLoggedIn);
+  const isLoggedIn = useIsLoggedIn();
 
   if (props.isOnline && isCreate) {
     return (

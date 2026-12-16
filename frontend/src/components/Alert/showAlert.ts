@@ -1,4 +1,3 @@
-import { store } from '../../store/store';
 import { alertShown, type Alert } from '../../store/alerts';
 import { ApiError, DEFAULT_ERROR_MESSAGES } from '../../api/ApiError';
 import { LimitError } from '../../storage/LimitError';
@@ -11,14 +10,12 @@ type ShowAlertOptions = {
 };
 
 function show(type: Alert['type'], options: ShowAlertOptions): void {
-  store.dispatch(
-    alertShown({
-      type,
-      title: options.title ?? '',
-      content: options.content ?? '',
-      timeout: options.timeout,
-    }),
-  );
+  alertShown({
+    type,
+    title: options.title ?? '',
+    content: options.content ?? '',
+    timeout: options.timeout,
+  });
 }
 
 export function showSuccessAlert(options: ShowAlertOptions): void {

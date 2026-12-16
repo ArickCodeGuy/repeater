@@ -1,10 +1,10 @@
-import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
 import type { KModalProps } from 'react-uikit';
+import { createStore, useStore } from './createStore';
 
 /** Popups that can be shown. Each name maps to a component in `components/Popup/popups.ts` */
 export type PopupName = 'login' | 'deletePlaylist' | 'deleteDeck';
 
-/** Props of each popup's content component. Plain data only, it is stored in Redux */
+/** Props of each popup's content component. Plain data only, it is kept in `popupStore` */
 export type PopupContentProps = {
   login: Record<string, never>;
   deletePlaylist: { id: number; name: string };
@@ -32,29 +32,28 @@ const initialState: PopupStore = {
   showId: 0,
 };
 
-export const popupSlice = createSlice({
-  name: 'popup',
-  initialState,
-  reducers: {
-    popupShown(
-      state,
-      action: PayloadAction<{
-        name: PopupName;
-        modalProps?: PopupModalProps;
-        contentProps?: PopupContentProps[PopupName];
-      }>,
-    ) {
-      state.isShown = true;
-      state.name = action.payload.name;
-      state.modalProps = action.payload.modalProps ?? {};
-      state.contentProps = action.payload.contentProps ?? null;
-      state.showId++;
-    },
-    popupClosed(state) {
-      state.isShown = false;
-    },
-  },
-});
+const popupStore = createStore(initialState);
 
-export const { popupShown, popupClosed } = popupSlice.actions;
-export default popupSlice.reducer;
+export function popupShown(popup: {
+  name: PopupName;
+  modalProps?: PopupModalProps;
+  contentProps?: PopupContentProps[PopupName];
+}): void {
+  popupStore.set((state) => ({
+    isShown: true,
+    name: popup.name,
+    modalProps: popup.modalProps ?? {},
+    contentProps: popup.contentProps ?? null,
+    showId: state.showId + 1,
+  }));
+}
+
+export function popupClosed(): void {
+  popupStore.set((state) =>
+    state.isShown ? { ...state, isShown: false } : state,
+  );
+}
+
+export function usePopup(): PopupStore {
+  return useStore(popupStore, (state) => state);
+}

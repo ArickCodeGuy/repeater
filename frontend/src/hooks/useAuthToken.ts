@@ -1,7 +1,7 @@
-import { useSelector } from 'react-redux';
-import { selectAuthToken } from '../store/auth';
+import { authStore } from '../store/auth';
+import { useStore } from '../store/createStore';
 
 /** Current JWT token, `null` when logged out */
 export function useAuthToken(): string | null {
-  return useSelector(selectAuthToken);
+  return useStore(authStore, (state) => state.token);
 }

@@ -1,16 +1,11 @@
 import { KModal } from 'react-uikit';
-import { useDispatch, useSelector } from 'react-redux';
-import type { StoreState } from '../../store/store';
-import { popupClosed } from '../../store/popup';
+import { popupClosed, usePopup } from '../../store/popup';
 import { POPUPS } from './popups';
 import type { ComponentType } from 'react';
 
-/** The one `KModal` of the app. Rendered once in `App`, controlled by the `popup` slice */
+/** The one `KModal` of the app. Rendered once in `App`, controlled by `store/popup.ts` */
 export function PopupHost() {
-  const popup = useSelector<StoreState, StoreState['popup']>(
-    (state) => state.popup,
-  );
-  const dispatch = useDispatch();
+  const popup = usePopup();
 
   // `contentProps` were stored together with `name` by `showPopup.ts`, so they match
   const Content = popup.name
@@ -20,7 +15,7 @@ export function PopupHost() {
   return (
     <KModal
       isShown={popup.isShown}
-      close={() => dispatch(popupClosed())}
+      close={popupClosed}
       className={popup.modalProps.className}
       style={popup.modalProps.style}
     >

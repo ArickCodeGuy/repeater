@@ -1,4 +1,3 @@
-import { store } from '../../store/store';
 import {
   popupClosed,
   popupShown,
@@ -12,7 +11,7 @@ function openPopup<N extends PopupName>(
   contentProps: PopupContentProps[N],
 ): void {
   const modalProps = POPUPS_PROPS[name];
-  store.dispatch(popupShown({ name, modalProps, contentProps }));
+  popupShown({ name, modalProps, contentProps });
 }
 
 /** Login / registration form */
@@ -31,5 +30,5 @@ export function showDeleteDeckPopup(id: number, name: string): void {
 }
 
 export function closePopup(): void {
-  store.dispatch(popupClosed());
+  popupClosed();
 }

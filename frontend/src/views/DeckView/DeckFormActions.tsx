@@ -1,6 +1,5 @@
 import { KButton } from 'react-uikit';
-import { useSelector } from 'react-redux';
-import { selectIsLoggedIn } from '../../store/auth';
+import { useIsLoggedIn } from '../../store/auth';
 import { OnlineDeckButtons } from './OnlineDeckButtons';
 
 /**
@@ -33,7 +32,7 @@ type DeckFormActionsProps = {
 /** Buttons at the bottom of the deck page */
 export function DeckFormActions(props: DeckFormActionsProps) {
   const { mode, saveLabel, canSave, sending } = props;
-  const isLoggedIn = useSelector(selectIsLoggedIn);
+  const isLoggedIn = useIsLoggedIn();
 
   if (mode === 'createOnline') {
     return (

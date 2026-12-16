@@ -1,5 +1,5 @@
-import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
 import type { KAlertType } from 'react-uikit';
+import { createStore, useStore } from './createStore';
 
 export type AlertType = KAlertType;
 
@@ -22,37 +22,27 @@ const MAX_ALERTS = 5;
 
 let lastId = 0;
 
-const initialState: AlertsStore = [];
+const alertsStore = createStore<AlertsStore>([]);
 
-export const alertsSlice = createSlice({
-  name: 'alerts',
-  initialState,
-  reducers: {
-    alertShown: {
-      reducer(store, action: PayloadAction<Alert>) {
-        store.push(action.payload);
-        if (store.length > MAX_ALERTS)
-          store.splice(0, store.length - MAX_ALERTS);
-      },
-      // The id is made here, not in the reducer: reducers must stay pure
-      prepare(alert: Omit<Alert, 'id' | 'timeout'> & { timeout?: number }) {
-        return {
-          payload: {
-            ...alert,
-            id: ++lastId,
-            timeout: alert.timeout ?? ALERT_TIMEOUT,
-          },
-        };
-      },
-    },
-    alertClosed(store, action: PayloadAction<Alert['id']>) {
-      return store.filter((alert) => alert.id !== action.payload);
-    },
-  },
-});
+export function alertShown(
+  alert: Omit<Alert, 'id' | 'timeout'> & { timeout?: number },
+): void {
+  const added: Alert = {
+    ...alert,
+    id: ++lastId,
+    timeout: alert.timeout ?? ALERT_TIMEOUT,
+  };
+  alertsStore.set((alerts) => [...alerts, added].slice(-MAX_ALERTS));
+}
 
-export const { alertShown, alertClosed } = alertsSlice.actions;
+export function alertClosed(id: Alert['id']): void {
+  alertsStore.set((alerts) =>
+    alerts.some((alert) => alert.id === id)
+      ? alerts.filter((alert) => alert.id !== id)
+      : alerts,
+  );
+}
 
-export const selectAlerts = (store: { alerts: AlertsStore }) => store.alerts;
-
-export default alertsSlice.reducer;
+export function useAlerts(): AlertsStore {
+  return useStore(alertsStore, (alerts) => alerts);
+}

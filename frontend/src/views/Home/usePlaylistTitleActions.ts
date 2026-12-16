@@ -1,6 +1,5 @@
 import { MAX_USER_PLAYLISTS, type UserInfoDto } from '@repeater/shared';
 import type { KTitleProps } from 'react-uikit';
-import { useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import { showErrorAlert } from '../../components/Alert/showAlert';
 import { showLoginPopup } from '../../components/Popup/showPopup';
@@ -8,7 +7,7 @@ import { replaceRouteParams } from '../../router/replaceRouteParams';
 import { findLocalDeck } from '../../storage/localDecksStorage';
 import { PLAYLISTS_LIMIT_MESSAGE } from '../../storage/LimitError';
 import { canAddPlaylist } from '../../storage/playlistsStorage';
-import { selectIsLoggedIn } from '../../store/auth';
+import { useIsLoggedIn } from '../../store/auth';
 import { getCreatePlaylistUrl } from '../../utils/getCreatePlaylistUrl';
 import { NEW_ID } from '../../utils/newId';
 import { parsePlaylistFile } from '../../utils/parsePlaylistFile';
@@ -29,7 +28,7 @@ export function usePlaylistTitleActions(info: UserInfoDto | null): {
   online: TitleAction[];
 } {
   const navigate = useNavigate();
-  const isLoggedIn = useSelector(selectIsLoggedIn);
+  const isLoggedIn = useIsLoggedIn();
 
   /** Runs `action` if allowed: local playlist limit, or signed in and below the online limit */
   const guard = (online: boolean, action: () => void) => () => {

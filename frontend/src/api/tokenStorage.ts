@@ -1,6 +1,6 @@
 const TOKEN_STORAGE_KEY = 'repeater:token';
 
-/** Stored JWT, for the initial `auth` Redux state. Use the store after that */
+/** Stored JWT, for the initial `authStore` state. Use the store after that */
 export function readToken(): string | null {
   try {
     return localStorage.getItem(TOKEN_STORAGE_KEY);
@@ -9,7 +9,7 @@ export function readToken(): string | null {
   }
 }
 
-/** Called by the store whenever `auth.token` changes */
+/** Called by `store/auth.ts` whenever the token changes */
 export function writeToken(token: string | null): void {
   try {
     if (token === null) localStorage.removeItem(TOKEN_STORAGE_KEY);

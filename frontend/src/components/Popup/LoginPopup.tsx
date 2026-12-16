@@ -6,7 +6,6 @@ import {
   KTitle,
 } from 'react-uikit';
 import { CSSProperties, useState, type FormEvent } from 'react';
-import { useDispatch } from 'react-redux';
 import { authController, createAuthData } from '../../api/authController';
 import { popupClosed } from '../../store/popup';
 import { loggedIn } from '../../store/auth';
@@ -21,7 +20,6 @@ const AUTH_MODE_OPTIONS: KSelectOption<AuthMode>[] = [
 
 /** Shown with `showLoginPopup()`. Closes itself after a successful login or signup */
 export function LoginPopup() {
-  const dispatch = useDispatch();
   const [formData, setFormData] = useState(createAuthData());
   const [mode, setMode] = useState<AuthMode>('register');
   const [isLoading, setIsLoading] = useState(false);
@@ -35,8 +33,8 @@ export function LoginPopup() {
         mode === 'login'
           ? await authController.login(formData)
           : await authController.register(formData);
-      dispatch(loggedIn(token));
-      dispatch(popupClosed());
+      loggedIn(token);
+      popupClosed();
     } catch (err) {
       showErrorAlert({
         title: mode === 'login' ? 'Login failed' : 'Registration failed',

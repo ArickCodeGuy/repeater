@@ -1,33 +1,26 @@
-import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
-import { readToken } from '../api/tokenStorage';
+import { readToken, writeToken } from '../api/tokenStorage';
+import { createStore, useStore } from './createStore';
 
 export type AuthStore = {
-  /** JWT token, `null` when logged out. Written to localStorage by the listener in `store.ts` */
+  /** JWT token, `null` when logged out. Mirrored to localStorage */
   token: string | null;
 };
 
-const initialState: AuthStore = {
-  token: readToken(),
-};
+export const authStore = createStore<AuthStore>({ token: readToken() });
 
-export const authSlice = createSlice({
-  name: 'auth',
-  initialState,
-  reducers: {
-    loggedIn(store, action: PayloadAction<string>) {
-      store.token = action.payload;
-    },
-    loggedOut(store) {
-      store.token = null;
-    },
-  },
-});
+function setToken(token: string | null): void {
+  authStore.set((state) => (state.token === token ? state : { token }));
+  writeToken(token);
+}
 
-export const { loggedIn, loggedOut } = authSlice.actions;
+export function loggedIn(token: string): void {
+  setToken(token);
+}
 
-export const selectAuthToken = (store: { auth: AuthStore }) => store.auth.token;
+export function loggedOut(): void {
+  setToken(null);
+}
 
-export const selectIsLoggedIn = (store: { auth: AuthStore }) =>
-  store.auth.token !== null;
-
-export default authSlice.reducer;
+export function useIsLoggedIn(): boolean {
+  return useStore(authStore, (state) => state.token !== null);
+}

@@ -18,3 +18,22 @@ export type DeckFile = {
   description: string;
   items: { question: unknown; answer: unknown }[];
 };
+
+/** One API request; `url` is relative to the API base (`/deck/full/5`) */
+export type RequestConfig = {
+  method?: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE';
+  url: string;
+  /** Sent as JSON */
+  data?: unknown;
+  /** Added to the query string */
+  params?: Record<string, string>;
+  signal?: AbortSignal;
+};
+
+/** Minimal state container (`store/createStore.ts`) for the app-wide values: auth, alerts, popup */
+export type Store<S> = {
+  get: () => S;
+  /** Replaces the state; listeners run only when it actually changed */
+  set: (update: (state: S) => S) => void;
+  subscribe: (listener: () => void) => () => void;
+};

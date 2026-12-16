@@ -133,3 +133,7 @@
 
 - [x] Mobile go back confirmation popup
 - [x] Swipe confirmation popup
+
+## v1.0.9
+
+- [x] Smaller build: `fetch` instead of axios, small store instead of Redux, pages loaded on demand

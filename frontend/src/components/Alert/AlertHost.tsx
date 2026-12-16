@@ -1,12 +1,11 @@
 import { KAlert } from 'react-uikit';
 import { useEffect } from 'react';
-import { useDispatch, useSelector } from 'react-redux';
-import { alertClosed, selectAlerts, type Alert } from '../../store/alerts';
+import { alertClosed, useAlerts, type Alert } from '../../store/alerts';
 import './styles.scss';
 
 /** All alerts of the app, newest at the bottom. Rendered once in `App`, see `showAlert` */
 export function AlertHost() {
-  const alerts = useSelector(selectAlerts);
+  const alerts = useAlerts();
 
   return (
     <div className="AlertHost" aria-live="polite">
@@ -18,8 +17,7 @@ export function AlertHost() {
 }
 
 function AlertHostItem({ alert }: { alert: Alert }) {
-  const dispatch = useDispatch();
-  const close = () => dispatch(alertClosed(alert.id));
+  const close = () => alertClosed(alert.id);
 
   useEffect(() => {
     if (!alert.timeout) return;
