@@ -75,7 +75,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
             title="Save, shuffle the added cards randomly and play"
             onClick={() => props.onShuffleAndPlay('random')}
           >
-            Shuffle and play
+            Play
           </KButton>
           <KButton
             iconLeft="shuffle"
@@ -84,7 +84,7 @@ export function PlaylistFormActions(props: PlaylistFormActionsProps) {
             title="Save, put the least successful cards first and play"
             onClick={() => props.onShuffleAndPlay('byHardness')}
           >
-            Shuffle by hardness and play
+            Play hard first
           </KButton>
         </>
       )}

@@ -47,7 +47,7 @@ export function OnlinePlaylistList({
             },
             {
               // Least successful cards first, for this game only: the saved order stays
-              label: 'Shuffle by hardness and play',
+              label: 'Play hard first',
               icon: 'shuffle',
               onClick: () =>
                 navigate(

@@ -7,7 +7,7 @@ const VIEW_PLAYLIST: TooltipAction = {
 };
 const SHUFFLE_BY_HARDNESS: TooltipAction = {
   icon: 'shuffle',
-  text: 'Shuffle by hardness and play: the cards you miss most come first',
+  text: 'Play hard first: the cards you miss most come first',
 };
 const DOWNLOAD_PLAYLIST: TooltipAction = {
   icon: 'file-arrow-down',

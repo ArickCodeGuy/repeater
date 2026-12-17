@@ -1,7 +1,7 @@
 {
   "name": "repeater-frontend",
   "private": true,
-  "version": "1.0.9",
+  "version": "1.0.10",
   "type": "module",
   "scripts": {
     "test": "vitest",
@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@repeater/shared": "workspace:*",
-    "react-uikit": "file:../react-uikit-1.0.7.tgz",
+    "react-uikit": "file:../react-uikit-1.0.8.tgz",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-router-dom": "^7.13.0"

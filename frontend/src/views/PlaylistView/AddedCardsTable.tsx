@@ -58,19 +58,19 @@ export function AddedCardsTable({
           },
           {
             iconLeft: 'ban',
-            children: 'Move to "Deleted cards"',
+            children: 'To "Deleted cards"',
             action: groupAction(form.moveToDeleted),
           },
         ],
         actions: [
           {
             icon: 'circle-minus',
-            title: 'Remove item',
+            title: 'Remove',
             action: (row) => form.removeItems([toId(row)]),
           },
           {
             icon: 'ban',
-            title: 'Move to "Deleted cards"',
+            title: 'To "Deleted cards"',
             action: (row) => form.moveToDeleted([toId(row)]),
           },
           ...itemActions,

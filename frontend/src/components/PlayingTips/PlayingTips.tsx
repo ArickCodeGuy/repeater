@@ -3,9 +3,8 @@ export function PlayingTips() {
   return (
     <ul className="PlayingTips">
       <li>
-        Click a playlist to play its cards in random order. "Shuffle by hardness
-        and play" shows the cards you miss most first. The playlist page has
-        both too.
+        Click a playlist to play its cards in random order. "Play hard first"
+        shows the cards you miss most first. The playlist page has both too.
       </li>
       <li>
         Swipe down (or press S / ↓ / Space) to see the answer, right (D / →) if
