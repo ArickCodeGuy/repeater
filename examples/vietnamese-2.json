@@ -1,0 +1,9776 @@
+{
+  "name": "Vietnamese words 2 (vol. 11–20)",
+  "description": "Vietnamese → English, 977 words from vietvol11–20.json",
+  "items": [
+    {
+      "question": {
+        "type": "String",
+        "str": "an toàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "safety; security; safe; secure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đưa vào"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to insert; introduce; enter; to release; put out"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kiểm tra"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to control; inspect; examine; check"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiếp cận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to approach; reach; access; adjacent"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "điều hành"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to manage; function; handle; run; operate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trải qua"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to experience; undergo; go through; pass through"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kinh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "frightened; terrified; capital city; Chinese classics"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cấm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to forbid; prohibit; ban; no ~; do not ~ (on signs, etc.)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "điều trị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to treat; cure (patient); treatment"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đẹp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "beautiful; attractive; good-looking"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cơ hội"
+      },
+      "answer": {
+        "type": "String",
+        "str": "chance; occasion; opportunity; opportunistic"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thu hút"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to attract; draw; collect"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "male; to fast; oyster; study room"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tranh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "picture; painting; to compete; contend; dispute"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kiến trúc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "knowledge; learning"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phường"
+      },
+      "answer": {
+        "type": "String",
+        "str": "block; ward"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tương lai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "future"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vượt qua"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to overcome"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thống kê"
+      },
+      "answer": {
+        "type": "String",
+        "str": "statistics"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kỳ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "term; period; session; issue; number (of a periodical); strange"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chẳng hạn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "for instance; for example; namely"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đôi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "pair; couple; two"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "division (military); monk; priest"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "y tế"
+      },
+      "answer": {
+        "type": "String",
+        "str": "health service; public health; medicine; sanitation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thứ nhất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "first"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tại đây"
+      },
+      "answer": {
+        "type": "String",
+        "str": "here; in this place"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nghe"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to hear; listen; feel; obey"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quân đoàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "army corps"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiểu thuyết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "novel; fiction"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ổn định"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fixed; steady; stable; settled; stability"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhà vua"
+      },
+      "answer": {
+        "type": "String",
+        "str": "king"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "câu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "phrase; expression; sentence; to fish; go fishing"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quy mô"
+      },
+      "answer": {
+        "type": "String",
+        "str": "model; pattern; example; standard; scale"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cô ấy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "she (said of a young woman)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bị thương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be wounded; be injured"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "có lẽ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "maybe; possibly; perhaps"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngôi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "throne; [CL for for temples, graves]"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khách hàng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "customer; consumer; client; patron"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khóa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "school year; academic year; term; to lock; fasten; lock"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "bone"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hè"
+      },
+      "answer": {
+        "type": "String",
+        "str": "summer; pathway; walk; sidewalk"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vậy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "so; thus; that"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đặc trưng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "specialty; specific trait; specific"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ha"
+      },
+      "answer": {
+        "type": "String",
+        "str": "exclamation of joy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "văn học"
+      },
+      "answer": {
+        "type": "String",
+        "str": "literature"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nguyên nhân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cause; factor; reason"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sự phát triển"
+      },
+      "answer": {
+        "type": "String",
+        "str": "development; expansion; evolution"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đứng đầu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be the leader; be in charge of; be at the head of; chief; head"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thủ tướng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "premier; prime minister"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiệp hội"
+      },
+      "answer": {
+        "type": "String",
+        "str": "association"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tác động"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to put into operation; act on; influence; (have an) effect; activity"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "story; conversation; situation; issue; matter; to talk; converse; communicate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nghĩ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to think"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đề nghị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to propose; suggest; offer; proposal; suggestion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cắt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to cut; reduce; chop"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hành vi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "act; action; deed; behavior; gesture; to behave"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đạn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ball; cartridge; bullet; marble"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhận ra"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to recognize; find out; identify; realize"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xác nhận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to affirm; confirm; confess (to); determine"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bình thường"
+      },
+      "answer": {
+        "type": "String",
+        "str": "normal; ordinary; customary; normally; ordinarily"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bỏ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to leave; quit; abandon (a policy); drop; divorce; to insert; put"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhiệt đới"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tropic (torrid) zone"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chim"
+      },
+      "answer": {
+        "type": "String",
+        "str": "bird"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đảm bảo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to ensure; guarantee; vouch for"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bí mật"
+      },
+      "answer": {
+        "type": "String",
+        "str": "secret; classified; confidential; unknown; secretly; stealthily"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "căn cứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "according to; need; require; basis; base; based; to depend; be based"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phân biệt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to discriminate; discern; distinguish"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thí sinh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "applicant; candidate (academic)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chế tạo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to make; manufacture"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cái chết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "death"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "điện tử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "computer; electronic; electronics; electron"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sân vận động"
+      },
+      "answer": {
+        "type": "String",
+        "str": "stadium"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "area; region; country; climate; era; reign; government; administration; district"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "màu sắc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "color"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lưng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "back; capital; funds"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mặc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to leave alone; not care for; ignore; to wear; put on"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tám"
+      },
+      "answer": {
+        "type": "String",
+        "str": "eight"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đỉnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "incense burner; peak; top; summit; tip; crown"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cách mạng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "revolution; revolutionary"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rơi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to fall; drop; come down; slide down"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bóng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "balloon; ball; shadow; shade; light; photograph; shiny"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tài sản"
+      },
+      "answer": {
+        "type": "String",
+        "str": "property; asset"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngân hàng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "bank"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đáng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to deserve; to merit; worthy; worth"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bò"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cow; bull; ox; to crawl; creep"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mông"
+      },
+      "answer": {
+        "type": "String",
+        "str": "butt; hip; buttock; rump"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "linh mục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(Catholic) priest"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hành tinh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "planet"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giải quyết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to solve; resolve; overcome; settle; solution (to a problem)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phân loại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to classify; distribute; classification"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bảy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "seven"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "em"
+      },
+      "answer": {
+        "type": "String",
+        "str": "younger brother or sister; you (to child); I (of children)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hỏa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fire"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phân tích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to analyze; analysis"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bệnh viện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hospital; infirmary; clinic"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bên cạnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "near; next door; alongside; neighboring; adjacent; next to; beside"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "yêu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to love; be in love with"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chúa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "God; lord; master; very; extremely"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sở"
+      },
+      "answer": {
+        "type": "String",
+        "str": "office; place (of work)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thay vì"
+      },
+      "answer": {
+        "type": "String",
+        "str": "instead of; in lieu of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lý thuyết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "theory"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trở"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to return; to hamper; hinder; to turn; change"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhà xuất bản"
+      },
+      "answer": {
+        "type": "String",
+        "str": "publisher; publishing house"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kéo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pull; drag; draw; tow"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sĩ quan"
+      },
+      "answer": {
+        "type": "String",
+        "str": "officer (military)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đồng ý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to agree; consent; concur"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tống"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to drive out; drive away; expel"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xây"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to build; construct"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thánh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "holy; sacred; saint"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đề xuất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to propose; put forward (for discussion)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "màu trắng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "white"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quảng cáo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "advertisement; to advertise; propagandize"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to die; decease"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giải phóng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to release; free; liberate; deliver; emancipate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bất cứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "any (at all)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phức tạp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "complicated; complex; diverse; intricate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiết lộ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to divulge; disclose; reveal; disclosure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đăng ký"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to register"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bởi vì"
+      },
+      "answer": {
+        "type": "String",
+        "str": "because"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hổ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tiger"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đô la"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dollar"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyên nghiệp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "profession; trade; vocation; specialty; professional"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thanh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sound; noise; tone; pitch"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ca sĩ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "singer"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhẹ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "light; gentle; soft"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đe dọa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to threaten; menace; threat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "guest; customer; stranger"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đội bóng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "soccer team; football team; basketball team; volleyball"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chiều dài"
+      },
+      "answer": {
+        "type": "String",
+        "str": "length"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thua"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to lose; be defeated"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thống nhất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to unify; unite; standardize; unification; united"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trình diễn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to perform; act; present oneself; report"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quan điểm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "standpoint; viewpoint; position; point of view"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiến pháp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "constitution"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "four (in compound numbers); private; personal; capital"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tối đa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "maximum; very"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chiến lược"
+      },
+      "answer": {
+        "type": "String",
+        "str": "strategy; strategic"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khẩu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(classifier for guns)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bị bắt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be arrested; be caught; be under arrest"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lúc đó"
+      },
+      "answer": {
+        "type": "String",
+        "str": "at that moment; at that time; then"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dặm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mile"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Hà Lan"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Holland; the Netherlands; Dutch"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hơi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "a little; slightly; steam; breath; gas"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phụ thuộc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "secondary; dependent; subordinate; dependent on; accessory"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đối phương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "enemy; opponent; opposite side; opposition; opposing party; adversary"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phòng thủ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to defend; defense"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "toàn cầu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "global; worldwide"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chi tiết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "details"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhất định"
+      },
+      "answer": {
+        "type": "String",
+        "str": "certainly; definitely; to decide; determine; resolve; fix; set"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dãy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "row; line"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bảo tồn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to preserve; conserve; keep; maintain"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ocean; Yang - positive; to show off; make known; to open"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sức khỏe"
+      },
+      "answer": {
+        "type": "String",
+        "str": "strength; health"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "văn phòng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "office; cabinet"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "modern; recent; fresh; up-to-date; new"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trung"
+      },
+      "answer": {
+        "type": "String",
+        "str": "center; middle"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "loại bỏ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to eliminate; push out; reject"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bão"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hurricane; storm; typhoon; to be full after eating"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to distribute; divide"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đặc điểm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "characteristic; particular trait; special point"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bước"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to step; stride. walk"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuyền"
+      },
+      "answer": {
+        "type": "String",
+        "str": "boat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chú"
+      },
+      "answer": {
+        "type": "String",
+        "str": "uncle; father's younger brother; to note; annotate; explain"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phạm vi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "domain; sphere; field; scope; range"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiểu bang"
+      },
+      "answer": {
+        "type": "String",
+        "str": "state (in a federation, union)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "không khí"
+      },
+      "answer": {
+        "type": "String",
+        "str": "atmosphere"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tác dụng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "action; effect"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trong vòng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "within (a period of); for a period of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vườn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "garden"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "máu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "blood"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giết chết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to kill"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hội nghị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to confer; meet; convene; conference; meeting; congress"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phổ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Set to (music)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thôn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "village; town; hamlet; to swallow"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "góc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "angle; corner; position"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cai trị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to administer; govern; rule"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "huấn luyện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to train; instruct; training"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mời"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to invite; please (do sth)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "suốt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "throughout; for (a length of time); to go through"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thực phẩm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "food product; foodstuff; food"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khối lượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "volume; amount; mass; weight"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giáo phận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(Catholic) diocese"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dầu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "oil; petroleum; though; although"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Hồi Giáo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Islam"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phe"
+      },
+      "answer": {
+        "type": "String",
+        "str": "faction; side; sect; party; gang"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fairy; spirit; immortal being; first; whip; writing paper"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vẽ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "drawing; sketch; to draw; paint"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kết nối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "joint; to join; connect; link"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sẵn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be ready; prepared; have on hand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đối thủ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "rival; opponent; competitor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chăm sóc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "care; attention; supervision; to see to; look after; take care of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to appoint; send; delegate; to lift; to begin"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sức"
+      },
+      "answer": {
+        "type": "String",
+        "str": "force; strength; might; power"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "băng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ice; straight; bank; ribbon; strip; band; bandage; tape"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tập hợp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to assemble; group; gather; collect; collection"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xu hướng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tendency; inclination"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cư dân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "population; inhabitant(s); resident; residential"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "journey; trip; voyage"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gắn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be fitted with; equipped with"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hàng năm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "yearly; each; every year"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kém"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be less than; inferior; poor; lack; be missing; be short of; weak; not very"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "không quân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "air force"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "long"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to come off; come apart; dragon; imperial"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "letter; to write"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "biểu tượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to represent; stand for; symbolize; representative; emblem; symbol"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gà"
+      },
+      "answer": {
+        "type": "String",
+        "str": "chicken; cock; hen; fowl"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hỏi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to ask; inquire; question; low-rising tone"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dây"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fiber; string; wire; cord; rope"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sóng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "wave; radio wave"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vật liệu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "material(s)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nghiêm trọng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "serious; grave; critical"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lâu đài"
+      },
+      "answer": {
+        "type": "String",
+        "str": "durable; lasting; permanent; palace"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lưu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to stop; detain; keep"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "người bạn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "friend"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thiệt hại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "loss; to damage; harm; lose"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trạng thái"
+      },
+      "answer": {
+        "type": "String",
+        "str": "situation; state; circumstance(s); condition"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tổng số"
+      },
+      "answer": {
+        "type": "String",
+        "str": "total (value); entire"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chứng minh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to prove; demonstrate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hôn nhân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "marriage"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nổi bật"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to set off; stand out; bring into relief"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hàm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "function; jaw"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đối tượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "object; external thing"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lỗ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "loss (in business); hole"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khái niệm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "concept; notion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "màn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "curtain; screen; mosquito-net; [CL for scenes, acts]"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dạy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to teach (a person, a subject)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hơn nữa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "farther; moreover; more"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cải thiện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to improve; reform; raise the standard of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thiên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "thousand; partial (to); favorable; pro-(something); heaven"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thu nhập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "income; to receive; collect"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tìm cách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to try to; seek to; endeavor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bác sĩ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "medical doctor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "anh em"
+      },
+      "answer": {
+        "type": "String",
+        "str": "brothers and sisters; siblings; brothers; comrades"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kiếm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to look for; search; obtain"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tấm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "[CL for boards, signs, bolts of cloth, maps, photographs, mirrors]"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hậu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "after; behind; back; rear"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "yên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "calm; peaceful; quiet; safe; saddle; bicycle seat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đời"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dynasty; life; existence; generation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trận chiến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "battle; war; conflict"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bệnh nhân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sick person; patient"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trăm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hundred"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công viên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(public) park; (public) garden"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giao thông"
+      },
+      "answer": {
+        "type": "String",
+        "str": "transportation; communication; traffic; to communicate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "màu xanh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "blue; green"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khoảng cách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "distance; gap"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nàng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "she"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "minh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "bright; clear; oath; alliance; Ming"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đạo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "[CL for laws, decrees, edicts]; religion; Tao (of Taoism)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "envoy; ambassador; porcelain; china"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "âm thanh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sound; tone; voice"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bờ biển"
+      },
+      "answer": {
+        "type": "String",
+        "str": "seashore; seaside; seacoast"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chín"
+      },
+      "answer": {
+        "type": "String",
+        "str": "nine"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hệ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "branch; system; generation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tổng hợp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to collect; concentrate; unite; synthesize; general; universal; synthesis"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phản đối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to oppose; object; protest; opposition"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công giáo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "catholic; Catholicism"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "định cư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fixed residence; fixed home; to settle (in a place); set up one's residence"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bộ binh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "infantry; infantryman; Ministry of War"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khô"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dry"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiêu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(black) pepper; to spend (money)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cựu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "old; ancient; former"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nói chung"
+      },
+      "answer": {
+        "type": "String",
+        "str": "in general; generally speaking"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Thái Lan"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Thailand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cửa hàng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "shop; store"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dường như"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to appear; seem that; it would appear; as it seems"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thế hệ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "generation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "siêu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "very large; super-; giant; to transcend"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tinh thần"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mind; mental sense; spirit; nerve; morale; spiritual"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đóng góp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to contribute; contribution"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thoát"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to escape; flee; get out; exit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hòn đảo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "island"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phần mềm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "software"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sinh vật"
+      },
+      "answer": {
+        "type": "String",
+        "str": "living thing; living creature"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chảy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(of a liquid) to run; flow"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "không chỉ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "not just"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "con cái"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sons and daughters; children; offspring"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chỉ trích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to criticize; criticism"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sân khấu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "stage; scene"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chia sẻ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to share"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngôi nhà"
+      },
+      "answer": {
+        "type": "String",
+        "str": "house"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công chúa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "princess"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nguy cơ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "danger; peril; risk; hazard"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhảy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to dance; jump; leap; skip over"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rút"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to draw (gun); pull out; recede (crowd); withdraw"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xuân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "spring (season)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ý tưởng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "thought; idea; concept"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khẳng định"
+      },
+      "answer": {
+        "type": "String",
+        "str": "assertion; to assert; affirm"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngược lại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "contrary to; conversely; vice versa; on the other hand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trả"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pay; repay; pay back; to return; give back"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiến sĩ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "doctor (PhD)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giáo sư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "professor; (high school) teacher; bishop (Cao Dai)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tình hình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "situation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "night; evening; dark; very"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xám"
+      },
+      "answer": {
+        "type": "String",
+        "str": "gray"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ý kiến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "view; opinion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cụm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "grove; clump; tuft; bunch; group; crowd; set"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sinh sống"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to (be born and) live; make a living; earn for living"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiểu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "small; little; minor; to urinate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trả lời"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to answer; respond; reply"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "điều chỉnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "adjustment; regulation; to adjust; set"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nóng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hot; burning; anxious (to do something); hot-tempered; quick-tempered"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "u"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to swell (part of the body); swollen; (wet) nurse; dark"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mực"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cuttle-fish; ink"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "từ khi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "since"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nghĩa là"
+      },
+      "answer": {
+        "type": "String",
+        "str": "that is (to say); that means"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "con số"
+      },
+      "answer": {
+        "type": "String",
+        "str": "number; digit; figure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nguy hiểm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dangerous; risky; perilous; awkward"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phía sau"
+      },
+      "answer": {
+        "type": "String",
+        "str": "after; behind; afterwards"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tình cảm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "emotional; sentimental; sentiment; affection"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kinh nghiệm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "experience; to have experience"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cha mẹ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "parents; father and mother"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sáp nhập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to annex; incorporate; merge; integrate; merger"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuộc đời"
+      },
+      "answer": {
+        "type": "String",
+        "str": "life; existence"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "history"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trừ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to subtract; exclude; eliminate; except; to pay off; reduce"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiện tượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "phenomenon"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nổi dậy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to rise up; rebel; revolt; revolution; insurrection"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "không bao giờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "never"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "camp; to mispronounce"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khí hậu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "climate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ma"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ghost; narcotics; hemp; sesame; to rub"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cup; cupful; to split; divide; separate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cổng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "gate; entrance; port"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lễ hội"
+      },
+      "answer": {
+        "type": "String",
+        "str": "carnival; festival; festivities"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cát"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sand; lucky; happy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lúc này"
+      },
+      "answer": {
+        "type": "String",
+        "str": "at this moment; at this time; at that time; then"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "older sister; you (to young woman); your wife; Miss"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bị giết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be killed"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mọc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to grow; flourish; rise (moon, e.g.)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "săn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to hunt"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trồng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to cultivate; grow; plant"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đóng vai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to play a role; a part"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngồi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to sit; be seated"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hôm sau"
+      },
+      "answer": {
+        "type": "String",
+        "str": "the following day; the next day"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cảng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(sea) port; harbor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tình yêu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "love; passion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tính năng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "feature"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vận chuyển"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to move around transport; revolve; revolution; motion; transportation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Ai Cập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Egypt; Egyptian"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ghế"
+      },
+      "answer": {
+        "type": "String",
+        "str": "chair; post; bench seat (in a meeting, body)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ra lệnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to order; command"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giả"
+      },
+      "answer": {
+        "type": "String",
+        "str": "false; fake; counterfeit; to pay; return"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rút lui"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pull out; step back; withdraw; stand down; withdrawal"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bạc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "silver; money; unit of currency; faded; discolored; ungrateful"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngăn chặn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to hinder; block; prevent; stop"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tương đương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "equivalent; equal; correspondent; equivalent (thing)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to search; six; to record; copy; (dry) land; green"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "áo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Austria; Austrian; Austrio-; shirt; jacket; coat; tunic; gown"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "học viện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "institute"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tranh cãi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to argue; discuss; debate; dispute; discussion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhiên liệu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fuel; combustible; firing"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nổ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to explode; blow up; burst; shoot"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phái"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to send; appoint; faction; sect; sex; gender"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "điện ảnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "movie; motion picture"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thí nghiệm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "experiment"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nửa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "additional; further; more; half"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "anh ấy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "he"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to transfer; transport; carry; to concentrate on; specialize in"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to copy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuỗi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "string; series; necklace; chain"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tạo nên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to create; generate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vạn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ten thousand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đánh dấu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mark; accent; to mark; punctuate; insert; add tone marks"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khác biệt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "different"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trung đoàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "regiment"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to continue to; go on; keep on (doing something); evidence; proof"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "người đàn ông"
+      },
+      "answer": {
+        "type": "String",
+        "str": "a man; a person"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tăng lên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to increase; go up"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đáp ứng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to answer; respond; satisfy; fill a need; meet; comply with"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rượu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "alcohol; wine"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trụ sở"
+      },
+      "answer": {
+        "type": "String",
+        "str": "head office; headquarters; seat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tương ứng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "correlative; corresponding; to correspond; be similar; be comparable"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "thousand; mountains and forests"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tăng cường"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to strengthen; reinforce"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuế"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tax; duty"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vật"
+      },
+      "answer": {
+        "type": "String",
+        "str": "thing; object; creature; being; matter; body; to slam (wrestling)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiếp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to receive; to continue"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kim loại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "metal"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "e"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to fear; be afraid; be shy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giáo hội"
+      },
+      "answer": {
+        "type": "String",
+        "str": "church; congregation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nền tảng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "base; basis; foundation; (computer) platform"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "món"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dish; course; item; article; thing; sum; amount"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bằng chứng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "evidence; proof; exhibit; witness"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cải cách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to reform; renovate; reform"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "độ cao"
+      },
+      "answer": {
+        "type": "String",
+        "str": "altitude"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tính chất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "nature; property; characteristic; quality"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ở lại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to remain behind; stay (behind)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công tác"
+      },
+      "answer": {
+        "type": "String",
+        "str": "work; task; job; operation; assignment; mission; business; responsibility"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tòa án"
+      },
+      "answer": {
+        "type": "String",
+        "str": "court (of law); tribunal"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vượt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to exceed; cross; pass"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quỹ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fund(s)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xem xét"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to examine; consider; inspect"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giáo hoàng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "pope"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đồ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "scholar; disciple; thing; article; item; derogatory form of address"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "theo dõi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to follow; pursue; observe; watch; monitor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gió"
+      },
+      "answer": {
+        "type": "String",
+        "str": "wind"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "định nghĩa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to define; definition"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bậc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "step; rung; rank; level; grade; degree"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngang"
+      },
+      "answer": {
+        "type": "String",
+        "str": "across; horizontal; through; level; equal"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tức"
+      },
+      "answer": {
+        "type": "String",
+        "str": "angry; irritated; oppressed; or (also called); therefore"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công cụ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tool; object"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "office; department; piece; block; chunk"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đài"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tower; monument; radio; television station"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "couple; to apply; opposing; anti-"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "laws; rules; regulations; chapter"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dày"
+      },
+      "answer": {
+        "type": "String",
+        "str": "thick"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dân cư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "population; inhabitants"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mặt đất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "the face of the earth; ground; terrestrial"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sinh học"
+      },
+      "answer": {
+        "type": "String",
+        "str": "biology"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sinh sản"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to produce; reproduce; generate; beget"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tròn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "round; circular; full; complete"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dự kiến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "expectation; calculation; plan; forecast; prediction; to forecast; predict"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to fasten together; join"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rời khỏi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to depart; leave"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "có mặt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be present; be attending"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mũi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "nose; front; tip"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nổi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to rise; surface; become; in relief; to be able to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thúc đẩy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to push; urge; promote; speed up"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngừng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to stop (short); cease"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trình bày"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to display; present; state"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trách nhiệm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "responsibility; coverage; liability"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dải"
+      },
+      "answer": {
+        "type": "String",
+        "str": "band; range; strip; belt; ribbon"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "na"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to bring; carry"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thỏa thuận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to agree; consent; agreement; accord"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bất ngờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sudden; unexpected; unforeseen"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dựa vào"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to lean against; rely on; be based on; using"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khắc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "immediately; to carve; engrave; chisel"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "doanh thu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "income; revenue; receipts"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đội tuyển"
+      },
+      "answer": {
+        "type": "String",
+        "str": "selection; team"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hầu như"
+      },
+      "answer": {
+        "type": "String",
+        "str": "almost; almost as if; almost to the extent that"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "riêng biệt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "separate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "eye; pasture; section"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhánh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "branch; limb; bough"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thổ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "land; earth; Turkey; Turkish; to vomit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tình dục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sexual desire; sex"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phương tây"
+      },
+      "answer": {
+        "type": "String",
+        "str": "western; occidental; European"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Ả Rập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Arab; Arabia; Arabic; Arabian"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cố"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to make an effort; try (very hard); great grandfather; to pawn"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bảo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to say; order; tell (someone to do something); to insure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trạm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "station; output; resting spot"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hóa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "merchandise; goods; to change into; become -ize; -ify"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "half-breed; crossbreed; hybrid; to come; arrive; trouser cuffs"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lẫn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "and; together; with"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lạnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cold"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyển đổi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to shift; convert; conversion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bé"
+      },
+      "answer": {
+        "type": "String",
+        "str": "little; small; tiny; young (before the name of a child)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khám phá"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to discover; find out (secret, plot)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cực"
+      },
+      "answer": {
+        "type": "String",
+        "str": "extreme; utmost; very; -most; pole (of the Earth)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "axis; shaft; Axis (powers in WWII); to expel; force out"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chắc chắn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "certain; sure; firm; stable; reliable; solid"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thích hợp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to fit; suit; appropriate; suitable"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "above; superior; over; upper"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "để lại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to leave behind"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chấm dứt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to conclude; end; finish; be over; break off"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "triều đại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dynasty; reign"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lưu trữ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to save; keep; conserve; archive; retain; to live; reside; stay"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nắm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to grab; take; seize; hold; grasp; handful; fistful"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đa dạng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "diversified; diverse"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mùa đông"
+      },
+      "answer": {
+        "type": "String",
+        "str": "winter"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công dân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "citizen; citizenship"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hàng đầu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "forefront; leading; top; to surrender; give in"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mạch"
+      },
+      "answer": {
+        "type": "String",
+        "str": "circuit; pulse"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyển động"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to move; transmit; agitate; disturb"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cá thể"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Individual"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Do Thái"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Israel"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thơ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "letter; mail; poetry; verse; to be young; tender"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trống"
+      },
+      "answer": {
+        "type": "String",
+        "str": "empty; vacant; male (bird); drum"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bọn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "crew; crowd; gang; group"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "huy chương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "decoration; medal"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nói với"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to speak with; talk to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thư viện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "library"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trong khi đó"
+      },
+      "answer": {
+        "type": "String",
+        "str": "at that time; at the same time; meanwhile"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to join; connect; unite; add; link"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gen"
+      },
+      "answer": {
+        "type": "String",
+        "str": "gene"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trải"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to spread; experience; lay; stretch out"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ca"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to sing; case"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cừu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sheep"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "an ninh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "peace; health; security; safety"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hàng hóa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "goods; merchandise"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "điện thoại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "telephone"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đường sắt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "railroad; railway"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thủ đô"
+      },
+      "answer": {
+        "type": "String",
+        "str": "capital city"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhiệm kỳ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "term of office; tenure of office"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "shore; bank; fence; rim; edge; border; limit; side"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuyết phục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to convince; persuade; preach"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bánh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cake; bread; pie; pastry; wheel"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thứ tư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Wednesday; fourth"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "liên tiếp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "continuous; successive; one after another; in a row"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lên đến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to increase; go up to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đòi hỏi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to demand; require; exact; need; demanding; exacting; requirement"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhà văn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "writer"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bụng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "stomach; abdomen; waist; belly; heart"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to try; test; attempt"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tổ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "nest; only; group; team"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngoại giao"
+      },
+      "answer": {
+        "type": "String",
+        "str": "diplomatic; foreign relations; diplomacy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phân phối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to distribute; allot; allocate; distribution"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiếp xúc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "connection; relation; contact; to contact; get in touch with"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "biện pháp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "measure; action; method; means; procedure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mảnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "piece; fragment; part; scrap; [CL for furniture]"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bản đồ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "map"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hoàng hậu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "empress; queen"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lợi ích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "profitable; useful; to use; make advantage of; use; advantage; benefit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khổng lồ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "huge; giant; tremendous; colossal"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lần đầu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "the first time"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mong muốn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hope; expectation; desired; hoped for; to hope for; want; desire"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "văn bản"
+      },
+      "answer": {
+        "type": "String",
+        "str": "document; text"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hình dạng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "form; shape; description; appearance"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ảnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "image; picture; photograph; he; him"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "binh sĩ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "solider; serviceman; troops"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "không biết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to not know"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đẩy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to push; shove; to send (to)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tài năng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "talent; ability; capability; efficiency"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mặt trận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "battle; battlefront"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bản địa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "aboriginal; local; native; indigenous"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hoàng tử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "prince"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xung đột"
+      },
+      "answer": {
+        "type": "String",
+        "str": "conflict"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "way; direction; path; trail; manner; method; fashion; style; paradigm"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nâng cấp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to upgrade; upgrade; improvement"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vô cùng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "quite; exceedingly; extremely; very; without end"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to measure; survey; gauge"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kịch bản"
+      },
+      "answer": {
+        "type": "String",
+        "str": "play (theatrical); scenario"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phố"
+      },
+      "answer": {
+        "type": "String",
+        "str": "business district; downtown; street"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giúp đỡ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to help; assist"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công chúng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "the public; (in) public"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chỉ định"
+      },
+      "answer": {
+        "type": "String",
+        "str": "indication; to designate; assign; name; appoint"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phóng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to enlarge; to release; throw; launch; let fly; fling; fire"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to worship; adore; venerate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chẳng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "not"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công cộng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "public; common; collective"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trực tuyến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "online; direct line; straight line"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "y"
+      },
+      "answer": {
+        "type": "String",
+        "str": "beautiful; precious; he; him; medicine; medical doctor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ra đời"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be born; come into being; come into existence"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "không có"
+      },
+      "answer": {
+        "type": "String",
+        "str": "otherwise; or; before; there is not; without (having)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vũ trụ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "universe; world"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cạnh tranh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to contend; compete; competition"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tùy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to accompany; follow; to depend on; be up to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công khai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "open; public; publicly; in public; to publicize; make public"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thăm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to call on; visit; see"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trấn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "town; master; manage; command; overcome; bar; block up"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tốt hơn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "better"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ý nghĩa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "meaning; sense; significance; significant"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "di"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to move to leave behind; crush with feet by rubbing"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gái"
+      },
+      "answer": {
+        "type": "String",
+        "str": "female (as opposed to male)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vịnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "bay; gulf"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuộc thi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "examination; contest; competition"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ống"
+      },
+      "answer": {
+        "type": "String",
+        "str": "pipe; duct; tube"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sự thay đổi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "change"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ung thư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cancer"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vật lý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "physical; physics"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Mông Cổ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Mongolia"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "binh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "soldier; military"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quần đảo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "archipelago; islands"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cung điện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "palace"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thông minh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "intelligent; clever; smart"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xong"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to finish; end; be complete; then; after ~ ing"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bấy giờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "at that time; on that occasion; then"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thú"
+      },
+      "answer": {
+        "type": "String",
+        "str": "animal; quadruped; pleasureable; delightful; pleasure; delight"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hạt nhân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "atom; atomic; nuclear"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "La Mã"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Rome; Roman"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thôi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "just; only; to cease; stop; separate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phi công"
+      },
+      "answer": {
+        "type": "String",
+        "str": "pilot"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rắn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "snake; hard; rigid; to harden"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Sài Gòn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Saigon"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trận đánh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "battle; fight; combat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trọng lượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "weight"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đề cử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to appoint; nominate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hạm đội"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fleet"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cột"
+      },
+      "answer": {
+        "type": "String",
+        "str": "pole; column; rod; pillar; to bind; tie up"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "miệng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mouth; opening"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhà sản xuất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "producer"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "and; but (not); (finally particle) of course; sure; certainly"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giám sát"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to inspect; supervise; oversee; surveillance"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiệu ứng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "effect"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quý tộc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "aristocracy; nobility"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hâm mộ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to like; have admiration"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "như là"
+      },
+      "answer": {
+        "type": "String",
+        "str": "as if; such as"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhiệt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "heat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "điển hình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "example; pattern; typical"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hãy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "let us; be sure to; still"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kẻ thù"
+      },
+      "answer": {
+        "type": "String",
+        "str": "enemy; adversary; foe"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kính"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to (show) respect; glass; (eye)glasses"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lỗi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "error; fault; mistake"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sợi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fiber; thread; string; strand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "màu đen"
+      },
+      "answer": {
+        "type": "String",
+        "str": "black (colored)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thẳng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "straight; direct"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ở đó"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(is) there"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "statue; figure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vì thế"
+      },
+      "answer": {
+        "type": "String",
+        "str": "for that; because of that; therefore; so"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sợ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be afraid; fear"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thu thập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to collect; gather"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chợ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "market; marketplace"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kêu gọi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to appeal (to); call (up)on"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nam giới"
+      },
+      "answer": {
+        "type": "String",
+        "str": "male sex"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hợp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to suit; fit; be compatible; go together; unite"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cộng sản"
+      },
+      "answer": {
+        "type": "String",
+        "str": "communist; communism; public property"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngay lập tức"
+      },
+      "answer": {
+        "type": "String",
+        "str": "immediately; at once; right away"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngụy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fake; false; spurious"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tỏ ra"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to exhibit; express; give; show"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "địa lý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "geography"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "câu hỏi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "question; demand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lần lượt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "in turn; successively; each; respectively"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trang phục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "clothes; dress; clothing"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tín hiệu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "signal; sign"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cỡ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "size; stature; caliber; on the order of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to drink straight out of a container; to blush; be embarassed"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phân bố"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to distribute; apportion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hướng dẫn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to guide; lead; conduct; guidance; direction"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thị xã"
+      },
+      "answer": {
+        "type": "String",
+        "str": "city; town; village"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tư lệnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to command; commander"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "market; city; to see; to show; reveal; announce"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "biên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to write down; make a note (of something); to weave (basket)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "biến đổi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to change; fluctuate; vary; transform"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nông dân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "farmer; cultivator"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tập tin"
+      },
+      "answer": {
+        "type": "String",
+        "str": "file"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sửa đổi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to modify; mend; reform; correction"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đa số"
+      },
+      "answer": {
+        "type": "String",
+        "str": "majority"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bây giờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "now; at present; at the present time; right now"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "uống"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to drink; take (medicine)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "màn hình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "screen"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quanh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "around; surrounding; about; winding; crooked"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sắt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "iron"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thành tích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "achievement; accomplishment; performance; result"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giao dịch"
+      },
+      "answer": {
+        "type": "String",
+        "str": "exchange; transaction; to deal; do business; trade"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ear; mishap; accident; calamity"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bắt nguồn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to come; originate; stem"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Hy Lạp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Greece; Greek"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sáng tạo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to invent; create; creative; inventive"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thủy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "water"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vuông"
+      },
+      "answer": {
+        "type": "String",
+        "str": "square (area)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuẩn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to agree; approve; allow; standard"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phục hồi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to restore"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "so sánh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to compare; liken; comparison"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giải trí"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be entertained; relax; unwind; amuse oneself"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trang trí"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to decorate; decoration"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quỹ đạo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "orbit; trajectory"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyến bay"
+      },
+      "answer": {
+        "type": "String",
+        "str": "flight (of a plane)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thung lũng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "valley"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đi qua"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pass (through); go past"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tăng trưởng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to grow; growth"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thực"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to grow; develop; reproduce; colonize; to eat (up); true; real"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "con đực"
+      },
+      "answer": {
+        "type": "String",
+        "str": "male; he"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quyển"
+      },
+      "answer": {
+        "type": "String",
+        "str": "[CL for books]"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tựa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "preface; forward; title; headline; like; similar"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "liên lạc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "communication; contact; liaison; get in contact; connect; communicate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tây bắc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "northwest"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mèo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nghề"
+      },
+      "answer": {
+        "type": "String",
+        "str": "occupation; calling; trade; craft; profession; work"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nạn nhân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "victim"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phía trước"
+      },
+      "answer": {
+        "type": "String",
+        "str": "front; in front (of)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gia tăng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to increase; add"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuyên gia"
+      },
+      "answer": {
+        "type": "String",
+        "str": "specialist; expert"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tự động"
+      },
+      "answer": {
+        "type": "String",
+        "str": "automatic; of one's own volition"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khoa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "subject of study; specialty; classifier for exams; course"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trao"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to hand; award; give; pass"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cùng nhau"
+      },
+      "answer": {
+        "type": "String",
+        "str": "with each other; together"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiệp ước"
+      },
+      "answer": {
+        "type": "String",
+        "str": "agreement; pact; compact; treaty"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "báo chí"
+      },
+      "answer": {
+        "type": "String",
+        "str": "the press; newspapers and magazines"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kiến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to see; ant"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quá khứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "the past"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quán"
+      },
+      "answer": {
+        "type": "String",
+        "str": "inn; restaurant; shop; kiosk"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "các vị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ladies and gentlemen; you"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mỏ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mine; quarry; mouth; beak; bill; spout"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tầm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "reach; range; scope; degree; to search for"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trời"
+      },
+      "answer": {
+        "type": "String",
+        "str": "heaven; sky; area; region; sphere"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dừng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to stop; hold; halt"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "như thế"
+      },
+      "answer": {
+        "type": "String",
+        "str": "like this; like that; thus; so; such; in this way"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Hồng Kông"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Hong Kong"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mộ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "grave; tomb; to love; admire; be fond of; be a follower of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pha"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to make; prepare; brew (a beverage); phase (electric)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xô"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to rush; pour out (people); push; jostle; dash"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Đài Loan"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Taiwan"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cúp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to cut; disconnect; cut in (traffic)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mưa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to rain; rainy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tai nạn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "disaster; accident; tragedy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đền"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to compensate for; return; make up for; temple"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tường"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to know well; wall"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "favorable; agreeable; to favor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sẵn sàng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ready; prepared; willing to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kỵ binh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cavalry; horse"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhạc sĩ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "musician; composer; songwriter"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tặng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to present; give; offer; award; donate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "di tích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "trace; vestige; remain"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dựng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to set up; erect; raise; found"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tuy vậy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "however; although; nevertheless"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bắt giữ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to arrest; take hostage; prisoner"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đốm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "spot; blob"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thông"
+      },
+      "answer": {
+        "type": "String",
+        "str": "message; pine tree"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhạt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "light; faded (color); not salty enough; tasteless"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hầu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "almost; nearly; virtually; to wait upon; serve; in order to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thạch"
+      },
+      "answer": {
+        "type": "String",
+        "str": "agar; Chinese gelatin (isinglass, Japanese gelatin) isinglass"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thời đại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "age; era; time; period"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vào khoảng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "about; approximately"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đại biểu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "representative; delegate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhận thức"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to carry out; realize; execute; to know; recognize; conceive"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pháp luật"
+      },
+      "answer": {
+        "type": "String",
+        "str": "law"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngài"
+      },
+      "answer": {
+        "type": "String",
+        "str": "gentleman; lord; sir; (term of respect)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to surround; to act as; small; subtle; delicate; tiny; micro"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tây nam"
+      },
+      "answer": {
+        "type": "String",
+        "str": "southwest"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chậm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to delay; do something slowly; slow"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuộc địa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "colony"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trao đổi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to exchange; talk; converse"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đầu hàng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to surrender; submit; capitulate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lòng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "heart; spirit; feeling(s); innards; bowels; intestines"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gia"
+      },
+      "answer": {
+        "type": "String",
+        "str": "domicile; habitation; abode; to increase; add"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngay cả"
+      },
+      "answer": {
+        "type": "String",
+        "str": "even"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "yếu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "weak; feeble"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hồi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "time (when something happened); when"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phân tử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(math) numerator; molecule"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gấp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be X times more than; to fold; close; urgent; pressing"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sắp xếp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to plan; arrange (in some way)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cơ chế"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mechanism; structure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giây"
+      },
+      "answer": {
+        "type": "String",
+        "str": "second (unit of time); to sift; sieve; stained; spotted"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phim truyền hình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "television film or movie"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to report; present; show; produce; say; tell; routine"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiệu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "store; shop; sign; signal; mark; brand; trademark"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(work)sheet; piece of; sheet of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tương tác"
+      },
+      "answer": {
+        "type": "String",
+        "str": "interaction; to interact; interoperate; interconnect"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhiễm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be infected; catch; contract (an illness)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tối cao"
+      },
+      "answer": {
+        "type": "String",
+        "str": "supreme; ultimate; highest"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kỷ lục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "record (as in a world record)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nâu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "brown"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hành khách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "passenger"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sạch"
+      },
+      "answer": {
+        "type": "String",
+        "str": "clean; completely; entirely; everything"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "từ bỏ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to abandon; renounce; forsake; leave; give up; desert; get off of; renunciation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sự khác biệt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "difference"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ủy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to appoint; designate; entrust; to comfort; reassure; console"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nét"
+      },
+      "answer": {
+        "type": "String",
+        "str": "stroke; line (of pen); line; feature"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cam"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to resign oneself to; orange; sweet; pleasant"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhà hát"
+      },
+      "answer": {
+        "type": "String",
+        "str": "theater; playhouse"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tan"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to dissolve; disperse; evaporate; break up; rout; dissipate; melt; thaw"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "diễn xuất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "perform; act"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tức là"
+      },
+      "answer": {
+        "type": "String",
+        "str": "therefore; that is"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nghi ngờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to doubt; be suspicious of; suspect"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cao cấp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "high ranking; high level"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "triển khai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to deploy; open out; unfold"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đội hình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Formation; line-up"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chiến thuật"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tactic(s)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuê"
+      },
+      "answer": {
+        "type": "String",
+        "str": "rent; hire"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tính toán"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to calculate; count; figure; weigh the pros and cons"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tim"
+      },
+      "answer": {
+        "type": "String",
+        "str": "heart; to look for; search for; pursue"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khuyến khích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to encourage; stimulate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngoại trừ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "except; apart from"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sữa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "milk"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Phật Giáo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Buddhism"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nào đó"
+      },
+      "answer": {
+        "type": "String",
+        "str": "some (or other)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vận động"
+      },
+      "answer": {
+        "type": "String",
+        "str": "activity; campaign; movement; maneuver; exercise; to move; lobby"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tài trợ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to fund; finance; sponsor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lửa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fire; flame"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngăn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to prevent; hinder; to separate; divide; part; partition"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "anh hùng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hero; heroic"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khung"
+      },
+      "answer": {
+        "type": "String",
+        "str": "frame"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thanh niên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "young person; young people"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "huấn luyện viên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "training officer; trainer; instructor; drill master"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngầm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "secret; underground; tacit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phỏng vấn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "interview; to interview"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tạm thời"
+      },
+      "answer": {
+        "type": "String",
+        "str": "temporary; provisional; interim; in the meantime"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "biểu tình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to demonstrate; demonstration"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hàng không"
+      },
+      "answer": {
+        "type": "String",
+        "str": "aviation"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Trung Hoa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "China; Chinese"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chiêu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to welcome; announce; proclaim"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xuyên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pierce; cross; go through; through; across"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "much; many; multiple; multi-"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thái tử"
+      },
+      "answer": {
+        "type": "String",
+        "str": "crown prince"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bố trí"
+      },
+      "answer": {
+        "type": "String",
+        "str": "arrangement; to arrange; deploy"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "vein"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thiệt mạng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to die (violently); lose one's life"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "du khách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tourist; traveler"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vật chất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "matter; material thing; materialistic"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kim"
+      },
+      "answer": {
+        "type": "String",
+        "str": "needle; pin; metal; gold; hand (on a watch)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mấy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "how much; how many; what; how?; several; some; a few; and; with"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sửa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to fix; repair; mend; change; modify; alter"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bom"
+      },
+      "answer": {
+        "type": "String",
+        "str": "bomb; to extort; apple"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xuất phát"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to send forth; start; emit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cải tiến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to improve"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "góp phần"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to contribute; take part in; participate in"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "không hề"
+      },
+      "answer": {
+        "type": "String",
+        "str": "never"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đồi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hill"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiếm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "rare; scarce"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tâm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mind; center; heart"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ghi lại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to record"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phương"
+      },
+      "answer": {
+        "type": "String",
+        "str": "direction; distance; (cardinal) point (of the compass); method"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tứ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "four; idea; though (in literature)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giáo viên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(primary school) teacher"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(unborn) baby; child; fetus"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cảm giác"
+      },
+      "answer": {
+        "type": "String",
+        "str": "feeling; sensation; sense"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tính cách"
+      },
+      "answer": {
+        "type": "String",
+        "str": "character; nature; trait"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đốt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to light; burn; set on fire"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sắp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be about to; going to; to arrange; put in order; set; group; band"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thẻ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "badge; card"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bối cảnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "condition; state; situation; context; background; environment"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hấp dẫn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "interesting; attractive; to attract; tempt"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngực"
+      },
+      "answer": {
+        "type": "String",
+        "str": "chest; breast; bosom"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhớ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to remember; recall; miss"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đóng cửa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to close the door; shut the door"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nông thôn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "countryside; country; rural"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bài thơ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "poem"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phương diện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "aspect; respect; viewpoint"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tài nguyên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "resource"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dần dần"
+      },
+      "answer": {
+        "type": "String",
+        "str": "gradually; little by little"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngược"
+      },
+      "answer": {
+        "type": "String",
+        "str": "opposite; reverse; contrary; inverse; upstream; up-river; upside down"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tắt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be shortened; abbreviated; to turn off; extinguish; switch off"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thảo luận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to discuss; debate; talk; discussion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sưu tập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to collect; gather"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "em trai"
+      },
+      "answer": {
+        "type": "String",
+        "str": "younger brother"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "món ăn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dish; course; food"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to flow (out); leak"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trường học"
+      },
+      "answer": {
+        "type": "String",
+        "str": "school"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đợt"
+      },
+      "answer": {
+        "type": "String",
+        "str": "wave; stage"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bao vây"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to encircle; besiege; surround; blockade"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chịu trách nhiệm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to bear responsibility for; be responsible for"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sửa chữa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to repair; fix; mend; correct; update"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "yêu thích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to love; be fond of; like; desire"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trúng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to hit; to catch; win; gain"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dân sự"
+      },
+      "answer": {
+        "type": "String",
+        "str": "civilian"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xuất khẩu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to export"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "not; non-; un-; type of card game"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khách sạn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hotel"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "all the way; ending; finished; as far as; to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dự định"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to plan; expect; intention"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sống sót"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to survive"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mô"
+      },
+      "answer": {
+        "type": "String",
+        "str": "hill; mound; what; where; tissue"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tù"
+      },
+      "answer": {
+        "type": "String",
+        "str": "jail; prison; stagnant; obtuse"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cảm xúc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "feeling(s)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tuyết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to snow"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kỷ niệm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "memory; remembrance; anniversary; reminiscence; to commemorate; remember"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quảng bá"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to spread out; broadcast; campaign (for)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xác"
+      },
+      "answer": {
+        "type": "String",
+        "str": "corpse; dead body; to be exact; precise; true"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chạm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to collide; bump into"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lợi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to be profitable; advantageous; gainful; profit; gum (tissue in mouth)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "án"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sentence; judgment; verdict; altar; tall; high desk or table"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giỏi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "good; skilled; clever; capable; adept"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "non"
+      },
+      "answer": {
+        "type": "String",
+        "str": "slightly less than; just under; young; inexperienced; tender"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "biến thể"
+      },
+      "answer": {
+        "type": "String",
+        "str": "variant; allophone; allomorph"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quần thể"
+      },
+      "answer": {
+        "type": "String",
+        "str": "population"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vũ trang"
+      },
+      "answer": {
+        "type": "String",
+        "str": "armed (forces); to arm; armed (weapons); arm; weapon"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dấu hiệu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sign; index; signal; marker"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nguyên tắc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "principle; fundamental; rule"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giảng dạy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to teach; instruct"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ấn tượng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "printing; impression; imprint"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chuột"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mouse (also computer); rodent; rat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cố định"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fixed; set; stationary"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chở"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to transport; carry; convey; move"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quan chức"
+      },
+      "answer": {
+        "type": "String",
+        "str": "official; dignitary"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiểu đoàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "battalion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bức tranh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "picture; painting"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "valuable; noble; precious expensive; to esteem; value; quarter"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thả"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to release; set free; let sb out (of a car, etc.)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "áp lực"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pressure; pressure"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thừa nhận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to recognize; admit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hỗn hợp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "joint; hybrid; mix"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phép"
+      },
+      "answer": {
+        "type": "String",
+        "str": "permission; authorization"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khoản"
+      },
+      "answer": {
+        "type": "String",
+        "str": "condition; article; clause; situation; item; term"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chặn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "blocking; to block; stop"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "khôi phục"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to reconquer; restore; recover; restart; reestablish"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiềm năng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "potential; potentiality"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bố"
+      },
+      "answer": {
+        "type": "String",
+        "str": "father; chap; fellow; guy; buddy; to terrorize; to spread"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "uy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "authority; prestige"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhà khoa học"
+      },
+      "answer": {
+        "type": "String",
+        "str": "scientist"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chứng kiến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to witness; testify; see"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hy vọng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to hope"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mềm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "soft; tender; flexible"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "di cư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to migrate; emigrate; evacuate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kia"
+      },
+      "answer": {
+        "type": "String",
+        "str": "instead; other; that; those; yonder"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lợn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "pig; hog; swine; to flirt"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chấp thuận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to approve; clear; grant; allow"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đẻ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to bring forth; give birth to (child); hatch; lay"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Nam Phi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "South Africa"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bột"
+      },
+      "answer": {
+        "type": "String",
+        "str": "flower; meal; powder; cereals; suddenly"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nghìn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "thousand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to cure; treat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trò"
+      },
+      "answer": {
+        "type": "String",
+        "str": "student; trick; feat; game"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đi vào"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to go in; enter"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "liên đoàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(labor) union; federation; group; league; syndicate"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "một nửa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "one half"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "triển lãm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "exhibition; to exhibit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thế chiến"
+      },
+      "answer": {
+        "type": "String",
+        "str": "World War"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hoa hậu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "beauty queen"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thủ phủ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "capital city; metropolis"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cầm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to hold; take hold of; arrest; capture; to pawn; guitar; lute"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đăng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to insert; put in"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nặng nề"
+      },
+      "answer": {
+        "type": "String",
+        "str": "heavy; lumbering; severe"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cổ đại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "classical period; era"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "liệu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "(rhetorical question maker); to think about; reflect; foresee"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuật"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to tell; report"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thống đốc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "governor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vệ tinh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "satellite"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đổ bộ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to land; disembark; go ashore (from a boat)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thiên nhiên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "nature; natural"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuyết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to speak; explain; theory"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "địa bàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "compass; staging ground; field; ground"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiêm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to inject"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thầy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "teacher; master; father; dad"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bỏ phiếu"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to vote; cast a vote; vote; ballot"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tờ báo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "newspaper"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "liên hệ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "related; relationship to contact; relate to"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "toàn quốc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "entire nation; national; nationwide"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hợp chất"
+      },
+      "answer": {
+        "type": "String",
+        "str": "compound"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đón"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to greet; meet; welcome (on arrival); pick up"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mái"
+      },
+      "answer": {
+        "type": "String",
+        "str": "roof; (of a bird) female"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pháo đài"
+      },
+      "answer": {
+        "type": "String",
+        "str": "fort(ress); bunker"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tạm"
+      },
+      "answer": {
+        "type": "String",
+        "str": "temporary; provisional"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đời sống"
+      },
+      "answer": {
+        "type": "String",
+        "str": "life; livelihood; living"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lâu dài"
+      },
+      "answer": {
+        "type": "String",
+        "str": "long lasting; enduring"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lên ngôi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to ascend the throne"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đổ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pour; spill (out); empty"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chờ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to expect; wait for"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "có vẻ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to appear to be; seem; have the appearance of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sườn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "rib; flank; side; slope"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "muối"
+      },
+      "answer": {
+        "type": "String",
+        "str": "salt; salted; salty; to salt; pickle"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "triệu chứng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "symptom; omen; sign"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cỏ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "grass"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tranh luận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to debate; discuss"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quản trị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to administer; administration"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xô viết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "soviet"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cạnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "edge; side; beside; next to; near; to struggle; quarrel; fight; argue"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "răng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tooth"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trở lên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "and over; and above"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nâng cao"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to lift; raise; enhance"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sàn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "wooden floor"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thời trang"
+      },
+      "answer": {
+        "type": "String",
+        "str": "style; fashion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kết luận"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to conclude; end; conclusion"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hộp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "tin; can; box; case; carton"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhận thấy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to see; note; notice; observe; realize; understand"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "no"
+      },
+      "answer": {
+        "type": "String",
+        "str": "gorged; stuffed; full"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "có ý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to intend; mean; intentionally"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nhấn mạnh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to stress; emphasize; press"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bao quanh"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to surround; be surrounded by; circle; encompass"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hiển thị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to display"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "năng lực"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ability; capacity; efficiency; power"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sọc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "stripe; streak"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cú"
+      },
+      "answer": {
+        "type": "String",
+        "str": "sentence; owl; blow; shot; hit (with the knuckles)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lưu ý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to pay attention; note"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trực thuộc"
+      },
+      "answer": {
+        "type": "String",
+        "str": "a part of"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vận động viên"
+      },
+      "answer": {
+        "type": "String",
+        "str": "athlete; sportsman; sportswoman"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đại"
+      },
+      "answer": {
+        "type": "String",
+        "str": "large; big; great; very; much; period; era"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hồng"
+      },
+      "answer": {
+        "type": "String",
+        "str": "pink; rosy; persimmon"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mạng lưới"
+      },
+      "answer": {
+        "type": "String",
+        "str": "network"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiêu thụ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to consume; use up"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tâm lý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "psychology; psychological"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thiết giáp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "armor; armored"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đi theo"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to accompany; go with; follow"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ban hành"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to issue; pass (laws, etc.); publish"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "công nhân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "worker; employee; workman"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bức tường"
+      },
+      "answer": {
+        "type": "String",
+        "str": "wall"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kịch"
+      },
+      "answer": {
+        "type": "String",
+        "str": "drama; play"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thủy thủ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mariner; sailor; seaman"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bí thư"
+      },
+      "answer": {
+        "type": "String",
+        "str": "secretary; diplomat"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "biểu hiện"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to show; reveal; manifest; revelation; symbol"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sa"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to fall"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "đập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "dam; to hit; beat (also said of heart)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tướng quân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "army general; tycoon; shogun"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thuận lợi"
+      },
+      "answer": {
+        "type": "String",
+        "str": "favorable; positive; good; advantageous"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kế vị"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to succeed the throne; take over"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thời tiết"
+      },
+      "answer": {
+        "type": "String",
+        "str": "weather"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "giấy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "[CL for sheets]; paper"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ngành công nghiệp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "industrial branch"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "phối hợp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to coordinate; combine; mate; synchronization; coordination"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "củng cố"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to consolidate; unite"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pháp lý"
+      },
+      "answer": {
+        "type": "String",
+        "str": "law; legal"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ranh giới"
+      },
+      "answer": {
+        "type": "String",
+        "str": "frontier; border; limit"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tỉ lệ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ratio; proportion; percentage"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tử vong"
+      },
+      "answer": {
+        "type": "String",
+        "str": "death; fatality; to die; dead"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "xâm lược"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to invade; invasion; aggression"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cháy"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to burn"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chụp"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to spring upon and seize; to take (photographs)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nút"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cork; stopper; node; button"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tam"
+      },
+      "answer": {
+        "type": "String",
+        "str": "three"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "kích"
+      },
+      "answer": {
+        "type": "String",
+        "str": "halberd; size; measurement; to strike; attack; to criticize"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sáng lập"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to found; establish"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tải"
+      },
+      "answer": {
+        "type": "String",
+        "str": "to transport; convey; carry; manage"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tư nhân"
+      },
+      "answer": {
+        "type": "String",
+        "str": "private; particular"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vi khuẩn"
+      },
+      "answer": {
+        "type": "String",
+        "str": "bacteria; germ; virus"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "địa hình"
+      },
+      "answer": {
+        "type": "String",
+        "str": "terrain; topography"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "Bồ Đào Nha"
+      },
+      "answer": {
+        "type": "String",
+        "str": "Portugal; Portuguese"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "thập kỷ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "decade"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chu kỳ"
+      },
+      "answer": {
+        "type": "String",
+        "str": "cycle; period"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "toán học"
+      },
+      "answer": {
+        "type": "String",
+        "str": "mathematics"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10006 @@
+{
+  "name": "Spanish words A2–B1",
+  "description": "Spanish → Russian, 1000 words and phrases of A2–B1 level by topic: home, food, city and travel, money, clothes, body and health, work and study, feelings, nature, leisure, verbs, adjectives, connectors, society, family. Phonetics: Spain standard, IPA",
+  "items": [
+    {
+      "question": {
+        "type": "String",
+        "str": "alquiler\n[alkiˈleɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "аренда; квартплата"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alquilar\n[alkiˈlaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "снимать; арендовать; сдавать в аренду"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "inquilino\n[inkiˈlino]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "жилец; квартиросъёмщик"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vecino\n[beˈθino]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сосед; соседский"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vecindario\n[beθinˈdaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "район; округа; соседи"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "barrio\n[ˈbarjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "район; квартал"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "edificio\n[ediˈfiθjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "здание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "piso\n[ˈpiso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "квартира; этаж"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "planta\n[ˈplanta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "этаж; растение; завод"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ascensor\n[asθenˈsoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лифт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "escalera\n[eskaˈleɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лестница"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pasillo\n[paˈsiʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "коридор"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "techo\n[ˈtetʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "потолок; крыша"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sótano\n[ˈsotano]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подвал"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "llave\n[ˈʝabe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ключ; кран"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cerradura\n[θeraˈduɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "замок (дверной)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "timbre\n[ˈtimbɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "звонок (дверной); марка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mueble\n[ˈmweble]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предмет мебели"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "armario\n[aɾˈmaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шкаф"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estantería\n[estanteˈɾia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стеллаж; книжная полка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estante\n[esˈtante]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cajón\n[kaˈxon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ящик (выдвижной)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sillón\n[siˈʝon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кресло"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alfombra\n[alˈfombɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ковёр"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cortina\n[koɾˈtina]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "занавеска; штора"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "espejo\n[esˈpexo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зеркало"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "almohada\n[almoˈada]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подушка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "manta\n[ˈmanta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "одеяло; плед"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sábana\n[ˈsabana]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "простыня"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "toalla\n[toˈaʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полотенце"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "grifo\n[ˈɡɾifo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кран (водопроводный)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ducha\n[ˈdutʃa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "душ"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bañera\n[baˈɲeɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ванна"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lavabo\n[laˈbabo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "раковина; туалет"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fregadero\n[fɾeɡaˈdeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кухонная мойка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nevera\n[neˈbeɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "холодильник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "congelador\n[konxelaˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "морозилка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "horno\n[ˈoɾno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "духовка; печь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lavadora\n[labaˈdoɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стиральная машина"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lavavajillas\n[lababaˈxiʝas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "посудомоечная машина"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aspiradora\n[aspiɾaˈdoɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пылесос"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enchufe\n[enˈtʃufe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "розетка; блат; связи"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bombilla\n[bomˈbiʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лампочка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "calefacción\n[kalefakˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отопление"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aire acondicionado\n[ˈajɾe akondiθjoˈnado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кондиционер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "basura\n[baˈsuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мусор"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reciclar\n[reθiˈklaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перерабатывать; сдавать в переработку"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "limpiar\n[limˈpjaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "убирать; чистить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "barrer\n[baˈreɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подметать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fregar\n[fɾeˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мыть (посуду, пол)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "planchar\n[planˈtʃaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гладить (утюгом)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "plancha\n[ˈplantʃa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "утюг; гриль"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tender\n[tenˈdeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "развешивать (бельё); иметь склонность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "doblar\n[doˈblaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "складывать; сгибать; поворачивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "colgar\n[kolˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вешать; класть трубку"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ordenar\n[oɾdeˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прибирать; упорядочивать; приказывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desordenado\n[desoɾdeˈnado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "неубранный; беспорядочный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mudarse\n[muˈdaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "переезжать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mudanza\n[muˈdanθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "переезд"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reformar\n[refoɾˈmaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ремонтировать; реформировать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reforma\n[reˈfoɾma]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ремонт; реформа"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hogar\n[oˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "дом; домашний очаг"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dueño\n[ˈdweɲo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хозяин; владелец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "compartir\n[kompaɾˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "делиться; делить; совместно пользоваться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alimento\n[aliˈmento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "продукт питания; пища"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alimentación\n[alimentaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "питание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "receta\n[reˈθeta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рецепт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sabor\n[saˈboɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вкус"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sabroso\n[saˈbɾoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вкусный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "delicioso\n[deliˈθjoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "восхитительный; очень вкусный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "picante\n[piˈkante]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "острый (о еде)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "salado\n[saˈlado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "солёный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dulce\n[ˈdulθe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сладкий; сладость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "amargo\n[aˈmaɾɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "горький"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ácido\n[ˈaθido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кислый; кислота"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "crudo\n[ˈkɾudo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сырой; неприготовленный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hervir\n[eɾˈbiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кипятить; варить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "freír\n[fɾeˈiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "жарить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "asar\n[aˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "запекать; жарить на огне"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hornear\n[oɾneˈaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "печь; запекать в духовке"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cocer\n[koˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "варить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mezclar\n[meθˈklaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "смешивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cortar\n[koɾˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "резать; стричь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pelar\n[peˈlaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чистить (от кожуры)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "añadir\n[aɲaˈdiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "добавлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "probar\n[pɾoˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пробовать; доказывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "olla\n[ˈoʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кастрюля"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sartén\n[saɾˈten]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сковорода"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lata\n[ˈlata]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "консервная банка; жестянка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bote\n[ˈbote]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "банка; лодка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "paquete\n[paˈkete]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пакет; посылка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "harina\n[aˈɾina]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мука"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aceite\n[aˈθejte]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "масло (растительное)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mantequilla\n[manteˈkiʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сливочное масло"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vinagre\n[biˈnaɡɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "уксус"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pimienta\n[piˈmjenta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перец (специя)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ajo\n[ˈaxo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чеснок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "zanahoria\n[θanaˈoɾja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "морковь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lechuga\n[leˈtʃuɡa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "салат-латук"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "judías\n[xuˈdias]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "фасоль"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sandía\n[sanˈdia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "арбуз"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "marisco\n[maˈɾisko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "морепродукты"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "salchicha\n[salˈtʃitʃa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сосиска"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "jamón\n[xaˈmon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ветчина; хамон"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "embutido\n[embuˈtido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "колбасные изделия"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "filete\n[fiˈlete]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "филе; бифштекс"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bocadillo\n[bokaˈdiʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бутерброд (из багета)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pastel\n[pasˈtel]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "торт; пирожное"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "galleta\n[ɡaˈʝeta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "печенье"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "merienda\n[meˈɾjenda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полдник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aperitivo\n[apeɾiˈtibo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "закуска; аперитив"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ración\n[raˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "порция"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "propina\n[pɾoˈpina]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чаевые"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reservar\n[reseɾˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бронировать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reserva\n[reˈseɾba]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бронь; бронирование; запас"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hambre\n[ˈambɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "голод"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ayuntamiento\n[aʝuntaˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мэрия; городской совет"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "plaza\n[ˈplaθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "площадь; место"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "avenida\n[abeˈnida]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "проспект"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cruce\n[ˈkɾuθe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перекрёсток"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "esquina\n[esˈkina]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "угол (улицы)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "semáforo\n[seˈmafoɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "светофор"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acera\n[aˈθeɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тротуар"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "paso de peatones\n[ˈpaso de peaˈtones]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пешеходный переход"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "peatón\n[peaˈton]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пешеход"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "atasco\n[aˈtasko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пробка (на дороге)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aparcar\n[apaɾˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "парковать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aparcamiento\n[apaɾkaˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "парковка; стоянка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gasolinera\n[ɡasoliˈneɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "автозаправка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "carretera\n[kareˈteɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шоссе; дорога"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "autopista\n[awtoˈpista]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "автомагистраль"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "camino\n[kaˈmino]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "дорога; путь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "puente\n[ˈpwente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мост"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "señal\n[seˈɲal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "знак; сигнал"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dirección\n[diɾekˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "адрес; направление; руководство"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "afueras\n[aˈfweɾas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "окрестности; пригород"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "centro comercial\n[ˈθentɾo komeɾˈθjal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "торговый центр"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "comisaría\n[komisaˈɾia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полицейский участок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "farmacia\n[faɾˈmaθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "аптека"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "correos\n[koˈreos]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "почта"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "buzón\n[buˈθon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "почтовый ящик"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sello\n[ˈseʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "марка; печать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "taquilla\n[taˈkiʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "касса (билетная)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "andén\n[anˈden]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перрон; платформа"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vía\n[ˈbia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "путь; полотно (ж/д)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "línea\n[ˈlinea]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "линия; маршрут"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trayecto\n[tɾaˈʝekto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "путь; маршрут; поездка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "viajero\n[bjaˈxeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "путешественник; пассажир"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pasajero\n[pasaˈxeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пассажир; временный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "equipaje\n[ekiˈpaxe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "багаж"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mochila\n[moˈtʃila]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рюкзак"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "facturar\n[faktuˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сдавать в багаж; выставлять счёт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "embarcar\n[embaɾˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "садиться (на самолёт, корабль)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vuelo\n[ˈbwelo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полёт; рейс"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "despegar\n[despeˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "взлетать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aterrizar\n[ateriˈθaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "приземляться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "retraso\n[reˈtɾaso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "опоздание; задержка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "puntual\n[punˈtwal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пунктуальный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "destino\n[desˈtino]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пункт назначения; судьба"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "llegada\n[ʝeˈɡada]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прибытие"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "salida\n[saˈlida]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выход; отправление"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ida y vuelta\n[ˈida i ˈbwelta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "туда и обратно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aduana\n[aˈdwana]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "таможня"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "frontera\n[fɾonˈteɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "граница"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "extranjero\n[ekstɾanˈxeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "иностранец; иностранный; заграница"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alojamiento\n[aloxaˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "жильё; размещение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "albergue\n[alˈbeɾɡe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хостел; приют"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recepción\n[reθepˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "приёмная; ресепшен; приём"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "guía\n[ˈɡia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гид; путеводитель"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "excursión\n[ekskuɾˈsjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "экскурсия; поездка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recorrer\n[rekoˈreɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "объезжать; обходить; проезжать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "castillo\n[kasˈtiʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "замок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "paisaje\n[pajˈsaxe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пейзаж"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "costa\n[ˈkosta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "побережье"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "orilla\n[oˈɾiʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "берег"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tienda de campaña\n[ˈtjenda de kamˈpaɲa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "палатка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recuerdo\n[reˈkweɾdo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сувенир; воспоминание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "perderse\n[peɾˈdeɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "заблудиться; пропускать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "camión\n[kaˈmjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "грузовик"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "conducir\n[konduˈθiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "водить (машину); вести"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "conductor\n[kondukˈtoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "водитель"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "carné de conducir\n[kaɾˈne de konduˈθiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "водительские права"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "multa\n[ˈmulta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "штраф"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "choque\n[ˈtʃoke]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "столкновение; шок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rueda\n[ˈrweda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "колесо"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "volante\n[boˈlante]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "руль"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "freno\n[ˈfɾeno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тормоз"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "frenar\n[fɾeˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тормозить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "adelantar\n[adelanˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обгонять; переводить вперёд; ускорять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "girar\n[xiˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "поворачивать; вращаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cruzar\n[kɾuˈθaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пересекать; переходить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alejarse\n[aleˈxaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "удаляться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acercarse\n[aθeɾˈkaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "приближаться; подходить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dependiente\n[depenˈdjente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "продавец; зависимый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "caja\n[ˈkaxa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "касса; коробка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cola\n[ˈkola]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "очередь; хвост"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gratis\n[ˈɡɾatis]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бесплатно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "oferta\n[oˈfeɾta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предложение; скидка; акция"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rebajas\n[reˈbaxas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "распродажа"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "descuento\n[desˈkwento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скидка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ganga\n[ˈɡanɡa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выгодная покупка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "probador\n[pɾobaˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "примерочная"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "talla\n[ˈtaʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "размер (одежды)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "devolver\n[debolˈbeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "возвращать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cambiar\n[kamˈbjaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "менять; обменивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recibo\n[reˈθibo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чек; квитанция"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "factura\n[fakˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "счёт-фактура; счёт (за услуги)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "en efectivo\n[en efekˈtibo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "наличными"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cartera\n[kaɾˈteɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бумажник; портфель"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "moneda\n[moˈneda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "монета; валюта"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cambio\n[ˈkambjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сдача; обмен; изменение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gastar\n[ɡasˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тратить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gasto\n[ˈɡasto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "расход; трата"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ahorrar\n[aoˈraɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "копить; экономить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ahorro\n[aˈoro]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сбережения; экономия"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "deuda\n[ˈdewda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "долг"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "préstamo\n[ˈpɾestamo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "заём; кредит"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prestar\n[pɾesˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "давать взаймы; одалживать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pedir prestado\n[peˈdiɾ pɾesˈtado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "брать взаймы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ingresar\n[inɡɾeˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вносить (деньги); поступать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "transferencia\n[tɾansfeˈɾenθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перевод (денежный)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sueldo\n[ˈsweldo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зарплата"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "salario\n[saˈlaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зарплата; заработная плата"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "impuesto\n[imˈpwesto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "налог"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "coste\n[ˈkoste]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стоимость; цена"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "valer\n[baˈleɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стоить; иметь ценность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "merecer la pena\n[meɾeˈθeɾ la ˈpena]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стоить того"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prenda\n[ˈpɾenda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предмет одежды"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "abrigo\n[aˈbɾiɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пальто"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "chaqueta\n[tʃaˈketa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "куртка; пиджак"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cazadora\n[kaθaˈdoɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "куртка (короткая)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "jersey\n[xeɾˈsej]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "свитер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "blusa\n[ˈblusa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "блузка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vaqueros\n[baˈkeɾos]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "джинсы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "traje\n[ˈtɾaxe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "костюм"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bañador\n[baɲaˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "купальник; плавки"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "calcetines\n[kalθeˈtines]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "носки"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ropa interior\n[ˈropa inteˈɾjoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "нижнее бельё"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "zapatillas\n[θapaˈtiʝas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кроссовки; тапочки"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "botas\n[ˈbotas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сапоги; ботинки"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bufanda\n[buˈfanda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шарф"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "guantes\n[ˈɡwantes]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перчатки"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gorro\n[ˈɡoro]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шапка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cinturón\n[θintuˈɾon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ремень; пояс"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "corbata\n[koɾˈbata]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "галстук"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bolso\n[ˈbolso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сумка (женская)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "paraguas\n[paˈɾaɡwas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зонт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gafas de sol\n[ˈɡafas de sol]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "солнцезащитные очки"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "anillo\n[aˈniʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кольцо"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "algodón\n[alɡoˈdon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хлопок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lana\n[ˈlana]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шерсть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuero\n[ˈkweɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кожа (материал)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "liso\n[ˈliso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гладкий; однотонный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estrecho\n[esˈtɾetʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "узкий; тесный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ancho\n[ˈantʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "широкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ajustado\n[axusˈtado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "облегающий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cómodo\n[ˈkomodo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "удобный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "de moda\n[de ˈmoda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "модный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pasado de moda\n[paˈsado de ˈmoda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "старомодный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ponerse\n[poˈneɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "надевать; становиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quitarse\n[kiˈtaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "снимать (одежду)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vestirse\n[besˈtiɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "одеваться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "probarse\n[pɾoˈbaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "примерять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quedar bien\n[keˈdaɾ bjen]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подходить; быть к лицу"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aspecto\n[asˈpekto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "внешность; вид; аспект"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "apariencia\n[apaˈɾjenθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "внешность; внешний вид"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estatura\n[estaˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рост"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "delgado\n[delˈɡado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "худой; стройный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gordo\n[ˈɡoɾdo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "толстый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "calvo\n[ˈkalbo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лысый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rizado\n[riˈθado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кудрявый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "barba\n[ˈbaɾba]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "борода"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bigote\n[biˈɡote]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "усы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "arruga\n[aˈruɡa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "морщина"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "peinarse\n[pejˈnaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "причёсываться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "peinado\n[pejˈnado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "причёска"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "maquillaje\n[makiˈʝaxe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "макияж"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "guapo\n[ˈɡwapo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "красивый; симпатичный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "feo\n[ˈfeo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "некрасивый; уродливый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "parecerse\n[paɾeˈθeɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "быть похожим"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "frente\n[ˈfɾente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лоб; фронт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "labio\n[ˈlabjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "губа"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lengua\n[ˈlenɡwa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "язык"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "garganta\n[ɡaɾˈɡanta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "горло"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuello\n[ˈkweʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шея; воротник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hombro\n[ˈombɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "плечо"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "espalda\n[esˈpalda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спина"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pecho\n[ˈpetʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "грудь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estómago\n[esˈtomaɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "желудок; живот"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cintura\n[θinˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "талия"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "codo\n[ˈkodo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "локоть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "muñeca\n[muˈɲeka]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "запястье; кукла"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "uña\n[ˈuɲa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ноготь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rodilla\n[roˈdiʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "колено"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "piel\n[pjel]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кожа"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hueso\n[ˈweso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sangre\n[ˈsanɡɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кровь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "corazón\n[koɾaˈθon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сердце"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "músculo\n[ˈmuskulo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мышца"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "salud\n[saˈlud]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "здоровье"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sano\n[ˈsano]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "здоровый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enfermedad\n[enfeɾmeˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "болезнь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enfermero\n[enfeɾˈmeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "медбрат; медсестра"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "doler\n[doˈleɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "болеть (о части тела)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fiebre\n[ˈfjebɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "температура; жар"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tos\n[tos]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кашель"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "toser\n[toˈseɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кашлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "resfriado\n[resˈfɾjado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "простуда; простуженный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gripe\n[ˈɡɾipe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "грипп"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "herida\n[eˈɾida]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рана"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "herido\n[eˈɾido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "раненый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sangrar\n[sanˈɡɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кровоточить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "romperse\n[romˈpeɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ломаться; сломать (себе)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "torcerse\n[toɾˈθeɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подвернуть; вывихнуть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mareado\n[maɾeˈado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чувствующий головокружение; укачанный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "marearse\n[maɾeˈaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кружиться (о голове); укачивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vomitar\n[bomiˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рвать; тошнить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cansancio\n[kanˈsanθjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "усталость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "agotado\n[aɡoˈtado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "измотанный; распроданный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "débil\n[ˈdebil]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "слабый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fuerte\n[ˈfweɾte]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сильный; громкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "receta médica\n[reˈθeta ˈmedika]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рецепт (врача)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pastilla\n[pasˈtiʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "таблетка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "venda\n[ˈbenda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бинт; повязка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vacuna\n[baˈkuna]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вакцина; прививка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "consulta\n[konˈsulta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "приём (у врача); консультация"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cita\n[ˈθita]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "встреча; запись (к врачу); цитата"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "urgencias\n[uɾˈxenθjas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отделение неотложной помощи"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "curar\n[kuˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лечить; вылечивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "curarse\n[kuˈɾaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выздоравливать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tratamiento\n[tɾataˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лечение; обращение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "adelgazar\n[adelɡaˈθaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "худеть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "engordar\n[enɡoɾˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "толстеть; полнеть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "descansar\n[deskanˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отдыхать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "respirar\n[respiˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "дышать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sudar\n[suˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "потеть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "embarazada\n[embaɾaˈθada]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "беременная"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "seguro médico\n[seˈɡuɾo ˈmediko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "медицинская страховка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "empleo\n[emˈpleo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "работа; занятость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desempleo\n[desemˈpleo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "безработица"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "parado\n[paˈɾado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "безработный; остановленный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "empresa\n[emˈpɾesa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "компания; предприятие"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "empleado\n[empleˈado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "служащий; сотрудник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "compañero\n[kompaˈɲeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "коллега; товарищ; одноклассник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "puesto\n[ˈpwesto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "должность; место; ларёк"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cargo\n[ˈkaɾɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "должность; обязанность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "despacho\n[desˈpatʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кабинет"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reunión\n[rewˈnjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "собрание; совещание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entrevista\n[entɾeˈbista]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "собеседование; интервью"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "currículum\n[kuˈrikulum]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "резюме"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "contratar\n[kontɾaˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "нанимать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "despedir\n[despeˈdiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "увольнять; провожать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "despedirse\n[despeˈdiɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прощаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dimitir\n[dimiˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "уходить в отставку"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "jubilarse\n[xubiˈlaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выходить на пенсию"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "jubilado\n[xubiˈlado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пенсионер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pensión\n[penˈsjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пенсия; пансион"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "horario\n[oˈɾaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "расписание; рабочие часы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "jornada\n[xoɾˈnada]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рабочий день; день"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "turno\n[ˈtuɾno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "смена; очередь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "horas extra\n[ˈoɾas ˈekstɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сверхурочные"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vacante\n[baˈkante]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вакансия; свободный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "experiencia\n[ekspeˈɾjenθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "опыт; переживание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "formación\n[foɾmaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обучение; подготовка; образование"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "título\n[ˈtitulo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "диплом; название; заголовок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "carrera\n[kaˈreɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "карьера; учёба (в вузе); гонка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prácticas\n[ˈpɾaktikas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стажировка; практика"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "becario\n[beˈkaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стажёр; стипендиат"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "beca\n[ˈbeka]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стипендия"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sindicato\n[sindiˈkato]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "профсоюз"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "huelga\n[ˈwelɡa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "забастовка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "negocio\n[neˈɡoθjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бизнес; дело"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fábrica\n[ˈfabɾika]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "фабрика; завод"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "obrero\n[oˈbɾeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рабочий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "abogado\n[aboˈɡado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "адвокат; юрист"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "juez\n[xweθ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "судья"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "periodista\n[peɾjoˈdista]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "журналист"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bombero\n[bomˈbeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пожарный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fontanero\n[fontaˈneɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сантехник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "peluquero\n[peluˈkeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "парикмахер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cartero\n[kaɾˈteɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "почтальон"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "funcionario\n[funθjoˈnaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "госслужащий; чиновник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "autónomo\n[awˈtonomo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "самозанятый; автономный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ganarse la vida\n[ɡaˈnaɾse la ˈbida]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зарабатывать на жизнь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tarea\n[taˈɾea]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "задача; задание; домашнее задание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "encargarse\n[enkaɾˈɡaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "заниматься; отвечать (за что-то)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "plazo\n[ˈplaθo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "срок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "informe\n[inˈfoɾme]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "доклад; отчёт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "éxito\n[ˈeksito]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "успех"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fracaso\n[fɾaˈkaso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "провал; неудача"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fracasar\n[fɾakaˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "потерпеть неудачу"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "esfuerzo\n[esˈfweɾθo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "усилие"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lograr\n[loˈɡɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "добиваться; достигать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "conseguir\n[konseˈɡiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "получать; добиваться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "facultad\n[fakulˈtad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "факультет; способность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "asignatura\n[asiɡnaˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предмет (учебный)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "matrícula\n[maˈtɾikula]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зачисление; запись; номерной знак"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "matricularse\n[matɾikuˈlaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "записываться; поступать (на курс)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aprobar\n[apɾoˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сдать (экзамен); одобрять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "suspender\n[suspenˈdeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "провалить (экзамен); приостанавливать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nota\n[ˈnota]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "оценка; заметка; нота"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prueba\n[ˈpɾweba]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "проверка; тест; доказательство"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ejercicio\n[exeɾˈθiθjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "упражнение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "deberes\n[deˈbeɾes]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "домашнее задание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "apuntes\n[aˈpuntes]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "конспект"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "apuntar\n[apunˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "записывать; указывать; целиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "apuntarse\n[apunˈtaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "записываться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "asistir\n[asisˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "посещать; присутствовать; помогать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "maestro\n[maˈestɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "учитель (начальной школы); мастер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aula\n[ˈawla]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "аудитория; класс"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pizarra\n[piˈθara]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "доска (школьная)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "traducir\n[tɾaduˈθiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "переводить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "traducción\n[tɾadukˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перевод"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "significar\n[siɡnifiˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "означать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "significado\n[siɡnifiˈkado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "значение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "repasar\n[repaˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "повторять (материал); просматривать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "memorizar\n[memoɾiˈθaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "запоминать; заучивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "conocimiento\n[konoθiˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "знание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enseñar\n[enseˈɲaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "учить; преподавать; показывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "investigar\n[inbestiˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "исследовать; расследовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "investigación\n[inbestiɡaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "исследование; расследование"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sentimiento\n[sentiˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чувство"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "emoción\n[emoˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "эмоция; волнение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alegría\n[aleˈɡɾia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "радость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tristeza\n[tɾisˈteθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "грусть; печаль"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "miedo\n[ˈmjedo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "страх"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "susto\n[ˈsusto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "испуг"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "asustarse\n[asusˈtaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пугаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vergüenza\n[beɾˈɡwenθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стыд; смущение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "celos\n[ˈθelos]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ревность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "envidia\n[enˈbidja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зависть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "orgullo\n[oɾˈɡuʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гордость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "orgulloso\n[oɾɡuˈʝoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гордый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enfado\n[enˈfado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "злость; раздражение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enfadarse\n[enfaˈdaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сердиться; злиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enfadado\n[enfaˈdado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сердитый; рассерженный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ilusión\n[iluˈsjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мечта; радостное ожидание; иллюзия"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ilusionado\n[ilusjoˈnado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полный радостных надежд; воодушевлённый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "esperanza\n[espeˈɾanθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "надежда"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nervioso\n[neɾˈbjoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "нервный; взволнованный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "preocupado\n[pɾeokuˈpado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обеспокоенный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "preocuparse\n[pɾeokuˈpaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "беспокоиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tranquilo\n[tɾanˈkilo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спокойный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "relajado\n[relaˈxado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "расслабленный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aburrido\n[abuˈrido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скучный; скучающий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aburrirse\n[abuˈriɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скучать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "harto\n[ˈaɾto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сытый по горло"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sorprendido\n[soɾpɾenˈdido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "удивлённый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sorpresa\n[soɾˈpɾesa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сюрприз; удивление"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "decepcionado\n[deθepθjoˈnado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "разочарованный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "decepción\n[deθepˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "разочарование"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "satisfecho\n[satisˈfetʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "довольный; удовлетворённый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "agradecido\n[aɡɾadeˈθido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "благодарный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "agradecer\n[aɡɾadeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "благодарить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "felicidad\n[feliθiˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "счастье"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alegre\n[aˈleɡɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "весёлый; радостный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "solitario\n[soliˈtaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "одинокий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "soledad\n[soleˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "одиночество"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "echar de menos\n[eˈtʃaɾ de ˈmenos]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скучать (по кому-то)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "extrañar\n[ekstɾaˈɲaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скучать (по кому-то); удивлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "odiar\n[oˈdjaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ненавидеть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "odio\n[ˈodjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ненависть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enamorarse\n[enamoˈɾaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "влюбляться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enamorado\n[enamoˈɾado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "влюблённый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cariño\n[kaˈɾiɲo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "нежность; любовь; дорогой (обращение)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cariñoso\n[kaɾiˈɲoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ласковый; нежный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "amable\n[aˈmable]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "любезный; добрый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "antipático\n[antiˈpatiko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "неприятный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "educado\n[eduˈkado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вежливый; воспитанный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "maleducado\n[maleduˈkado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "невоспитанный; грубый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "generoso\n[xeneˈɾoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "щедрый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tacaño\n[taˈkaɲo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скупой; жадный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trabajador\n[tɾabaxaˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "трудолюбивый; работник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vago\n[ˈbaɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ленивый; лентяй"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "listo\n[ˈlisto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "умный; готовый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tonto\n[ˈtonto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "глупый; дурак"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mentiroso\n[mentiˈɾoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лживый; лжец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "honrado\n[onˈrado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "честный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tímido\n[ˈtimido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "застенчивый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "serio\n[ˈseɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "серьёзный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gracioso\n[ɡɾaˈθjoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "смешной; забавный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "paciencia\n[paˈθjenθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "терпение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "impaciente\n[impaˈθjente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "нетерпеливый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "responsable\n[responˈsable]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ответственный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "valiente\n[baˈljente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "смелый; храбрый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cobarde\n[koˈbaɾde]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "трусливый; трус"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "celoso\n[θeˈloso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ревнивый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "terco\n[ˈteɾko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "упрямый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "carácter\n[kaˈɾakteɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "характер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "humor\n[uˈmoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "юмор; настроение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "naturaleza\n[natuɾaˈleθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "природа"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "medio ambiente\n[ˈmedjo amˈbjente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "окружающая среда"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "contaminación\n[kontaminaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "загрязнение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "contaminar\n[kontamiˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "загрязнять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "clima\n[ˈklima]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "климат"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "temperatura\n[tempeɾaˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "температура"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "grado\n[ˈɡɾado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "градус; степень"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "húmedo\n[ˈumedo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "влажный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "seco\n[ˈseko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сухой"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nublado\n[nuˈblado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "облачный; пасмурный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nube\n[ˈnube]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "облако"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "niebla\n[ˈnjebla]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "туман"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "llover\n[ʝoˈbeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "идти (о дожде)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nevar\n[neˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "идти (о снеге)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tormenta\n[toɾˈmenta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гроза; буря"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "trueno\n[ˈtɾweno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гром"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "relámpago\n[reˈlampaɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "молния"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "viento\n[ˈbjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ветер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sombra\n[ˈsombɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тень"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estrella\n[esˈtɾeʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "звезда"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "luna\n[ˈluna]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "луна"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "amanecer\n[amaneˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рассвет; светать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "atardecer\n[ataɾdeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "закат; вечер; вечереть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "anochecer\n[anotʃeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "темнеть; сумерки"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sierra\n[ˈsjera]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "горный хребет; пила"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "colina\n[koˈlina]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "холм"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "valle\n[ˈbaʝe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "долина"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bosque\n[ˈboske]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лес"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "selva\n[ˈselba]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "джунгли"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desierto\n[deˈsjeɾto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пустыня; пустынный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lago\n[ˈlaɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "озеро"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "océano\n[oˈθeano]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "океан"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ola\n[ˈola]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "волна"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "arena\n[aˈɾena]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "песок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "roca\n[ˈroka]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скала"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "piedra\n[ˈpjedɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "камень"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cueva\n[ˈkweba]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пещера"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "campo\n[ˈkampo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "поле; деревня; сельская местность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tierra\n[ˈtjera]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "земля"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hierba\n[ˈʝeɾba]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "трава"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "hoja\n[ˈoxa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лист"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "rama\n[ˈrama]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ветка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "raíz\n[raˈiθ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "корень"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "semilla\n[seˈmiʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "семя"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cultivar\n[kultiˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выращивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cosecha\n[koˈsetʃa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "урожай"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "granja\n[ˈɡɾanxa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ферма"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "agricultor\n[aɡɾikulˈtoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "фермер; земледелец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mascota\n[masˈkota]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "домашний питомец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "oveja\n[oˈbexa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "овца"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "conejo\n[koˈnexo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кролик"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ratón\n[raˈton]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мышь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "serpiente\n[seɾˈpjente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "змея"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mosca\n[ˈmoska]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "муха"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "abeja\n[aˈbexa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пчела"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "araña\n[aˈɾaɲa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "паук"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "especie\n[esˈpeθje]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вид (биологический); сорт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "proteger\n[pɾoteˈxeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "защищать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "peligro\n[peˈliɡɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "опасность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "peligroso\n[peliˈɡɾoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "опасный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "incendio\n[inˈθendjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пожар"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "inundación\n[inundaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "наводнение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "terremoto\n[tereˈmoto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "землетрясение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sequía\n[seˈkia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "засуха"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "residuos\n[reˈsidwos]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отходы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ocio\n[ˈoθjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "досуг; свободное время"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tiempo libre\n[ˈtjempo ˈlibɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "свободное время"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "afición\n[afiˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "увлечение; хобби"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aficionado\n[afiθjoˈnado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "любитель; болельщик"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pasatiempo\n[pasaˈtjempo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хобби; развлечение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entretenimiento\n[entɾeteniˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "развлечение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "diversión\n[dibeɾˈsjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "развлечение; веселье"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "divertido\n[dibeɾˈtido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "весёлый; забавный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "divertirse\n[dibeɾˈtiɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "развлекаться; веселиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pasarlo bien\n[paˈsaɾlo bjen]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хорошо проводить время"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quedar\n[keˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "договариваться о встрече; оставаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "celebrar\n[θeleˈbɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "праздновать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "invitar\n[inbiˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "приглашать; угощать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "invitación\n[inbitaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "приглашение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "invitado\n[inbiˈtado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гость; приглашённый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "regalar\n[reɡaˈlaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "дарить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "espectáculo\n[espekˈtakulo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зрелище; шоу"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entrada\n[enˈtɾada]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "билет (входной); вход"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estreno\n[esˈtɾeno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "премьера"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "obra de teatro\n[ˈobɾa de teˈatɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спектакль; пьеса"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "escenario\n[esθeˈnaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сцена; место действия"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cantante\n[kanˈtante]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "певец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tocar\n[toˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "играть (на инструменте); трогать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "baile\n[ˈbajle]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "танец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pintar\n[pinˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рисовать (красками); красить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pintura\n[pinˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "живопись; краска; картина"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuadro\n[ˈkwadɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "картина; клетка; таблица"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuento\n[ˈkwento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рассказ; сказка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "escritor\n[eskɾiˈtoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "писатель"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "personaje\n[peɾsoˈnaxe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "персонаж"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "argumento\n[aɾɡuˈmento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сюжет; аргумент"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lectura\n[lekˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чтение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "deportivo\n[depoɾˈtibo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спортивный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "equipo\n[eˈkipo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "команда; оборудование"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "partido\n[paɾˈtido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "матч; игра; партия"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "jugador\n[xuɡaˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "игрок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entrenador\n[entɾenaˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тренер"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entrenar\n[entɾeˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тренироваться; тренировать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entrenamiento\n[entɾenaˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тренировка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "empatar\n[empaˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сыграть вничью"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "marcar un gol\n[maɾˈkaɾ un ɡol]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "забить гол"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "piscina\n[pisˈθina]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бассейн"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pasear\n[paseˈaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гулять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "paseo\n[paˈseo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прогулка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "senderismo\n[sendeˈɾismo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пеший туризм"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "escalar\n[eskaˈlaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лазить; заниматься скалолазанием"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "esquiar\n[esˈkjaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кататься на лыжах"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pescar\n[pesˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ловить рыбу"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ajedrez\n[axeˈdɾeθ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шахматы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acabar\n[akaˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "заканчивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acabar de\n[akaˈbaɾ de]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "только что (сделать)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aceptar\n[aθepˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "принимать; соглашаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acompañar\n[akompaˈɲaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сопровождать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aconsejar\n[akonseˈxaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "советовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acordarse\n[akoɾˈdaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вспоминать; помнить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acostarse\n[akosˈtaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ложиться спать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acostumbrarse\n[akostumˈbɾaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "привыкать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "actuar\n[akˈtwaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "действовать; играть (роль)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "admitir\n[admiˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "признавать; принимать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "advertir\n[adbeɾˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предупреждать; замечать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "afectar\n[afekˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "влиять; затрагивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alcanzar\n[alkanˈθaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "достигать; догонять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "animar\n[aniˈmaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подбадривать; воодушевлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "apagar\n[apaˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выключать; тушить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aparecer\n[apaɾeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "появляться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "apetecer\n[apeteˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хотеться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "apoyar\n[apoˈʝaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "поддерживать; опирать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aprovechar\n[apɾobeˈtʃaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "использовать; пользоваться (случаем)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "arreglar\n[areˈɡlaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чинить; приводить в порядок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "asegurar\n[aseɡuˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "уверять; страховать; обеспечивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "atreverse\n[atɾeˈbeɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "осмеливаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aumentar\n[awmenˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "увеличивать(ся)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "avisar\n[abiˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предупреждать; сообщать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bajar\n[baˈxaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спускаться; снижать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bastar\n[basˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хватать; быть достаточным"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "borrar\n[boˈraɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стирать; удалять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "caber\n[kaˈbeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "помещаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "caer\n[kaˈeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "падать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "caerse\n[kaˈeɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "падать (о человеке)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "calentar\n[kalenˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "греть; нагревать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "callarse\n[kaˈʝaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "замолчать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cansarse\n[kanˈsaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "уставать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cargar\n[kaɾˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "грузить; заряжать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "casarse\n[kaˈsaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "жениться; выходить замуж"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cobrar\n[koˈbɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "получать (деньги); брать плату"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "coger\n[koˈxeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "брать; ловить; садиться (на транспорт)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "comparar\n[kompaˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сравнивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "comprobar\n[kompɾoˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "проверять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "comunicar\n[komuniˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сообщать; соединять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "confiar\n[konˈfjaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "доверять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "confundir\n[konfunˈdiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "путать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "confundirse\n[konfunˈdiɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ошибаться; путаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "contar\n[konˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рассказывать; считать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "contestar\n[kontesˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отвечать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "continuar\n[kontiˈnwaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "продолжать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "convencer\n[konbenˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "убеждать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "crecer\n[kɾeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "расти"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "criticar\n[kɾitiˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "критиковать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuidar\n[kwiˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "заботиться; ухаживать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cumplir\n[kumˈpliɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выполнять; исполняться (о возрасте)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dar igual\n[daɾ iˈɡwal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "быть всё равно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "darse cuenta\n[ˈdaɾse ˈkwenta]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "осознавать; замечать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "deber\n[deˈbeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "быть должным; долг"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "decidir\n[deθiˈdiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "решать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dejar\n[deˈxaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "оставлять; позволять; бросать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dejar de\n[deˈxaɾ de]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "перестать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "depender\n[depenˈdeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зависеть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desaparecer\n[desapaɾeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "исчезать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desarrollar\n[desaroˈʝaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "развивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "descubrir\n[deskuˈbɾiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "открывать; обнаруживать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desear\n[deseˈaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "желать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "despertarse\n[despeɾˈtaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "просыпаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "destacar\n[destaˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выделять(ся)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "destruir\n[desˈtɾwiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "разрушать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "detener\n[deteˈneɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "задерживать; останавливать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dirigir\n[diɾiˈxiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "руководить; направлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "discutir\n[diskuˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спорить; обсуждать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "disfrutar\n[disfɾuˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "наслаждаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "disminuir\n[dismiˈnwiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "уменьшать(ся)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "divorciarse\n[diboɾˈθjaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "разводиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "dudar\n[duˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сомневаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "durar\n[duˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "длиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "elegir\n[eleˈxiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выбирать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "encantar\n[enkanˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "очень нравиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "encender\n[enθenˈdeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "включать; зажигать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "encontrarse\n[enkonˈtɾaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "встречаться; чувствовать себя"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enterarse\n[enteˈɾaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "узнавать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entregar\n[entɾeˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вручать; сдавать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "envejecer\n[enbexeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "стареть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enviar\n[enˈbjaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отправлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "equivocarse\n[ekiboˈkaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ошибаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "escoger\n[eskoˈxeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выбирать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "esconder\n[eskonˈdeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прятать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "evitar\n[ebiˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "избегать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "exigir\n[eksiˈxiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "требовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "existir\n[eksisˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "существовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "explicar\n[ekspliˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "объяснять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "expresar\n[ekspɾeˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выражать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fallar\n[faˈʝaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подводить; не получаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "faltar\n[falˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "не хватать; отсутствовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fijarse\n[fiˈxaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обращать внимание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "firmar\n[fiɾˈmaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подписывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "funcionar\n[funθjoˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "работать; функционировать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gritar\n[ɡɾiˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кричать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "guardar\n[ɡwaɾˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хранить; сохранять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "imaginar\n[imaxiˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "представлять; воображать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "impedir\n[impeˈdiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мешать; препятствовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "importar\n[impoɾˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "быть важным; импортировать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "incluir\n[inˈklwiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "включать (в состав)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "indicar\n[indiˈkaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "указывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "influir\n[inˈflwiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "влиять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "intentar\n[intenˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пытаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "interesar\n[inteɾeˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "интересовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "juntar\n[xunˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "соединять; собирать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "llenar\n[ʝeˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "наполнять; заполнять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "llevar\n[ʝeˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "носить; нести; везти"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "llevarse bien\n[ʝeˈbaɾse bjen]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ладить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "luchar\n[luˈtʃaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бороться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mandar\n[manˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "посылать; приказывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mantener\n[manteˈneɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "поддерживать; содержать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mejorar\n[mexoˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "улучшать(ся)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mentir\n[menˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лгать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "meter\n[meˈteɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "класть внутрь; вставлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "molestar\n[molesˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мешать; беспокоить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "morir\n[moˈɾiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "умирать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mostrar\n[mosˈtɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "показывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mover\n[moˈbeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "двигать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nacer\n[naˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рождаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "negar\n[neˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отрицать; отказывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "notar\n[noˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "замечать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "obligar\n[obliˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обязывать; заставлять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ocurrir\n[okuˈriɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "происходить; случаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ofrecer\n[ofɾeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предлагать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "oler\n[oˈleɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пахнуть; нюхать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "olvidar\n[olbiˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "забывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "opinar\n[opiˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "считать; полагать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "organizar\n[oɾɡaniˈθaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "организовывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "parecer\n[paɾeˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "казаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "participar\n[paɾtiθiˈpaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "участвовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pedir\n[peˈdiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "просить; заказывать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pelearse\n[peleˈaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ссориться; драться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "permitir\n[peɾmiˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "разрешать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pertenecer\n[peɾteneˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "принадлежать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pesar\n[peˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "весить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "preferir\n[pɾefeˈɾiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предпочитать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "preocupar\n[pɾeokuˈpaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "беспокоить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "preparar\n[pɾepaˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "готовить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "presentar\n[pɾesenˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "представлять; подавать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prestar atención\n[pɾesˈtaɾ atenˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обращать внимание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pretender\n[pɾetenˈdeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "намереваться; стремиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prohibir\n[pɾojˈbiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "запрещать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prometer\n[pɾomeˈteɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обещать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "proponer\n[pɾopoˈneɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предлагать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quejarse\n[keˈxaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "жаловаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quedarse\n[keˈdaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "оставаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recibir\n[reθiˈbiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "получать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recoger\n[rekoˈxeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "забирать; собирать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recomendar\n[rekomenˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рекомендовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reconocer\n[rekonoˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "узнавать; признавать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "recordar\n[rekoɾˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "помнить; напоминать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "reducir\n[reduˈθiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сокращать; уменьшать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "regresar\n[reɡɾeˈsaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "возвращаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "repetir\n[repeˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "повторять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "resolver\n[resolˈbeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "решать (проблему)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "respetar\n[respeˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "уважать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "responder\n[responˈdeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отвечать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "romper\n[romˈpeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ломать; разбивать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "saludar\n[saluˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "здороваться; приветствовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "seguir\n[seˈɡiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "следовать; продолжать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sentarse\n[senˈtaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "садиться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sentir\n[senˈtiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чувствовать; сожалеть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sentirse\n[senˈtiɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чувствовать себя"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "separarse\n[sepaˈɾaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "расставаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sobrevivir\n[sobɾebiˈbiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выживать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "soler\n[soˈleɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "иметь обыкновение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "solucionar\n[soluθjoˈnaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "решать (проблему)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "soñar\n[soˈɲaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мечтать; видеть сны"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sonreír\n[sonreˈiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "улыбаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "subir\n[suˈbiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подниматься; повышать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sufrir\n[suˈfɾiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "страдать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sugerir\n[suxeˈɾiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предлагать; советовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "suponer\n[supoˈneɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предполагать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tardar\n[taɾˈdaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "задерживаться; занимать (время)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "temer\n[teˈmeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бояться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tirar\n[tiˈɾaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бросать; выбрасывать; тянуть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tratar\n[tɾaˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обращаться; лечить; пытаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tratarse de\n[tɾaˈtaɾse de]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "речь идёт о"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "utilizar\n[utiliˈθaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "использовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vencer\n[benˈθeɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "побеждать; истекать (о сроке)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "volver a\n[bolˈbeɾ a]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "снова (сделать)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "actual\n[akˈtwal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "нынешний; современный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "anterior\n[anteˈɾjoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "предыдущий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "siguiente\n[siˈɡjente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "следующий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "último\n[ˈultimo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "последний"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "próximo\n[ˈpɾoksimo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "следующий; ближайший"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "antiguo\n[anˈtiɡwo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "старинный; древний; бывший"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "diario\n[ˈdjaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ежедневный; дневник; газета"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "profundo\n[pɾoˈfundo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "глубокий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ligero\n[liˈxeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лёгкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pesado\n[peˈsado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тяжёлый; надоедливый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "duro\n[ˈduɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "твёрдый; трудный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "blando\n[ˈblando]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мягкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "suave\n[ˈswabe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мягкий; нежный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "áspero\n[ˈaspeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шершавый; грубый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vacío\n[baˈθio]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пустой"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lleno\n[ˈʝeno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "roto\n[ˈroto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сломанный; разбитый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mayor\n[maˈʝoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "старший; пожилой"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "menor\n[meˈnoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "младший; меньший"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sencillo\n[senˈθiʝo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "простой"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "complicado\n[kompliˈkado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сложный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "claro\n[ˈklaɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ясный; светлый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "oscuro\n[osˈkuɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тёмный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ruidoso\n[rwiˈdoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шумный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "silencioso\n[silenˈθjoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тихий; бесшумный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "seguro\n[seˈɡuɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "безопасный; уверенный; страховка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "inseguro\n[inseˈɡuɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "небезопасный; неуверенный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cierto\n[ˈθjeɾto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "верный; определённый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "falso\n[ˈfalso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ложный; фальшивый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "verdadero\n[beɾdaˈdeɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "настоящий; истинный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "probable\n[pɾoˈbable]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вероятный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "necesario\n[neθeˈsaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "необходимый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "principal\n[pɾinθiˈpal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "главный; основной"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "grave\n[ˈɡɾabe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "серьёзный; тяжёлый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "leve\n[ˈlebe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "лёгкий; незначительный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "raro\n[ˈraɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "странный; редкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "extraño\n[eksˈtɾaɲo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "странный; чужой"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "habitual\n[abiˈtwal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "привычный; обычный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "único\n[ˈuniko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "единственный; уникальный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "propio\n[ˈpɾopjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "собственный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ajeno\n[aˈxeno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чужой"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "común\n[koˈmun]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "общий; обычный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "libre\n[ˈlibɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "свободный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ocupado\n[okuˈpado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "занятый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "lejano\n[leˈxano]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "далёкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cercano\n[θeɾˈkano]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "близкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "junto\n[ˈxunto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вместе; рядом"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "entero\n[enˈteɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "целый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "medio\n[ˈmedjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "половина; средний"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "distinto\n[disˈtinto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "другой; отличный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "diferente\n[difeˈɾente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "разный; отличный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "parecido\n[paɾeˈθido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "похожий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "igual\n[iˈɡwal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "одинаковый; равный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "contrario\n[konˈtɾaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "противоположный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "favorito\n[faboˈɾito]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "любимый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "preferido\n[pɾefeˈɾido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "любимый; предпочтительный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "famoso\n[faˈmoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "знаменитый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "conocido\n[konoˈθido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "известный; знакомый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desconocido\n[deskonoˈθido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "неизвестный; незнакомец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "precioso\n[pɾeˈθjoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прелестный; красивый; драгоценный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "maravilloso\n[maɾabiˈʝoso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "чудесный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "estupendo\n[estuˈpendo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "замечательный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fatal\n[faˈtal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ужасный; роковой"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "genial\n[xeˈnjal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гениальный; отличный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "agradable\n[aɡɾaˈdable]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "приятный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desagradable\n[desaɡɾaˈdable]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "неприятный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cálido\n[ˈkalido]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тёплый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fresco\n[ˈfɾesko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "свежий; прохладный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "templado\n[temˈplado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "умеренный; тёплый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "maduro\n[maˈduɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спелый; зрелый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "justo\n[ˈxusto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "справедливый; точно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "injusto\n[inˈxusto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "несправедливый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "útil\n[ˈutil]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "полезный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "inútil\n[iˈnutil]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бесполезный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "eficaz\n[efiˈkaθ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "эффективный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "amplio\n[ˈampljo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "просторный; широкий"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "incómodo\n[inˈkomodo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "неудобный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "peor\n[peˈoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хуже; худший"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "además\n[adeˈmas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кроме того"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sin embargo\n[sin emˈbaɾɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "однако"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aunque\n[ˈawnke]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "хотя"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "por eso\n[poɾ ˈeso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "поэтому"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "por lo tanto\n[poɾ lo ˈtanto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "следовательно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "es decir\n[es deˈθiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "то есть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "por ejemplo\n[poɾ eˈxemplo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "например"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "en cambio\n[en ˈkambjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зато; напротив"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mientras\n[ˈmjentɾas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пока; тогда как"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mientras tanto\n[ˈmjentɾas ˈtanto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "тем временем"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sino\n[ˈsino]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "а (после отрицания); кроме"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "incluso\n[inˈkluso]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "даже"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "quizás\n[kiˈθas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "может быть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tal vez\n[tal beθ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "возможно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "a lo mejor\n[a lo meˈxoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "может быть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "seguramente\n[seɡuɾaˈmente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "наверняка; вероятно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "de repente\n[de reˈpente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вдруг"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enseguida\n[enseˈɡida]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сразу; немедленно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "todavía\n[todaˈbia]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ещё; всё ещё"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "aún\n[aˈun]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ещё"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "a menudo\n[a meˈnudo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "часто"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "de vez en cuando\n[de beθ en ˈkwando]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "время от времени"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "jamás\n[xaˈmas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "никогда"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cada vez más\n[ˈkada beθ mas]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "всё больше"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "al final\n[al fiˈnal]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "в конце концов"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "al principio\n[al pɾinˈθipjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сначала; в начале"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "por fin\n[poɾ fin]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "наконец"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "encima\n[enˈθima]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сверху; вдобавок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "debajo\n[deˈbaxo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "снизу; под"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "alrededor\n[alredeˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вокруг"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enfrente\n[enˈfɾente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "напротив"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "a pie\n[a pje]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пешком"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "de acuerdo\n[de aˈkweɾdo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "согласен; хорошо"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desde luego\n[ˈdesde ˈlweɡo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "конечно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "por supuesto\n[poɾ suˈpwesto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "конечно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sobre todo\n[ˈsobɾe ˈtodo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "особенно; прежде всего"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "en realidad\n[en realiˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "на самом деле"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "de hecho\n[de ˈetʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "фактически; на самом деле"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "a propósito\n[a pɾoˈposito]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кстати; нарочно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "en serio\n[en ˈseɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "серьёзно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "a tiempo\n[a ˈtjempo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вовремя"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "de nuevo\n[de ˈnwebo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "снова"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "poco a poco\n[ˈpoko a ˈpoko]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "постепенно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bastante\n[basˈtante]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "довольно; достаточно"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "demasiado\n[demaˈsjado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "слишком"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "charlar\n[tʃaɾˈlaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "болтать; беседовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "charla\n[ˈtʃaɾla]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "беседа; лекция"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mensaje\n[menˈsaxe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "сообщение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "noticia\n[noˈtiθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "новость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "revista\n[reˈbista]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "журнал"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "anuncio\n[aˈnunθjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "объявление; реклама"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "prensa\n[ˈpɾensa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пресса"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pantalla\n[panˈtaʝa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "экран"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "teclado\n[teˈklado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "клавиатура"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "móvil\n[ˈmobil]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мобильный телефон; подвижный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cargador\n[kaɾɡaˈdoɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "зарядное устройство"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "contraseña\n[kontɾaˈseɲa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пароль"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "descargar\n[deskaɾˈɡaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "скачивать; разгружать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "enlace\n[enˈlaθe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ссылка; связь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "conectarse\n[konekˈtaɾse]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "подключаться"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "imprimir\n[impɾiˈmiɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "печатать (на принтере)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "grabar\n[ɡɾaˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "записывать (видео, звук)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cobertura\n[kobeɾˈtuɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "покрытие (сети); охват"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "llamada\n[ʝaˈmada]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "звонок"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sociedad\n[soθjeˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "общество"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gobierno\n[ɡoˈbjeɾno]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "правительство"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ley\n[lej]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "закон"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "derecho\n[deˈɾetʃo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "право; правый; прямо"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "elecciones\n[elekˈθjones]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "выборы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "votar\n[boˈtaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "голосовать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ciudadano\n[θjudaˈdano]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "гражданин"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "país\n[paˈis]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "страна"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "población\n[poblaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "население; населённый пункт"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "habitante\n[abiˈtante]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "житель"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "costumbre\n[kosˈtumbɾe]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обычай; привычка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tradición\n[tɾadiˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "традиция"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "guerra\n[ˈɡera]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "война"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "paz\n[paθ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мир (покой)"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pobreza\n[poˈbɾeθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "бедность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "riqueza\n[riˈkeθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "богатство"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "libertad\n[libeɾˈtad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "свобода"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "seguridad\n[seɡuɾiˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "безопасность; уверенность"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "delito\n[deˈlito]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "преступление"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ladrón\n[laˈdɾon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вор"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "robar\n[roˈbaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "красть; грабить"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "robo\n[ˈrobo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "кража; ограбление"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "denunciar\n[denunˈθjaɾ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "заявлять (в полицию); осуждать"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "voluntario\n[bolunˈtaɾjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "волонтёр; добровольный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ayuda\n[aˈʝuda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "помощь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "solución\n[soluˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "решение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "opinión\n[opiˈnjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "мнение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "consejo\n[konˈsexo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "совет"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "queja\n[ˈkexa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "жалоба"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "acuerdo\n[aˈkweɾdo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "соглашение; договорённость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desacuerdo\n[desaˈkweɾdo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "несогласие"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "discusión\n[diskuˈsjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "спор; обсуждение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "razón\n[raˈθon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "причина; разум; правота"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "tener razón\n[teˈneɾ raˈθon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "быть правым"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "culpa\n[ˈkulpa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вина"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "verdad\n[beɾˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "правда"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "mentira\n[menˈtiɾa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "ложь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "secreto\n[seˈkɾeto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "секрет; тайный"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "promesa\n[pɾoˈmesa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "обещание"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "oportunidad\n[opoɾtuniˈdad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "возможность; шанс"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "suerte\n[ˈsweɾte]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "удача"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pasado\n[paˈsado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прошлое; прошлый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "fecha\n[ˈfetʃa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "дата"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "motivo\n[moˈtibo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "причина; мотив"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "causa\n[ˈkawsa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "причина; дело"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "consecuencia\n[konseˈkwenθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "последствие"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "resultado\n[resulˈtado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "результат"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "ventaja\n[benˈtaxa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "преимущество"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "desventaja\n[desbenˈtaxa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "недостаток"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pareja\n[paˈɾexa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "пара; партнёр"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "boda\n[ˈboda]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "свадьба"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "matrimonio\n[matɾiˈmonjo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "брак; супружеская пара"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "casado\n[kaˈsado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "женатый; замужняя"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "soltero\n[solˈteɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "холостой; незамужняя"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "divorciado\n[diboɾˈθjado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "разведённый"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "viudo\n[ˈbjudo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "вдовец; овдовевший"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "esposo\n[esˈposo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "муж; супруг"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "suegro\n[ˈsweɡɾo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "свёкор; тесть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "cuñado\n[kuˈɲado]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "шурин; деверь; зять"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "sobrino\n[soˈbɾino]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "племянник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nieto\n[ˈnjeto]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "внук"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "bisabuelo\n[bisaˈbwelo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "прадедушка"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "primo\n[ˈpɾimo]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "двоюродный брат"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "pariente\n[paˈɾjente]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "родственник"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "gemelos\n[xeˈmelos]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "близнецы"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "infancia\n[inˈfanθja]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "детство"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "juventud\n[xubenˈtud]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "молодость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "vejez\n[beˈxeθ]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "старость"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "nacimiento\n[naθiˈmjento]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "рождение"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "muerte\n[ˈmweɾte]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "смерть"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "amistad\n[amisˈtad]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "дружба"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "relación\n[relaˈθjon]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "отношения; связь"
+      }
+    },
+    {
+      "question": {
+        "type": "String",
+        "str": "confianza\n[konˈfjanθa]"
+      },
+      "answer": {
+        "type": "String",
+        "str": "доверие"
+      }
+    }
+  ]
+}

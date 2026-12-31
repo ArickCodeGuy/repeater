@@ -18,7 +18,7 @@ const toNumber = (key: string, value: string): number => {
 
 /** Used by `ConfigModule` to fail fast on bad or missing env params */
 export const validateEnv = (config: Record<string, unknown>): Env => ({
-  PORT: toNumber('PORT', String(config.PORT ?? '3000')),
+  PORT: toNumber('PORT', String(config.PORT ?? '3100')),
   DB_HOST: required(config, 'DB_HOST'),
   DB_PORT: toNumber('DB_PORT', String(config.DB_PORT ?? '5432')),
   DB_USER: required(config, 'DB_USER'),

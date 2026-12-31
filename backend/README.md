@@ -38,7 +38,7 @@ test; the app refuses to start a test on a database whose name doesn't end with 
 
 | Name             | Default | Description                        |
 | ---------------- | ------- | ---------------------------------- |
-| `PORT`           | `3000`  | HTTP port                          |
+| `PORT`           | `3100`  | HTTP port                          |
 | `DB_HOST`        | —       | Postgres host                      |
 | `DB_PORT`        | `5432`  | Postgres port                      |
 | `DB_USER`        | —       | Postgres user                      |
@@ -55,7 +55,7 @@ JSON bodies up to 50 MB are accepted (a full deck is large).
 
 ## API
 
-Swagger UI: `http://localhost:3000/docs` (JSON: `/docs-json`).
+Swagger UI: `http://localhost:3100/docs` (JSON: `/docs-json`).
 
 All routes are under `/api/v1`. "Bearer" routes need `Authorization: Bearer <token>` (`401` without it);
 "Optional" routes work signed out but show more to the signed in user.
