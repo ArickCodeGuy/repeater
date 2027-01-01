@@ -90,10 +90,6 @@
 
 ## v1.0.4
 
-### Backend
-
-### Frontend
-
 - `KTooltip` component
 - `KTextarea` component
 - Use textarea instead of input for line breaks
@@ -107,12 +103,7 @@
 
 ## v1.0.5
 
-## Backend
-
-- Tests for endpoints
-
-### Frontend
-
+- Tests for backend endpoints
 - Pass component in body cell `KTable`
 - Mobile table header a little bigger
 - Escape to close KModal
