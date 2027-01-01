@@ -44,7 +44,7 @@ export function AddedCardsSection({
       <KTitle
         actionsPresetStyle="SECONDARY"
         actions={[
-          { iconLeft: 'trash', title: 'Remove All', onClick: form.removeAll },
+          { iconLeft: 'trash', title: 'Remove all', onClick: form.removeAll },
           {
             iconLeft: 'table-list',
             title: 'Add from deck',

@@ -22,7 +22,9 @@ for others and keep playlists with their stats across devices.
 - [Contributing](#contributing)
 - [Style guide](#style-guide)
 - [Tests](#tests)
-- [Optional](#optional)
+- [Architecture](#architecture)
+- [Requirements](#requirements)
+- [Contact](#contact)
 - [Acknowledgments](#acknowledgments)
 - [License](#license)
 
@@ -56,8 +58,7 @@ More details: [backend/README.md](backend/README.md) (env params, endpoints, tab
 - Node - v26.14.0 (`.node-version`, `engines` in `package.json`)
 - pnpm - 10.11.0 (`packageManager` in `package.json`)
 - PostgreSQL - a running server for the backend and its tests
-- [react-uikit](https://github.com/ArickCodeGuy/react-uikit) - the author's UI kit, installed from `react-uikit-version.tgz` in the repo root
-  (not from the npm registry). Replace the tarball and the path in `frontend/package.json` to update it
+- [react-uikit](https://github.com/ArickCodeGuy/react-uikit) - the author's UI kit, installed from `react-uikit-version.tgz` in the repo root (not from the npm registry). Replace the tarball and the path in `frontend/package.json` to update it
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -119,9 +120,7 @@ no tests yet; it is checked by `tsc -b` and in the browser.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Optional
-
-### Architecture
+## Architecture
 
 | Package    | Stack                                                          | Docs                                                       |
 | ---------- | -------------------------------------------------------------- | ---------------------------------------------------------- |
@@ -133,23 +132,13 @@ The frontend keeps offline decks and playlists in `localStorage` and talks to th
 under `/api/v1` with a bearer token. [backend/SUMMARY.md](backend/SUMMARY.md) explains the
 request flow, database transactions and design choices.
 
-### Deploy to GitHub Pages
-
-Published at https://arickcodeguy.github.io/repeater/ with the `gh-pages` package (pushes `frontend/dist` to the `gh-pages` branch).
-
-1. Create `frontend/.env.gh-pages.local` (git-ignored) with the backend the site talks to: `VITE_API_URL=https://your-backend.example.com`. It must be HTTPS (the site is). Without it only local decks and playlists work. The backend allows any origin (CORS).
-2. `cd frontend && pnpm deploy:gh-pages` (builds with `--mode gh-pages`: base path `GH_PAGES_BASE` from `frontend/constants.ts`, plus `404.html` so deep links open the app).
-3. Once, in the repository settings: Pages → Source: "Deploy from a branch", branch `gh-pages`, folder `/ (root)`.
-
-There is no CI: deploys are manual, and the backend is not deployed by this repo.
-
-### Requirements
+## Requirements
 
 - Works offline: the PWA caches every page, and local decks and playlists need no account
 - Limits (`shared/src/limits.ts`): 1024 cards per deck, 64 saved decks and 64 playlists per
   account, 10 local decks
 
-### Contact
+## Contact
 
 [@ArickCodeGuy](https://github.com/ArickCodeGuy)
 
