@@ -10,6 +10,11 @@
     "dev:shared": "pnpm --filter @repeater/shared dev",
     "dev:backend": "pnpm --filter repeater-backend start:dev",
     "dev:frontend": "pnpm --filter repeater-frontend dev",
-    "dev": "pnpm -r --parallel dev"
+    "dev": "pnpm -r --parallel dev",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
   }
 }

@@ -65,8 +65,8 @@ More details: [backend/README.md](backend/README.md) (env params, endpoints, tab
 ## Contributing
 
 - Package manager: `pnpm` only (never `npm` or `yarn`)
-- Formatting: Prettier with single quotes; 80 columns in `frontend/`,
-  100 in `backend/`. 2 spaces, no tabs
+- Formatting: Prettier, configured in [`.prettierrc.json`](.prettierrc.json) (single quotes;
+  80 columns, 100 in `backend/`). `pnpm format` formats everything, `pnpm format:check` only checks
 - Linting: `pnpm --filter repeater-frontend lint` (ESLint)
 - Type check before committing: `pnpm --filter repeater-frontend build`, `pnpm build`
 - Changes go into [CHANGELOG.md](CHANGELOG.md) under the current version; the frontend
