@@ -148,3 +148,4 @@
 - Playlist page: "Remove all" and "Add all" of "Added cards" and "Remove all" of "Deleted cards" ask for confirmation
 - Playlist page: "Deleted cards" row action and group action `To "Added cards"`
 - Prettier config (`.prettierrc.json`), `pnpm format` / `pnpm format:check`
+- ESLint config fixed: `pnpm --filter repeater-frontend lint` runs again (formatting rules left to Prettier)
