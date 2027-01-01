@@ -4,5 +4,8 @@
  */
 export const parseIdList = (value: unknown): number[] => {
   const parts = (Array.isArray(value) ? value : [value]).flatMap((v) => String(v).split(','));
-  return parts.map((part) => part.trim()).filter(Boolean).map(Number);
+  return parts
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .map(Number);
 };

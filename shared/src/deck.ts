@@ -23,7 +23,10 @@ export type DeckItem = {
   deck_id: Deck['id'];
 };
 
-export type DeckDto = Pick<Deck, 'id' | 'name' | 'description' | 'is_public' | 'user_id'>;
+export type DeckDto = Pick<
+  Deck,
+  'id' | 'name' | 'description' | 'is_public' | 'user_id'
+>;
 
 export type DeckItemDto = Pick<DeckItem, 'id' | 'question' | 'answer'>;
 

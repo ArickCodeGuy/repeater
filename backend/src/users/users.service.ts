@@ -20,8 +20,6 @@ export class UsersService {
   }
 
   create(username: string, passwordHash: string): Promise<User> {
-    return this.users.save(
-      this.users.create({ username, password: passwordHash }),
-    );
+    return this.users.save(this.users.create({ username, password: passwordHash }));
   }
 }

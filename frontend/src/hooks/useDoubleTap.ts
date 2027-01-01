@@ -14,7 +14,8 @@ export function useDoubleTap(onDoubleTap: () => void) {
   const lastTap = useRef(0);
 
   const onPointerDown = (e: PointerEvent) => {
-    if (e.isPrimary && e.button === 0) down.current = { x: e.clientX, y: e.clientY };
+    if (e.isPrimary && e.button === 0)
+      down.current = { x: e.clientX, y: e.clientY };
   };
 
   const onPointerUp = (e: PointerEvent) => {

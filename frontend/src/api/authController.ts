@@ -13,8 +13,14 @@ export function createAuthData(): CredentialsTypeDto {
   };
 }
 
-async function requestToken(url: string, data: CredentialsTypeDto): Promise<string> {
-  const { token } = await request<AuthResponse>({ method: 'POST', url, data }, AUTH_ERRORS);
+async function requestToken(
+  url: string,
+  data: CredentialsTypeDto,
+): Promise<string> {
+  const { token } = await request<AuthResponse>(
+    { method: 'POST', url, data },
+    AUTH_ERRORS,
+  );
   return token;
 }
 

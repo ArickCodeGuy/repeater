@@ -18,8 +18,13 @@ export const shuffleBySuccess = (
   playlist: PlaylistFullDto,
   random: () => number = Math.random,
 ): void => {
-  const stats = new Map(playlist.stats.item_stats.map((stat) => [stat.id, stat]));
-  const buckets: DeckItem['id'][][] = Array.from({ length: BUCKET_COUNT }, () => []);
+  const stats = new Map(
+    playlist.stats.item_stats.map((stat) => [stat.id, stat]),
+  );
+  const buckets: DeckItem['id'][][] = Array.from(
+    { length: BUCKET_COUNT },
+    () => [],
+  );
 
   for (const id of playlist.items) {
     buckets[getSuccessBucket(stats.get(id), BUCKET_COUNT)].push(id);

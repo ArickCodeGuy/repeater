@@ -5,10 +5,12 @@ import { keyToDirection } from '../utils/keyToDirection';
 
 const isTyping = (target: EventTarget | null): boolean =>
   target instanceof HTMLElement &&
-  (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName));
+  (target.isContentEditable ||
+    ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName));
 
 const isPressable = (target: EventTarget | null): boolean =>
-  target instanceof HTMLElement && target.closest('button, a, [role="button"]') !== null;
+  target instanceof HTMLElement &&
+  target.closest('button, a, [role="button"]') !== null;
 
 /**
  * Calls `onDirection` on wasd / arrow keys / Space (anywhere on the page)
@@ -33,7 +35,8 @@ export function useDirectionInput(
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || isTyping(e.target)) return;
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || isTyping(e.target))
+        return;
       // Space on a focused button or link presses it, as usual
       if (e.code === 'Space' && isPressable(e.target)) return;
       const direction = keyToDirection(e.code);
@@ -56,11 +59,17 @@ export function useDirectionInput(
     };
     const onPointerMove = (e: PointerEvent) => {
       if (!start || e.pointerId !== start.id) return;
-      dragCallback.current?.({ dx: e.clientX - start.x, dy: e.clientY - start.y });
+      dragCallback.current?.({
+        dx: e.clientX - start.x,
+        dy: e.clientY - start.y,
+      });
     };
     const onPointerUp = (e: PointerEvent) => {
       if (!start || e.pointerId !== start.id) return;
-      const direction = getSwipeDirection(e.clientX - start.x, e.clientY - start.y);
+      const direction = getSwipeDirection(
+        e.clientX - start.x,
+        e.clientY - start.y,
+      );
       start = null;
       dragCallback.current?.(null);
       if (direction) callback.current(direction);

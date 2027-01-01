@@ -13,6 +13,8 @@ export const getSuccessBucket = (
   bucketCount = 10,
 ): number => {
   if (!stat || stat.total_count <= 0) return 0;
-  const bucket = Math.floor((stat.success_count * bucketCount) / stat.total_count);
+  const bucket = Math.floor(
+    (stat.success_count * bucketCount) / stat.total_count,
+  );
   return Math.min(Math.max(bucket, 0), bucketCount - 1);
 };

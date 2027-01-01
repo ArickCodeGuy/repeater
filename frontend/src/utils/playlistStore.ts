@@ -28,9 +28,7 @@ async function saveOnlinePlaylist(
 }
 
 /** Deletes the practice stats of online playlist `id`, play count and time included */
-async function resetOnlinePlaylistStats(
-  id: number,
-): Promise<PlaylistFullDto> {
+async function resetOnlinePlaylistStats(id: number): Promise<PlaylistFullDto> {
   const { name, description, items, deleted_items } = await fetchStored(id);
   return playlistController.update({
     id,

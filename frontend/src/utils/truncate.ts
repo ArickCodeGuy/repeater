@@ -4,5 +4,7 @@
  */
 export function truncate(text: string, maxLength: number): string {
   const chars = Array.from(text);
-  return chars.length > maxLength ? chars.slice(0, maxLength).join('').trimEnd() + '…' : text;
+  return chars.length > maxLength
+    ? chars.slice(0, maxLength).join('').trimEnd() + '…'
+    : text;
 }

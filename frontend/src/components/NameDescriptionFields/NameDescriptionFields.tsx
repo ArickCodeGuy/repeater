@@ -7,10 +7,21 @@ export function NameDescriptionFields(props: NameDescriptionFieldsProps) {
   return (
     <div className="krow" style={{ '--column-gap': '10px' } as CSSProperties}>
       <div className="kcol-12">
-        <KInput value={props.name} label="Name" required disabled={props.disabled} onChange={props.onNameChange} />
+        <KInput
+          value={props.name}
+          label="Name"
+          required
+          disabled={props.disabled}
+          onChange={props.onNameChange}
+        />
       </div>
       <div className="kcol-12">
-        <KInput value={props.description} label="Description" disabled={props.disabled} onChange={props.onDescriptionChange} />
+        <KInput
+          value={props.description}
+          label="Description"
+          disabled={props.disabled}
+          onChange={props.onDescriptionChange}
+        />
       </div>
     </div>
   );
